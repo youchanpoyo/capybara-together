@@ -19,14 +19,14 @@ class Node{
 const deep=n=>[n,...(n.children||[]).filter(x=>x instanceof Node).flatMap(deep)];
 const ids=new Map([...html.matchAll(/<([a-z]+)[^>]*\bid="([^"]+)"/g)].map(m=>[m[2],new Node(m[1])]));
 const dirs=Array.from({length:8},(_,i)=>{const n=new Node('button');n.dataset.dir=String(i);return n}),timers=new Map();let timerSeq=0;
-const db=new Map(),doc={getElementById:id=>{assert(ids.has(id),id);return ids.get(id)},querySelectorAll:sel=>sel==="[data-dir]"?dirs:[],createElement:t=>new Node(t),createTextNode:t=>t,body:new Node('body')};
-const requests=[];const context=vm.createContext({fetch:async(url)=>{requests.push(url);assert(/^locales\/[\w-]+\.json$/.test(url),url);return {ok:true,json:async()=>JSON.parse(fs.readFileSync(path.join(split,url),"utf8"))}},document:doc,window:{addEventListener(){}},localStorage:{getItem:k=>db.get(k)||null,setItem:(k,v)=>db.set(k,v),removeItem:k=>db.delete(k)},confirm:()=>true,alert:msg=>{throw Error(msg)},console,setTimeout:(fn,ms)=>{const id=++timerSeq;timers.set(id,{fn,ms});return id},clearTimeout:id=>timers.delete(id)});
+const db=new Map(),doc={querySelector:sel=>sel==='meta[name="capybara-locale-revision"]'?{content:html.match(/<meta name="capybara-locale-revision" content="([^"]+)"/)?.[1]}:null,getElementById:id=>{assert(ids.has(id),id);return ids.get(id)},querySelectorAll:sel=>sel==="[data-dir]"?dirs:[],createElement:t=>new Node(t),createTextNode:t=>t,body:new Node('body')};
+const requests=[];const context=vm.createContext({fetch:async(url)=>{requests.push(url);assert(/^locales\/[\w-]+\.json(?:\?v=[0-9a-f]{16})?$/.test(url),url);return {ok:true,json:async()=>JSON.parse(fs.readFileSync(path.join(split,url.split('?')[0]),"utf8"))}},document:doc,window:{addEventListener(){}},localStorage:{getItem:k=>db.get(k)||null,setItem:(k,v)=>db.set(k,v),removeItem:k=>db.delete(k)},confirm:()=>true,alert:msg=>{throw Error(msg)},console,setTimeout:(fn,ms)=>{const id=++timerSeq;timers.set(id,{fn,ms});return id},clearTimeout:id=>timers.delete(id)});
 const engine=require('../js/engine').init(require('../capybara_master_v0.1.json'));
 const saves=require('../js/save')({getItem:k=>db.get(k)||null,setItem:(k,v)=>db.set(k,v),removeItem:k=>db.delete(k)},engine);
 const fresh=engine.createNewGame(101),cleared=engine.create(102),old=engine.create(103);
 cleared.tutorialStatus='cleared';old.tutorialStatus='skipped';
 saves.write(2,fresh);saves.write(3,cleared);
-if(split){for(const match of html.matchAll(/<script(?: defer)? src="([^"]+)"><\/script>/g))vm.runInContext(fs.readFileSync(path.join(split,match[1]),'utf8'),context)}else for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))vm.runInContext(match[1],context);
+if(split){for(const match of html.matchAll(/<script(?: defer)? src="([^"]+)"><\/script>/g))vm.runInContext(fs.readFileSync(path.join(split,match[1].split('?')[0]),'utf8'),context)}else for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))vm.runInContext(match[1],context);
 const $=id=>ids.get(id),clickText=(node,t)=>{const n=deep(node).find(n=>n.tagName==='BUTTON'&&n.textContent===t);assert(n,t);n.click()};
 
 

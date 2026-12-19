@@ -20,5 +20,7 @@ try:
             if p in paths:assert hashlib.sha256(data).hexdigest()==paths[p]
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as e:list(e.map(check,all_paths))
     print(f'PASS: local subpath HTTP checked {len(all_paths)} paths including {len(paths)} exact asset bytes.')
-    print('Startup code/style/title payload:',sum((root/p).stat().st_size for p in set(refs))+len(html.encode()),'bytes (excluding lazy icons).')
+    for ref in refs:
+        with urllib.request.urlopen(url+ref,timeout=10) as r:assert r.read()==(root/ref.split('?',1)[0]).read_bytes(),ref
+    print('Startup code/style/title payload:',sum((root/p.split('?',1)[0]).stat().st_size for p in set(refs))+len(html.encode()),'bytes (excluding lazy icons).')
 finally:server.shutdown();server.server_close()
