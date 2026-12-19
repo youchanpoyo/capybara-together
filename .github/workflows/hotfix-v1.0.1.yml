@@ -1,0 +1,92 @@
+name: Prepare v1.0.1 encyclopedia hotfix
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: capybara-hotfix101
+jobs:
+  prepare:
+    if: github.repository == 'youchanpoyo/capybara-together' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply and verify hotfix
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import hashlib
+          def change(path, old, new):
+              p=Path(path)
+              text=p.read_text(encoding="utf-8")
+              assert text.count(old)==1, f"Unexpected source: {path}"
+              p.write_text(text.replace(old,new),encoding="utf-8")
+          change("js/ui.js",
+              '  if(s)acts.append(button("図鑑",()=>hubUI.research("dex",0,0,E.Tutorial.active(s)?s.lesson.backup:s)),button(s.phase==="playing"||s.phase==="hub"?"続き":"結果",()=>start(i,s), "primary"));\n  else if(!r.damaged)acts.append(button("図鑑",()=>hubUI.research("dex",0,0,E.create(1))),button("開始",()=>start(i,E.createNewGame()),"primary"));',
+              '  if(s){if(hubUI.canViewDex(s))acts.append(button("図鑑",()=>hubUI.research("dex",0,0,store.load(i).state)));acts.append(button(s.phase==="playing"||s.phase==="hub"?"続き":"結果",()=>start(i,s), "primary"))}\n  else if(!r.damaged)acts.append(button("開始",()=>start(i,E.createNewGame()),"primary"));')
+          change("js/hub-ui.js",
+              'function research(mode="stats",group=0,page=0,s=getState()){\n const h=s.history',
+              'const dexSave=s=>s&&E.Tutorial.active(s)?s.lesson?.backup:s;\nconst canViewDex=s=>["cleared","skipped"].includes(dexSave(s)?.tutorialStatus);\nfunction research(mode="stats",group=0,page=0,s=getState()){\n s=dexSave(s);if(!s)return;if(mode==="dex"&&!canViewDex(s)){if(!getState())return;mode="stats";group=page=0}\n const h=s.history')
+          change("js/hub-ui.js",
+              'tabs.append(button(label,()=>research(id,0,0,s)))',
+              'if(id!=="dex"||canViewDex(s))tabs.append(button(label,()=>research(id,0,0,s)))')
+          change("js/hub-ui.js","return {renderHub,hubAction,research};","return {renderHub,hubAction,research,canViewDex};")
+          change("index.html","正式版 v1.0</div>","正式版 v1.0.1</div>")
+          oldkey="text.621ca9e3e4de1a90"
+          newkey="text."+hashlib.sha256("正式版 v1.0.1".encode()).hexdigest()[:16]
+          for p in sorted(Path("locales").glob("*.json")):
+              change(p, oldkey, newkey)
+              lines=p.read_text(encoding="utf-8").splitlines(keepends=True)
+              line=next(l for l in lines if newkey in l)
+              assert line.count("1.0")==1
+              change(p,line,line.replace("1.0","1.0.1"))
+          change("locales_context.json",oldkey,newkey)
+          change("README.md","**Capybara Together · v1.0**","**Capybara Together · v1.0.1**")
+          change("CHANGELOG.md","## v1.0 — RELEASE-01","## v1.0.1 — 図鑑閲覧修正\n- 未作成・初回練習未修了のスロットでは図鑑を非表示にし、研究所でも閲覧を制限。\n- 練習修了済み・旧版の練習スキップ済みセーブは従来どおり。図鑑内容・ゲームバランス・セーブ形式は変更なし。\n\n## v1.0 — RELEASE-01")
+          # Reuse the existing simulated DOM harness, adding explicit slot-state regressions.
+          baseline=Path("tests/finalqa03_ui.test.cjs").read_text(encoding="utf-8")
+          harness=baseline.split("(async()=>{",1)[0]
+          start=harness.index("const engine=require(")
+          end=harness.index("if(split){",start)
+          fixture="""const engine=require('../js/engine').init(require('../capybara_master_v0.1.json'));
+          const saves=require('../js/save')({getItem:k=>db.get(k)||null,setItem:(k,v)=>db.set(k,v),removeItem:k=>db.delete(k)},engine);
+          const fresh=engine.createNewGame(101),cleared=engine.create(102),old=engine.create(103);
+          cleared.tutorialStatus='cleared';old.tutorialStatus='skipped';
+          saves.write(2,fresh);saves.write(3,cleared);
+          """
+          harness=harness[:start]+fixture+harness[end:]
+          test="""const has=(node,t)=>deep(node).some(n=>n.tagName==='BUTTON'&&n.textContent===t);
+          const slotRow=i=>$('slots').children[i-1];
+          const expect=(a,b,c)=>assert.deepEqual([1,2,3].map(i=>has(slotRow(i),'図鑑')),[a,b,c]);
+          (async()=>{
+           expect(false,false,true);assert(has(slotRow(1),'開始'));assert(has(slotRow(2),'続き'));
+           clickText(slotRow(3),'図鑑');assert(has($('modalBody'),'図鑑'));assert(deep($('modalBody')).some(n=>n.className==='item-row'));$('closeModal').click();
+           clickText(slotRow(3),'続き');$('research').click();assert(has($('modalBody'),'図鑑'));$('closeModal').click();
+           // Actual tutorial restore marks clear; replay preserves the permanent backup.
+           const complete=JSON.parse(JSON.stringify(fresh));assert(engine.Tutorial.restore(complete,'clear'));assert.equal(complete.tutorialStatus,'cleared');saves.write(2,complete);
+           saves.write(1,old);assert(engine.Tutorial.enter(cleared));saves.write(3,cleared);
+           $('hubBack').click();expect(true,true,true);clickText(slotRow(3),'図鑑');assert(has($('modalBody'),'図鑑'));$('closeModal').click();
+           // A valid legacy/new hub save is another possible entry to Research.
+           saves.write(1,engine.create(104));await $('languageSelect').onchange();expect(false,true,true);
+           clickText(slotRow(1),'続き');$('research').click();assert(!has($('modalBody'),'図鑑'));$('closeModal').click();
+           // Reset/damaged states must never expose the catalogue.
+           saves.clear(1);db.set('capybara_rogue_v1:imp03:2','invalid');db.delete('capybara_rogue_v1:imp03:2:previous');
+           $('hubBack').click();expect(false,false,true);
+           console.log('PASS v1.0.1: empty, incomplete, cleared, migrated, replay, research and reset/damaged slots');
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          """
+          Path("tests/hotfix101_ui.test.cjs").write_text(harness+test,encoding="utf-8")
+          PYTHON
+          node --check js/ui.js
+          node --check js/hub-ui.js
+          python3 build.py
+          CAPY_SPLIT_ROOT="$PWD" node tests/hotfix101_ui.test.cjs
+          CAPY_SPLIT_ROOT="$PWD" node tests/finalqa03_ui.test.cjs
+          node tests/finalqa01_locale.test.cjs > /tmp/capy-locale.log
+          node tests/finalqa03_legacy.cjs
+          git add -- js/ui.js js/hub-ui.js index.html locales locales_context.json README.md CHANGELOG.md tests/hotfix101_ui.test.cjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Fix encyclopedia visibility (v1.0.1)"
+          git push --force-with-lease=refs/heads/hotfix/v1.0.1: origin HEAD:refs/heads/hotfix/v1.0.1
