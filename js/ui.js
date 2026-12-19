@@ -98,8 +98,8 @@ function renderSlots(){
  $("slots").replaceChildren();for(let i=1;i<=E.c.save.slots;i++){
   const r=store.load(i),s=r.state,row=el("div",undefined,"slot"),info=el("div"),acts=el("div",undefined,"slot-actions");
   info.append(el("strong","スロット "+i),el("small",s?(s.phase==="hub"?"拠点 · "+s.gold+" G":s.phase==="playing"? E.definition(s).name+" "+s.floor+"F · Lv."+s.player.level+" · "+s.turn+"ターン":s.phase==="cleared"?"攻略完了":"探索終了")+(r.recovered?"（予備復元）":"")+(r.migrated?"（旧版から引継ぎ）":""):r.damaged?"破損データあり":r.unavailable?"保存領域利用不可":"記録なし"));
-  if(s)acts.append(button("図鑑",()=>hubUI.research("dex",0,0,E.Tutorial.active(s)?s.lesson.backup:s)),button(s.phase==="playing"||s.phase==="hub"?"続き":"結果",()=>start(i,s), "primary"));
-  else if(!r.damaged)acts.append(button("図鑑",()=>hubUI.research("dex",0,0,E.create(1))),button("開始",()=>start(i,E.createNewGame()),"primary"));
+  if(s){if(hubUI.canViewDex(s))acts.append(button("図鑑",()=>hubUI.research("dex",0,0,store.load(i).state)));acts.append(button(s.phase==="playing"||s.phase==="hub"?"続き":"結果",()=>start(i,s), "primary"))}
+  else if(!r.damaged)acts.append(button("開始",()=>start(i,E.createNewGame()),"primary"));
   acts.append(button("管理",()=>manage(i,r)));
   row.append(info,acts);$("slots").append(row);
  }
