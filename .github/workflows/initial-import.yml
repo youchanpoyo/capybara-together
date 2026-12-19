@@ -1,0 +1,40 @@
+name: Import v1.0 source (one-time)
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: capybara-initial-import
+jobs:
+  unpack:
+    if: github.repository == 'youchanpoyo/capybara-together' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack source
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PYTHON'
+          from pathlib import Path, PurePosixPath
+          from zipfile import ZipFile
+          import hashlib, stat
+          archive = Path('capybara-together-v1.0.zip')
+          assert not Path('index.html').exists(), 'Source already installed; stop.'
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == 'ecdf80069d92166a17bc06724af71077a5d5257ac845203e2ba77556d2868d55', 'ZIP mismatch; stop.'
+          with ZipFile(archive) as z:
+              names = z.namelist()
+              assert len(names) == len(set(names)) == 1027
+              for entry in z.infolist():
+                  p = PurePosixPath(entry.filename)
+                  assert not p.is_absolute() and '..' not in p.parts and p.parts[0] not in ('.git', '.github')
+                  assert not entry.is_dir() and not stat.S_ISLNK(entry.external_attr >> 16)
+                  assert not Path(entry.filename).exists(), f'Existing file: {entry.filename}'
+              assert z.testzip() is None
+              z.extractall('.')
+          PYTHON
+          git rm -- capybara-together-v1.0.zip
+          git add -- .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import Capybara Together v1.0 source"
+          git push origin HEAD:main
