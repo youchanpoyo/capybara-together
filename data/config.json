@@ -1,0 +1,1338 @@
+{
+  "version": "0.1.0",
+  "balance_status": "BALANCE-04 v0.29 candidate: gameplay integration under QA",
+  "map": {
+    "width": 30,
+    "height": 24,
+    "rooms": [
+      3,
+      6
+    ],
+    "items": [
+      5,
+      8
+    ],
+    "enemies": [
+      3,
+      6
+    ],
+    "traps": [
+      0,
+      6
+    ],
+    "trap_base_multiplier": 0.7,
+    "enemy_limit": 48,
+    "spawn_interval": 45,
+    "floor_turn_limit": 1600,
+    "warnings": [
+      1000,
+      1300,
+      1500
+    ]
+  },
+  "player": {
+    "initial_hp": 15,
+    "initial_strength": 8,
+    "initial_hunger": 100,
+    "max_hunger": 200,
+    "max_level": 99,
+    "hp_cap": 9999999,
+    "strength_cap": 99,
+    "inventory_capacity": 20,
+    "foot_ring_slots": 2,
+    "base_hit": 0.92,
+    "base_evade": 0.05,
+    "base_crit": 0.05,
+    "hunger_turns_per_point": 12,
+    "regen_interval": 3,
+    "regen_base_multiplier": 1.6,
+    "xp_multiplier": 1.3,
+    "gold_multiplier": 1.5,
+    "material_quantity_multiplier": 2,
+    "attack_variance": [
+      0.875,
+      1.125
+    ],
+    "damage_cap": 999999999,
+    "max_enhancement": 99
+  },
+  "enemy_baseline": {
+    "hp": 1.0,
+    "attack": 0.85
+  },
+  "difficulty": {
+    "EASY": {
+      "enemy_attack": 0.8,
+      "enemy_hp": 0.8,
+      "enemy_count": 0.85,
+      "enemy_spawn": 0.8,
+      "xp": 1.25,
+      "regen": 1.4,
+      "hunger_rate": 0.8,
+      "food_value": 1.2,
+      "other_items": 1.15,
+      "rare_rate": 1.1,
+      "trap_count": 0.75,
+      "trap_damage": 0.8,
+      "bad_status_duration": 0.8,
+      "gold": 1,
+      "shop": 1,
+      "floor_turn_limit": 1.2
+    },
+    "NORMAL": {
+      "enemy_attack": 1,
+      "enemy_hp": 1,
+      "enemy_count": 1,
+      "enemy_spawn": 1,
+      "xp": 1,
+      "regen": 1,
+      "hunger_rate": 1,
+      "food_value": 1,
+      "other_items": 1,
+      "rare_rate": 1,
+      "trap_count": 1,
+      "trap_damage": 1,
+      "bad_status_duration": 1,
+      "gold": 1,
+      "shop": 1,
+      "floor_turn_limit": 1
+    },
+    "HARD": {
+      "enemy_attack": 1.15,
+      "enemy_hp": 1.15,
+      "enemy_count": 1.1,
+      "enemy_spawn": 1.15,
+      "xp": 1,
+      "regen": 1,
+      "hunger_rate": 1.05,
+      "food_value": 1,
+      "other_items": 0.9,
+      "rare_rate": 0.9,
+      "trap_count": 1.25,
+      "trap_damage": 1.2,
+      "bad_status_duration": 1.2,
+      "gold": 1,
+      "shop": 1,
+      "floor_turn_limit": 0.8
+    }
+  },
+  "rarities": {
+    "C": {
+      "name": "コモン",
+      "color": "#8a8a8a",
+      "price": 200,
+      "slots": 4
+    },
+    "U": {
+      "name": "アンコモン",
+      "color": "#49a45c",
+      "price": 500,
+      "slots": 5
+    },
+    "R": {
+      "name": "レア",
+      "color": "#3d92e8",
+      "price": 1200,
+      "slots": 6
+    },
+    "E": {
+      "name": "エピック",
+      "color": "#a766dc",
+      "price": 2500,
+      "slots": 8
+    },
+    "L": {
+      "name": "レジェンダリー",
+      "color": "#d8a52f",
+      "price": 4500,
+      "slots": 10
+    },
+    "M": {
+      "name": "ミシック",
+      "color": "#e44747",
+      "price": 8000,
+      "slots": 12
+    }
+  },
+  "rarity_weights": [
+    [
+      49,
+      30,
+      15,
+      5,
+      0.9,
+      0.1
+    ],
+    [
+      35,
+      30,
+      22,
+      10,
+      2.5,
+      0.5
+    ],
+    [
+      25,
+      27,
+      26,
+      15,
+      6,
+      1
+    ]
+  ],
+  "attributes": {
+    "F": {
+      "name": "火炎",
+      "color": "#e45d45",
+      "weapon": [
+        {
+          "op": "burn",
+          "value": 0.25
+        }
+      ],
+      "shield": [
+        {
+          "op": "fire_resist",
+          "value": 0.5
+        },
+        {
+          "op": "immune",
+          "value": "burn"
+        }
+      ],
+      "min_floor": 1
+    },
+    "I": {
+      "name": "氷結",
+      "color": "#81d9e9",
+      "weapon": [
+        {
+          "op": "freeze",
+          "value": 0.15
+        }
+      ],
+      "shield": [
+        {
+          "op": "ice_resist",
+          "value": 0.5
+        },
+        {
+          "op": "immune",
+          "value": "freeze"
+        }
+      ],
+      "min_floor": 1
+    },
+    "T": {
+      "name": "雷鳴",
+      "color": "#f6d85b",
+      "weapon": [
+        {
+          "op": "paralyze",
+          "value": 0.2
+        }
+      ],
+      "shield": [
+        {
+          "op": "lightning_resist",
+          "value": 0.5
+        },
+        {
+          "op": "immune",
+          "value": "paralyze"
+        }
+      ],
+      "min_floor": 1
+    },
+    "W": {
+      "name": "疾風",
+      "color": "#74c983",
+      "weapon": [
+        {
+          "op": "extra_attack",
+          "value": 0.2
+        }
+      ],
+      "shield": [
+        {
+          "op": "ranged_resist",
+          "value": 0.3
+        }
+      ],
+      "min_floor": 1
+    },
+    "E": {
+      "name": "大地",
+      "color": "#a68158",
+      "weapon": [
+        {
+          "op": "ignore_def",
+          "value": 0.15
+        }
+      ],
+      "shield": [
+        {
+          "op": "physical_resist",
+          "value": 0.2
+        }
+      ],
+      "min_floor": 1
+    },
+    "L": {
+      "name": "聖光",
+      "color": "#fff3c4",
+      "weapon": [
+        {
+          "op": "drain",
+          "value": 0.1
+        }
+      ],
+      "shield": [
+        {
+          "op": "status_resist",
+          "value": 0.5
+        }
+      ],
+      "min_floor": 5
+    },
+    "D": {
+      "name": "深淵",
+      "color": "#574175",
+      "weapon": [
+        {
+          "op": "drain",
+          "value": 0.15
+        }
+      ],
+      "shield": [
+        {
+          "op": "reflect",
+          "value": 0.2
+        }
+      ],
+      "min_floor": 5
+    }
+  },
+  "status": {
+    "poison": {
+      "duration": 5,
+      "damage_hp_fraction": 0.02,
+      "break_on_hit": false
+    },
+    "venom": {
+      "duration": 5,
+      "damage_hp_fraction": 0.05,
+      "break_on_hit": false
+    },
+    "burn": {
+      "duration": 3,
+      "damage_hp_fraction": 0.03,
+      "break_on_hit": false
+    },
+    "freeze": {
+      "duration": 3,
+      "damage_hp_fraction": 0,
+      "break_on_hit": true
+    },
+    "paralyze": {
+      "duration": 2,
+      "damage_hp_fraction": 0,
+      "break_on_hit": false
+    },
+    "sleep": {
+      "duration": 5,
+      "damage_hp_fraction": 0,
+      "break_on_hit": true
+    },
+    "confusion": {
+      "duration": 8,
+      "damage_hp_fraction": 0,
+      "break_on_hit": false
+    },
+    "slow": {
+      "duration": 10,
+      "damage_hp_fraction": 0,
+      "break_on_hit": false
+    },
+    "haste": {
+      "duration": 10,
+      "damage_hp_fraction": 0,
+      "break_on_hit": false
+    },
+    "seal": {
+      "duration": 15,
+      "damage_hp_fraction": 0,
+      "break_on_hit": false
+    },
+    "blind": {
+      "duration": 10,
+      "damage_hp_fraction": 0,
+      "break_on_hit": false
+    },
+    "hallucination": {
+      "duration": 10,
+      "damage_hp_fraction": 0,
+      "break_on_hit": false
+    },
+    "fear": {
+      "duration": 5,
+      "damage_hp_fraction": 0,
+      "break_on_hit": false
+    },
+    "bind": {
+      "duration": null,
+      "damage_hp_fraction": 0,
+      "break_on_hit": true
+    },
+    "invulnerable": {
+      "duration": 5,
+      "damage_hp_fraction": 0,
+      "break_on_hit": false
+    }
+  },
+  "caps": {
+    "evade": 0.95,
+    "drain": 0.5,
+    "extra_attack": 1,
+    "speed": 2,
+    "hunger_reduction": 0.9,
+    "damage_reduction": 0.95
+  },
+  "economy": {
+    "sell_fraction": 0.5,
+    "warehouse_initial": 10000,
+    "warehouse_max": 10000,
+    "bank_max": 999999999,
+    "enhance_gold_per_plus": 50,
+    "merge_gold": 0,
+    "generic_attribute_gold": 500,
+    "unique_evolution_gold": 500,
+    "warehouse_expansion_slots": 100,
+    "warehouse_expansion_cost": 5000,
+    "equipment_drop_rate": 0.35
+  },
+  "save": {
+    "slots": 3,
+    "schema_version": 1,
+    "key_prefix": "capybara_rogue_v1:"
+  },
+  "xp_curve": {
+    "method": "piecewise_linear_floor",
+    "anchors": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        5,
+        60
+      ],
+      [
+        10,
+        500
+      ],
+      [
+        15,
+        2000
+      ],
+      [
+        20,
+        6000
+      ],
+      [
+        30,
+        30000
+      ],
+      [
+        40,
+        100000
+      ],
+      [
+        50,
+        250000
+      ],
+      [
+        60,
+        500000
+      ],
+      [
+        70,
+        900000
+      ],
+      [
+        80,
+        1500000
+      ],
+      [
+        90,
+        2500000
+      ],
+      [
+        99,
+        4000000
+      ]
+    ]
+  },
+  "indefinite_scaling": {
+    "anchor_floors": [
+      99,
+      150,
+      200,
+      300,
+      500,
+      750,
+      1000
+    ],
+    "hp": [
+      1,
+      1.5,
+      2,
+      3,
+      5,
+      7.5,
+      10
+    ],
+    "attack": [
+      1,
+      1.25,
+      1.5,
+      2,
+      3,
+      4.25,
+      5.5
+    ],
+    "defense": [
+      1,
+      1.1,
+      1.2,
+      1.4,
+      1.8,
+      2.3,
+      2.8
+    ],
+    "after_1000": "linear_last_segment",
+    "stat_cap": 999999999
+  },
+  "balance": {
+    "finite_depth": {
+      "hp": 1.2,
+      "attack": 1.08,
+      "defense": 1.15
+    },
+    "d01_depth": {
+      "hp": 1.4,
+      "attack": 1.1,
+      "defense": 1.2
+    },
+    "hunger_multiplier": 1,
+    "drop_multiplier": 0.7,
+    "meat_multiplier": 0.8,
+    "no_carry_early": {
+      "floors": 3,
+      "hp": 0.85,
+      "attack": 0.85,
+      "count": 0.8
+    },
+    "tutorial_regen_base": 2,
+    "tutorial_hunger_multiplier": 1,
+    "gear_softcap": {
+      "threshold": 20,
+      "weapon": 0.72,
+      "shield": 0.82
+    }
+  },
+  "balance04": {
+    "growth": {
+      "caps": {
+        "normal": 99,
+        "generic": 198,
+        "unique": 297
+      },
+      "rank_order": [
+        "C",
+        "U",
+        "R",
+        "E",
+        "L",
+        "M"
+      ],
+      "weapon_q": {
+        "C": 0.2,
+        "U": 0.23,
+        "R": 0.27,
+        "E": 0.32,
+        "L": 0.4,
+        "M": 0.5
+      },
+      "shield_q_multiplier": 0.8,
+      "coefficients": {
+        "normal": [
+          0,
+          3
+        ],
+        "generic": [
+          45,
+          1.6
+        ],
+        "unique": [
+          90,
+          1
+        ]
+      },
+      "source_rank_for_all_forms": true,
+      "accessory_plus": 0,
+      "display_round_at_end": true,
+      "old_softcap_superseded": true
+    },
+    "fusion": {
+      "normal_target": "max(1,material.plus)",
+      "evolved_target": 1,
+      "scroll_SC08": "max(1,material.plus) regardless target; marks transferable; optional exception not needed for progression",
+      "pot_PO03": "usual target rule plus transferable marks; multiple materials",
+      "material_consumed": true,
+      "overflow": "preview; reject automatic overflow or require confirm",
+      "unique_intrinsic_effect_transfer": false,
+      "curse_unknown": "reject until identified/uncursed",
+      "evolve_plus_reset": 0,
+      "evolve_cost": {
+        "generic": 1000,
+        "unique": 3000
+      },
+      "same_attribute_repeat": false,
+      "field_fusion_turn": 1,
+      "batch_turn_rule": "1 turn per consumed material in normal dungeon or hub 0; military settlement hub 0"
+    },
+    "floor_supply": {
+      "rank_weights": {
+        "D01": [
+          63,
+          29,
+          7,
+          1,
+          0,
+          0
+        ],
+        "D02": [
+          35,
+          33,
+          23,
+          8,
+          1,
+          0
+        ],
+        "D03": [
+          10,
+          18,
+          29,
+          26,
+          16,
+          1
+        ],
+        "D04": [
+          3,
+          8,
+          19,
+          29,
+          38,
+          3
+        ],
+        "D05": [
+          1,
+          4,
+          12,
+          25,
+          55,
+          3
+        ]
+      },
+      "gear_counts": {
+        "D01": {
+          "W": 6,
+          "S": 5
+        },
+        "D02": {
+          "W": 9,
+          "S": 7
+        },
+        "D03": {
+          "W": 14,
+          "S": 13
+        },
+        "D04": {
+          "W": 18,
+          "S": 16
+        },
+        "D05": {
+          "W": 14,
+          "S": 12
+        }
+      },
+      "initial_plus": {
+        "D01": [
+          0,
+          3
+        ],
+        "D02": [
+          2,
+          15
+        ],
+        "D03": [
+          7,
+          40
+        ],
+        "D04": [
+          20,
+          80
+        ],
+        "D05": [
+          30,
+          99
+        ]
+      },
+      "food_roll": [
+        0.7,
+        0.65,
+        0.65,
+        0.65,
+        0.4
+      ],
+      "medicine_healing_roll": [
+        0.65,
+        0.6,
+        0.65,
+        0.9,
+        0.36
+      ],
+      "stone_roll_two_independent": [
+        0.12,
+        0.17,
+        0.26,
+        0.28,
+        0.18
+      ],
+      "scroll_roll_two_independent": [
+        0.01,
+        0.02,
+        0.05,
+        0.1,
+        0.035
+      ],
+      "regular_other_rolls": {
+        "count": 3,
+        "weights": {
+          "accessory": 20,
+          "ordinary_scroll": 20,
+          "staff": 20,
+          "pot": 15,
+          "throw": 10,
+          "material": 15
+        },
+        "status": "provisional, excludes specialized supply and not simulated"
+      },
+      "D03_milestone": "up to two selectable non-sellable stones, one for W and one for S if needed; existing reward items retain unless separately approved",
+      "D06": "local supplies track D01-D05 stage bands; no carry",
+      "D07": "food roll .35, 20/30/40 hunger representative, cannot import food/meat",
+      "D09": "W2/S1 normal, separate 6 shop offers per shop, candidate; not in campaign model",
+      "D10": "D05 late table",
+      "D11": "local stage band table, no carry",
+      "D05_gear_schedule": {
+        "F1_30": {
+          "W": 0,
+          "S": 0
+        },
+        "F31_40": {
+          "W": 2,
+          "S": 2,
+          "plus": [
+            0,
+            1
+          ],
+          "rank_weights": [
+            65,
+            25,
+            8,
+            1.7,
+            0.25,
+            0.05
+          ]
+        },
+        "F41_100": "regular late table; fixed-loadout tactical test deliberately excludes gear growth so dynamic combined validation pending"
+      }
+    },
+    "military": {
+      "floor_count": 30,
+      "W_draws": 70,
+      "S_draws": 45,
+      "comparison_counts": [
+        [
+          40,
+          30
+        ],
+        [
+          70,
+          45
+        ],
+        [
+          100,
+          60
+        ]
+      ],
+      "plus": 1,
+      "rarity_bands": [
+        [
+          1,
+          5,
+          [
+            65,
+            25,
+            8,
+            1.7,
+            0.25,
+            0.05
+          ]
+        ],
+        [
+          6,
+          10,
+          [
+            50,
+            30,
+            15,
+            4,
+            0.8,
+            0.2
+          ]
+        ],
+        [
+          11,
+          20,
+          [
+            35,
+            30,
+            25,
+            8,
+            1.5,
+            0.5
+          ]
+        ],
+        [
+          21,
+          30,
+          [
+            20,
+            25,
+            35,
+            15,
+            4,
+            1
+          ]
+        ]
+      ],
+      "gear_bundles": {
+        "draws_per_bundle": 5,
+        "W_bundles": 14,
+        "S_bundles": 9
+      },
+      "stock": "expedition-only separate compact counts by variant; no floor stacking of 115 single equipment objects",
+      "stock_death": "NORMAL/HARD all lost; EASY no-loss acquired stock, settlement no clear bonus",
+      "withdraw": "allowed to equip, remove from stock atomically, respects 20 category cap; can re-deposit with exact provenance",
+      "settlement": "on clear or select safe stairs return. choose keep warehouse or allocate same-category enhancement; overflow not auto-consumed. no repeated settlement",
+      "loan": "W01/S02 at zero assets, non-saleable and reclaimed at safe exit",
+      "stone_roll_two_independent": 0.2,
+      "clear_stone_selector": "up to one compatible stone W and one S, if needed, consumes entitlement; no sale",
+      "sale": "no sale of D08 salvage or items retaining D08 base provenance; normal merging consumes material; no bulk gold conversion",
+      "unidentified_curse": "gear piles identified, uncursed candidate",
+      "food_roll": 0.65,
+      "healing_roll": 0.38,
+      "extra_spawn_reward": "no equipment from spawned enemies, no bank farming"
+    },
+    "commerce": {
+      "unlock": "D03",
+      "shop_probability": 0.85,
+      "stock_size": 6,
+      "stock_random_each_expedition": true,
+      "reserve": false,
+      "offer_weights": {
+        "stone_common": 24,
+        "stone_rare": 12,
+        "merge_scroll": 10,
+        "merge_pot": 12,
+        "rare_ring": 7,
+        "other_scroll": 15,
+        "food_med": 12,
+        "gear": 8
+      },
+      "price_bands": {
+        "stone_common": 12000,
+        "stone_rare": 24000,
+        "merge_scroll": 24000,
+        "merge_pot": 12000,
+        "rare_ring": 30000,
+        "other_scroll": 4000,
+        "food_med": 1000,
+        "gear": 15000
+      },
+      "price_source": "fixed category price for candidate simulation; final ID-specific pricing needed; avoid buy/sell arbitrage",
+      "deep_common_to_rare_probability": 0.2,
+      "no_unpaid_return": true
+    },
+    "inventory": {
+      "categories": [
+        "weapon",
+        "shield",
+        "accessory",
+        "food",
+        "medicine",
+        "scroll",
+        "staff",
+        "pot",
+        "throw",
+        "material",
+        "meat"
+      ],
+      "each_slots": 20,
+      "equipped_counts": true,
+      "stack_limits": "existing",
+      "pot_nesting": "no nested pot",
+      "warehouse_initial": 100,
+      "warehouse_max": 1000,
+      "military_stock_separate": true,
+      "entry_consumables_model_assumption": 4,
+      "entry_consumable_limit_not_adopted": true
+    },
+    "combat": {
+      "attack": "max(1,4+0.18*(level-1)+0.9*weapon_power+0.18*(strength-8))",
+      "outgoing": "attack*100/(100+effective_enemy_defense)",
+      "incoming": "enemy_attack*60/(60+shield_power)",
+      "maxhp": "min(999,round(15+5*(level-1)+0.025*(level-1)^2)+round(.75*W+1.1*S))",
+      "regen_every_turns": 3,
+      "regen_fraction": 0.016,
+      "existing_effect_caps": "initially keep; drain and area test required",
+      "level_reset": true,
+      "hp_swap": "no increase to current HP on maxHP increase",
+      "effect_test_candidate": "cap total drain per action at 10% maxHP only if real tests show multi-target exploits; not adopted",
+      "enemy_stage_multipliers": {
+        "D01": [
+          0.95,
+          0.9
+        ],
+        "D02": [
+          1,
+          0.85
+        ],
+        "D03": [
+          1.15,
+          0.78
+        ],
+        "D04": [
+          0.98,
+          0.42
+        ],
+        "D05": {
+          "hp": "max(1.65*(1-max(0,F-20)/80),(1.65+1.65*(F-1)/99)*.45)",
+          "attack": "max(1.25*(1-max(0,F-20)/80),(1.2+1.8*(F-1)/99)*.45)",
+          "tactical_multiplier_separate": true
+        },
+        "D06": [
+          0.9,
+          0.75
+        ],
+        "D07": [
+          0.95,
+          0.8
+        ],
+        "D08": [
+          0.45,
+          0.34
+        ],
+        "D09": [
+          0.65,
+          0.6
+        ],
+        "D10": [
+          1,
+          1
+        ],
+        "D11": [
+          1,
+          1
+        ]
+      },
+      "D05_tactical": {
+        "status": "APPROVED_BY_USER_BALANCE05",
+        "weakness_by_family": {
+          "12": "FW",
+          "13": "IF",
+          "14": "TL",
+          "15": "ET",
+          "18": "WT",
+          "19": "FL",
+          "20": "IE",
+          "23": "ED",
+          "26": "FI",
+          "28": "IT",
+          "29": "DL",
+          "30": "ET"
+        },
+        "shield_matched_incoming_factor": 0.78,
+        "mode_parameters": {
+          "EASY": {
+            "neutral": 1,
+            "wrong_element": 0.95,
+            "matched": 1.2,
+            "stage_pressure": 0.85,
+            "regen": 1.4
+          },
+          "NORMAL": {
+            "neutral": 0.82,
+            "wrong_element": 0.73,
+            "matched": 1.6,
+            "stage_pressure": 1.02,
+            "regen": 1
+          },
+          "HARD": {
+            "neutral": 0.7,
+            "wrong_element": 0.78,
+            "matched": 1.8,
+            "stage_pressure": 1,
+            "regen": 1.12
+          }
+        },
+        "swapping": "one turn; one retaliation if adjacent, ordinarily swap in advance",
+        "slow_staff": "ST08 actual slow 10T, expected half enemy speed; cost 1T",
+        "affinity_ui": "enemy detail and combat log; explicitly show effective weak elements; do not gate entry by gear count",
+        "drain": {
+          "tested_encounter_cap_fraction": [
+            0.08,
+            0.04,
+            0.025
+          ],
+          "recommendation": "do not finalize until actual hit-order and stacked mark tests; 2.5% sensitivity reduced HARD solo Light to 15% but NORMAL still 88.75%; not a finalized cap",
+          "evidence": "tactical_drain.csv, drain_final.csv"
+        },
+        "no_gear_lock": true,
+        "equipment_set_targets": {
+          "EASY": "one M normal +99 weapon/shield",
+          "NORMAL": "unique +297 W/S, generic +150 W/S, normal backup +50 and tactical staff/consumables; alternatives permitted",
+          "HARD": "several elemental max sets including strongest; D08 extra collections and D09 supplies, no mandatory all 7"
+        },
+        "HARD_sample_original_enemy_hp_atk": 1.15,
+        "scope": "fixed entry loadout, gear progression excluded; not integrated success rate"
+      },
+      "hunger_turns_per_point": 12
+    },
+    "economy": {
+      "gold_xp_multiplier": 0.55,
+      "keep_existing_stage_clear_rewards": true,
+      "bank_deposit": "recommend deposit most gold before expedition",
+      "shop_restock": "no repeat within same expedition",
+      "normal_sell_fraction": 0.5,
+      "military_sell_fraction": 0,
+      "spawn_reward": "XP 25%, gold 10%, gear 0% for respawn; proposed not tested"
+    },
+    "tactical_enabled": true,
+    "no_loss_easy": false
+  },
+  "balance05": {
+    "d05": {
+      "EASY": {
+        "hp": [
+          0.62,
+          0.78
+        ],
+        "attack": [
+          0.48,
+          0.65
+        ],
+        "regen": 0.032,
+        "status_duration": 0.7,
+        "status_damage": 0.65,
+        "reflect": 0.1,
+        "enemy_count": 0.85,
+        "spawn": 0.7,
+        "food": 0.75,
+        "heal": 0.9,
+        "cure": 0.65
+      },
+      "NORMAL": {
+        "hp": [
+          0.95,
+          1.25
+        ],
+        "attack": [
+          0.67,
+          0.93
+        ],
+        "regen": 0.027,
+        "status_duration": 0.88,
+        "status_damage": 0.8,
+        "reflect": 0.13,
+        "enemy_count": 0.95,
+        "spawn": 0.85,
+        "food": 0.7,
+        "heal": 0.8,
+        "cure": 0.55
+      },
+      "HARD": {
+        "hp": [
+          1.05,
+          1.45
+        ],
+        "attack": [
+          0.76,
+          1.03
+        ],
+        "regen": 0.026,
+        "status_duration": 1,
+        "status_damage": 0.9,
+        "reflect": 0.17,
+        "enemy_count": 1,
+        "spawn": 1,
+        "food": 0.65,
+        "heal": 0.75,
+        "cure": 0.5
+      }
+    },
+    "supply": {
+      "food_ids": [
+        "FO04",
+        "FO05",
+        "FO07"
+      ],
+      "healing_ids": [
+        "ME02",
+        "ME03",
+        "ME04"
+      ],
+      "status_ids": [
+        "ME07",
+        "ME08",
+        "ME13",
+        "ST08",
+        "ST10",
+        "SC14",
+        "SC17"
+      ],
+      "known_gear": [
+        "D01",
+        "D02",
+        "D03",
+        "D04"
+      ],
+      "military_first_room": true,
+      "military_food_guaranteed": true,
+      "D04_pressure": {
+        "spawn": 0.45,
+        "heal_id": "ME03",
+        "cure_roll": 0.8,
+        "regen": 0.033,
+        "late_rank4_probability": 0.25
+      },
+      "no_carry_intro": {
+        "floors": 5,
+        "enemy_count": 0.8,
+        "enemy_attack": 0.72,
+        "gear_known": true,
+        "food_guaranteed": true,
+        "heal_guaranteed": true,
+        "identify_every": 5,
+        "uncurse_every": 7
+      }
+    },
+    "notes": "EASY CASUAL default, optional no-loss; D05 tactical affinities enabled; D01–04 length 10/20/30/50 approved."
+  },
+  "imp03": {
+    "initial_multiplier": 3,
+    "room_area_per_enemy": 7,
+    "room_max": 9,
+    "crow_family": 17,
+    "crow_weight": 0.33,
+    "crow_limit": 1,
+    "crow_flee_actions": 3,
+    "spawn_interval": 10,
+    "spawn_batch": [
+      2,
+      4
+    ],
+    "spawn_tiles_per_enemy": 5,
+    "spawn_min_distance": 4,
+    "normal_preferred_weight": 2,
+    "rank_low_upper": 0.05,
+    "rank_high_upper": 0.9,
+    "infinite_rank_floors": 100,
+    "rank_hp": [
+      1,
+      1.32,
+      1.62,
+      1.95
+    ],
+    "rank_attack": [
+      1,
+      1.3,
+      1.55,
+      1.85
+    ],
+    "rank_defense": [
+      1,
+      1.25,
+      1.5,
+      1.8
+    ],
+    "rank_xp": [
+      1,
+      1.45,
+      2,
+      2.6
+    ],
+    "stages": {
+      "D01": [
+        0.9,
+        0.7,
+        0.9,
+        1,
+        5,
+        18
+      ],
+      "D02": [
+        1.25,
+        0.76,
+        1.05,
+        1.35,
+        15,
+        32
+      ],
+      "D03": [
+        1.65,
+        1.3,
+        1.3,
+        1.7,
+        25,
+        49
+      ],
+      "D04": [
+        2.4,
+        1.7,
+        1.65,
+        2.2,
+        40,
+        72
+      ],
+      "D05": [
+        3.9,
+        2.5,
+        2.2,
+        3,
+        60,
+        120
+      ],
+      "D06": [
+        1.05,
+        0.95,
+        0.95,
+        1.4,
+        5,
+        63
+      ],
+      "D07": [
+        1.25,
+        1.05,
+        1,
+        1.3,
+        12,
+        29
+      ],
+      "D08": [
+        0.8,
+        0.6,
+        0.8,
+        1.15,
+        5,
+        45
+      ],
+      "D09": [
+        1.3,
+        1.03,
+        1.05,
+        1.3,
+        15,
+        35
+      ],
+      "D10": [
+        3.9,
+        2.5,
+        2.2,
+        3,
+        60,
+        120
+      ],
+      "D11": [
+        1.05,
+        0.9,
+        0.95,
+        1.4,
+        5,
+        100
+      ]
+    },
+    "depth_growth": [
+      0.45,
+      0.25,
+      0.3
+    ],
+    "attack_deficit_exponent": 2,
+    "difficulty_requirement": {
+      "EASY": 0.85,
+      "NORMAL": 1,
+      "HARD": 1.15
+    },
+    "food_chance": 0.14,
+    "respawn_food_chance": 0.1,
+    "food_ids": [
+      "FO01",
+      "FO02",
+      "FO03",
+      "FO04"
+    ],
+    "food_weights": [
+      45,
+      35,
+      15,
+      5
+    ],
+    "d01_gear_weights": [
+      58,
+      29,
+      9,
+      3,
+      0.75,
+      0.25
+    ],
+    "d01_first_floor_hp": 0.85,
+    "d01_first_floor_attack": 0.75,
+    "d01_early_danger_weight": 0.5,
+    "early_skill_factor": {
+      "D01": 0.55,
+      "D02": 0.65
+    },
+    "early_regen": {
+      "D01": 0.024,
+      "D02": 0.024
+    },
+    "early_status_duration": {
+      "D01": 0.7,
+      "D02": 0.8
+    },
+    "early_status_damage": {
+      "D01": 0.75,
+      "D02": 0.85
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "project": "かぴばらといっしょ",
+  "phase": "ART-HUB-01",
+  "asset_count": 13,
+  "original_count": 5,
+  "originals": [
+    {
+      "name": "IMG_0166.webp",
+      "bytes": 181924,
+      "sha256": "b1a7f1e882c987f123b4188f77f9d5034f09641728d486d594edc7bbb75ec4d2",
+      "width": 864,
+      "height": 1536
+    },
+    {
+      "name": "IMG_0169.webp",
+      "bytes": 147754,
+      "sha256": "8f022e5f856660c0ce1e2304c0ed7a9e59d5b8964c718a1a6eda918a4fe71fbd",
+      "width": 1536,
+      "height": 864
+    },
+    {
+      "name": "IMG_0170.webp",
+      "bytes": 142064,
+      "sha256": "c18734f422f0672eefaa7e5fce053e656551afe10242373774f201b441485c6f",
+      "width": 1536,
+      "height": 864
+    },
+    {
+      "name": "IMG_0171.webp",
+      "bytes": 236280,
+      "sha256": "72a186bb466675de746f59e1e7d855c98807ba336540215530b9904d44ca0b12",
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "name": "IMG_0172.webp",
+      "bytes": 198250,
+      "sha256": "444a0125cef04d7d8e1c66eb130a25a2d85b98f73d79f89fee90a62ffb090986",
+      "width": 1536,
+      "height": 1536
+    }
+  ],
+  "assets": [
+    {
+      "asset_key": "hub/home",
+      "path": "assets/hub/home.webp",
+      "source": "IMG_0166.webp",
+      "crop_xyxy": [
+        0,
+        0,
+        864,
+        1536
+      ],
+      "width": 864,
+      "height": 1536,
+      "bytes": 171446,
+      "sha256": "a76e51c758aa1e09e3772e40c06bc0293bbdc9190811602af31db139199608cf",
+      "category": "home",
+      "alpha": false
+    },
+    {
+      "asset_key": "hub/portraits/N01",
+      "path": "assets/hub/portraits/N01.webp",
+      "source": "IMG_0171.webp",
+      "crop_xyxy": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "width": 640,
+      "height": 640,
+      "bytes": 83110,
+      "sha256": "c352518e79738bd5d1d6f4c57cdaf5ed40df6c413751bba9619f9d96a755e8be",
+      "category": "portrait",
+      "alpha": true,
+      "npc_id": "N01",
+      "npc_name": "倉庫管理担当のビーバー",
+      "service": "warehouse",
+      "transparent_percent": 31.35
+    },
+    {
+      "asset_key": "hub/backgrounds/N01",
+      "path": "assets/hub/backgrounds/N01.webp",
+      "source": "IMG_0169.webp",
+      "crop_xyxy": [
+        0,
+        0,
+        767,
+        431
+      ],
+      "width": 768,
+      "height": 432,
+      "bytes": 53812,
+      "sha256": "575d25f868ffb6590f03ad5677e59d6a22b1fd38bedd5d7b395ab1f03917110b",
+      "category": "facility_background",
+      "alpha": false,
+      "npc_id": "N01",
+      "npc_name": "倉庫管理担当のビーバー",
+      "service": "warehouse"
+    },
+    {
+      "asset_key": "hub/portraits/N02",
+      "path": "assets/hub/portraits/N02.webp",
+      "source": "IMG_0171.webp",
+      "crop_xyxy": [
+        768,
+        0,
+        1536,
+        768
+      ],
+      "width": 640,
+      "height": 640,
+      "bytes": 60216,
+      "sha256": "581e9f390e8b92b2cab4fbe10b7bb4b55b9c5bf6f4500ac549c01baf7d547cd9",
+      "category": "portrait",
+      "alpha": true,
+      "npc_id": "N02",
+      "npc_name": "銀行員のペンギン",
+      "service": "bank",
+      "transparent_percent": 40.87
+    },
+    {
+      "asset_key": "hub/backgrounds/N02",
+      "path": "assets/hub/backgrounds/N02.webp",
+      "source": "IMG_0169.webp",
+      "crop_xyxy": [
+        769,
+        0,
+        1536,
+        431
+      ],
+      "width": 768,
+      "height": 432,
+      "bytes": 43608,
+      "sha256": "ce52bf059e316092749ebcde5353e62c71a9deffff53e68f0959877dca220e44",
+      "category": "facility_background",
+      "alpha": false,
+      "npc_id": "N02",
+      "npc_name": "銀行員のペンギン",
+      "service": "bank"
+    },
+    {
+      "asset_key": "hub/portraits/N03",
+      "path": "assets/hub/portraits/N03.webp",
+      "source": "IMG_0171.webp",
+      "crop_xyxy": [
+        0,
+        768,
+        768,
+        1536
+      ],
+      "width": 640,
+      "height": 640,
+      "bytes": 94182,
+      "sha256": "d8af9619195e1d2374752471d14ed8449e7315a2b612d7bed14425d573dc7b90",
+      "category": "portrait",
+      "alpha": true,
+      "npc_id": "N03",
+      "npc_name": "商店主のタヌキ",
+      "service": "shop",
+      "transparent_percent": 30.22
+    },
+    {
+      "asset_key": "hub/backgrounds/N03",
+      "path": "assets/hub/backgrounds/N03.webp",
+      "source": "IMG_0169.webp",
+      "crop_xyxy": [
+        0,
+        433,
+        767,
+        864
+      ],
+      "width": 768,
+      "height": 432,
+      "bytes": 47084,
+      "sha256": "2ad0fd04d67290aacf03938a8d27213e156cb035def1678c85af2cba19b359e3",
+      "category": "facility_background",
+      "alpha": false,
+      "npc_id": "N03",
+      "npc_name": "商店主のタヌキ",
+      "service": "shop"
+    },
+    {
+      "asset_key": "hub/portraits/N04",
+      "path": "assets/hub/portraits/N04.webp",
+      "source": "IMG_0172.webp",
+      "crop_xyxy": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "width": 640,
+      "height": 640,
+      "bytes": 80244,
+      "sha256": "9d7b31a1b0a9f85f2cf3b593108d4b27587093b1d74b3f15c1255e93bc03b4bf",
+      "category": "portrait",
+      "alpha": true,
+      "npc_id": "N04",
+      "npc_name": "鍛冶屋のゴリラ",
+      "service": "forge",
+      "transparent_percent": 34.47
+    },
+    {
+      "asset_key": "hub/backgrounds/N04",
+      "path": "assets/hub/backgrounds/N04.webp",
+      "source": "IMG_0170.webp",
+      "crop_xyxy": [
+        0,
+        0,
+        767,
+        431
+      ],
+      "width": 768,
+      "height": 432,
+      "bytes": 47604,
+      "sha256": "689da7fdc9ed779a13d853f1db13edca3b759aa18a21ddd06ea0b1d61ff9d186",
+      "category": "facility_background",
+      "alpha": false,
+      "npc_id": "N04",
+      "npc_name": "鍛冶屋のゴリラ",
+      "service": "forge"
+    },
+    {
+      "asset_key": "hub/portraits/N05",
+      "path": "assets/hub/portraits/N05.webp",
+      "source": "IMG_0172.webp",
+      "crop_xyxy": [
+        768,
+        0,
+        1536,
+        768
+      ],
+      "width": 640,
+      "height": 640,
+      "bytes": 61812,
+      "sha256": "a4dcaa88b959217fefee1124ba50b8dbbf7d985b5905bb88bf3b3afd6ea08fba",
+      "category": "portrait",
+      "alpha": true,
+      "npc_id": "N05",
+      "npc_name": "研究員のフクロウ",
+      "service": "dex",
+      "transparent_percent": 49.84
+    },
+    {
+      "asset_key": "hub/backgrounds/N05",
+      "path": "assets/hub/backgrounds/N05.webp",
+      "source": "IMG_0170.webp",
+      "crop_xyxy": [
+        769,
+        0,
+        1536,
+        431
+      ],
+      "width": 768,
+      "height": 432,
+      "bytes": 45864,
+      "sha256": "26527b533bf71d4520a42a4acd464cfe956a42182549892969f8936245bd4691",
+      "category": "facility_background",
+      "alpha": false,
+      "npc_id": "N05",
+      "npc_name": "研究員のフクロウ",
+      "service": "dex"
+    },
+    {
+      "asset_key": "hub/portraits/N06",
+      "path": "assets/hub/portraits/N06.webp",
+      "source": "IMG_0172.webp",
+      "crop_xyxy": [
+        0,
+        768,
+        768,
+        1536
+      ],
+      "width": 640,
+      "height": 640,
+      "bytes": 67880,
+      "sha256": "6f6279c9067a70a518aee7c0e0d8ab56d8ed9a7b2182f4286ea72555d39848c0",
+      "category": "portrait",
+      "alpha": true,
+      "npc_id": "N06",
+      "npc_name": "冒険管理局長のカピバラ",
+      "service": "dungeons",
+      "transparent_percent": 50.5
+    },
+    {
+      "asset_key": "hub/backgrounds/N06",
+      "path": "assets/hub/backgrounds/N06.webp",
+      "source": "IMG_0170.webp",
+      "crop_xyxy": [
+        0,
+        433,
+        767,
+        864
+      ],
+      "width": 768,
+      "height": 432,
+      "bytes": 44640,
+      "sha256": "70159138a45d22de0f75c94c4e6148bf41ccdaf9a6f65aa1b3c49eda2229d65a",
+      "category": "facility_background",
+      "alpha": false,
+      "npc_id": "N06",
+      "npc_name": "冒険管理局長のカピバラ",
+      "service": "dungeons"
+    }
+  ],
+  "notes": "追加専用キー。既存npcs/N01〜N06は変更しない。",
+  "validation": {
+    "source_sha256_match": true,
+    "unique_asset_count": 13,
+    "decoded_webp_count": 13,
+    "alpha_portraits_only": true,
+    "id_mapping_complete": true,
+    "visual_review": "6 NPC/6 backgrounds, light and dark composites, home source and final layout. Minor original edge cropping and fine fur fringe possible. No in-game test."
+  }
+}

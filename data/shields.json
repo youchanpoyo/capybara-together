@@ -1,0 +1,333 @@
+[
+  {
+    "id": "S01",
+    "name": "段ボール",
+    "rarity": "C",
+    "base": 2,
+    "marks": [],
+    "description": "雨天での運用は推奨されない。",
+    "asset_key": "shields/S01"
+  },
+  {
+    "id": "S02",
+    "name": "鍋の蓋",
+    "rarity": "C",
+    "base": 5,
+    "marks": [],
+    "description": "鍋は別売。",
+    "asset_key": "shields/S02"
+  },
+  {
+    "id": "S03",
+    "name": "まな板",
+    "rarity": "C",
+    "base": 6,
+    "marks": [],
+    "description": "本来は食材の下に敷く。",
+    "asset_key": "shields/S03"
+  },
+  {
+    "id": "S04",
+    "name": "マンホールの蓋",
+    "rarity": "U",
+    "base": 15,
+    "marks": [],
+    "description": "市の所有物である可能性が高い。",
+    "asset_key": "shields/S04"
+  },
+  {
+    "id": "S05",
+    "name": "鉄板",
+    "rarity": "C",
+    "base": 10,
+    "marks": [],
+    "description": "鉄でできている。",
+    "asset_key": "shields/S05"
+  },
+  {
+    "id": "S06",
+    "name": "道路標識",
+    "rarity": "C",
+    "base": 8,
+    "marks": [],
+    "description": "通行を制限できる。",
+    "asset_key": "shields/S06"
+  },
+  {
+    "id": "S07",
+    "name": "工業用耐熱隔壁",
+    "rarity": "U",
+    "base": 16,
+    "marks": [
+      "炎"
+    ],
+    "description": "高温環境下の作業員を保護する。",
+    "asset_key": "shields/S07"
+  },
+  {
+    "id": "S08",
+    "name": "防爆シールドEX-90",
+    "rarity": "R",
+    "base": 25,
+    "marks": [
+      "爆"
+    ],
+    "description": "爆発を想定した防護装備。",
+    "asset_key": "shields/S08"
+  },
+  {
+    "id": "S09",
+    "name": "原子炉用遮蔽板",
+    "rarity": "E",
+    "base": 40,
+    "marks": [
+      "炎",
+      "魔"
+    ],
+    "description": "本来は施設の一部である。",
+    "asset_key": "shields/S09"
+  },
+  {
+    "id": "S10",
+    "name": "超高圧耐衝撃隔壁",
+    "rarity": "R",
+    "base": 28,
+    "marks": [],
+    "description": "撤去の予定はなかった。",
+    "asset_key": "shields/S10"
+  },
+  {
+    "id": "S11",
+    "name": "深海探査艇用耐圧外殻",
+    "rarity": "E",
+    "base": 42,
+    "marks": [
+      "氷"
+    ],
+    "description": "深海探査用。水深は考慮されない。",
+    "asset_key": "shields/S11"
+  },
+  {
+    "id": "S12",
+    "name": "ラウンドシールド",
+    "rarity": "U",
+    "base": 14,
+    "marks": [],
+    "description": "標準的な円盾。",
+    "asset_key": "shields/S12"
+  },
+  {
+    "id": "S13",
+    "name": "ローマ式スクトゥム",
+    "rarity": "R",
+    "base": 24,
+    "marks": [
+      "矢"
+    ],
+    "description": "古代の軍団兵に着想を得た盾。",
+    "asset_key": "shields/S13"
+  },
+  {
+    "id": "S14",
+    "name": "重装騎兵用カイトシールド",
+    "rarity": "R",
+    "base": 26,
+    "marks": [],
+    "description": "騎馬の防護も想定している。",
+    "asset_key": "shields/S14"
+  },
+  {
+    "id": "S15",
+    "name": "王立近衛騎士団制式大盾",
+    "rarity": "E",
+    "base": 38,
+    "marks": [
+      "矢",
+      "錆"
+    ],
+    "description": "王族を守るための盾。王族は同行していない。",
+    "asset_key": "shields/S15"
+  },
+  {
+    "id": "S16",
+    "name": "帝国重装歩兵用城塞盾",
+    "rarity": "E",
+    "base": 45,
+    "marks": [
+      "矢",
+      "爆"
+    ],
+    "description": "移動する城壁として扱われる。",
+    "asset_key": "shields/S16"
+  },
+  {
+    "id": "S17",
+    "name": "機動隊用防護盾",
+    "rarity": "U",
+    "base": 18,
+    "marks": [
+      "矢"
+    ],
+    "description": "集団での運用を想定。単独で使用中。",
+    "asset_key": "shields/S17"
+  },
+  {
+    "id": "S18",
+    "name": "四八式歩兵用防弾盾",
+    "rarity": "R",
+    "base": 25,
+    "marks": [
+      "矢"
+    ],
+    "description": "歩兵の生存率向上を目的とする。",
+    "asset_key": "shields/S18"
+  },
+  {
+    "id": "S19",
+    "name": "特殊部隊用耐弾盾BS-90",
+    "rarity": "R",
+    "base": 30,
+    "marks": [
+      "矢",
+      "避"
+    ],
+    "description": "配備先は公開されていない。",
+    "asset_key": "shields/S19"
+  },
+  {
+    "id": "S20",
+    "name": "九〇式戦車用複合装甲板",
+    "rarity": "E",
+    "base": 45,
+    "marks": [
+      "爆",
+      "矢"
+    ],
+    "description": "戦車の外装部品。車体はない。",
+    "asset_key": "shields/S20"
+  },
+  {
+    "id": "S21",
+    "name": "第七世代爆発反応装甲",
+    "rarity": "E",
+    "base": 48,
+    "marks": [
+      "爆",
+      "反"
+    ],
+    "description": "攻撃への反応が過剰である。",
+    "asset_key": "shields/S21"
+  },
+  {
+    "id": "S22",
+    "name": "戦艦主装甲帯",
+    "rarity": "L",
+    "base": 60,
+    "marks": [
+      "爆",
+      "矢",
+      "錆"
+    ],
+    "description": "艦体防護用。動物への転用は初の事例。",
+    "asset_key": "shields/S22"
+  },
+  {
+    "id": "S23",
+    "name": "試製電磁防護装置EFS-01",
+    "rarity": "L",
+    "base": 58,
+    "marks": [
+      "雷",
+      "反"
+    ],
+    "description": "試験運用中。試験責任者は不明。",
+    "asset_key": "shields/S23"
+  },
+  {
+    "id": "S24",
+    "name": "特別戦略防衛装置「イージス」",
+    "rarity": "M",
+    "base": 80,
+    "marks": [
+      "爆",
+      "矢",
+      "魔"
+    ],
+    "description": "国家防衛用。防衛対象を一頭に限定した。",
+    "asset_key": "shields/S24"
+  },
+  {
+    "id": "S25",
+    "name": "神盾プリトウェン",
+    "rarity": "L",
+    "base": 55,
+    "marks": [
+      "呪",
+      "魔"
+    ],
+    "description": "伝説の王にゆかりのある盾。",
+    "asset_key": "shields/S25"
+  },
+  {
+    "id": "S26",
+    "name": "聖域守護大盾アヴァロン",
+    "rarity": "L",
+    "base": 60,
+    "marks": [
+      "癒",
+      "呪"
+    ],
+    "description": "聖域を守る。所有者の周囲が聖域となる。",
+    "asset_key": "shields/S26"
+  },
+  {
+    "id": "S27",
+    "name": "冥界断絶盾タルタロス",
+    "rarity": "L",
+    "base": 65,
+    "marks": [
+      "毒",
+      "反"
+    ],
+    "description": "冥界からの干渉を断つ。",
+    "asset_key": "shields/S27"
+  },
+  {
+    "id": "S28",
+    "name": "不滅神装スヴェル",
+    "rarity": "L",
+    "base": 65,
+    "marks": [
+      "炎",
+      "錆"
+    ],
+    "description": "神話級の熱を想定する。",
+    "asset_key": "shields/S28"
+  },
+  {
+    "id": "S29",
+    "name": "天界絶対神盾アイギス",
+    "rarity": "M",
+    "base": 85,
+    "marks": [
+      "魔",
+      "呪",
+      "癒"
+    ],
+    "description": "神々の防衛装備。譲渡の経緯は非公開。",
+    "asset_key": "shields/S29"
+  },
+  {
+    "id": "S30",
+    "name": "原初世界防壁アトラス",
+    "rarity": "M",
+    "base": 90,
+    "marks": [
+      "爆",
+      "矢",
+      "反"
+    ],
+    "description": "世界を支えたとされる。世界より小さい。",
+    "asset_key": "shields/S30"
+  }
+]

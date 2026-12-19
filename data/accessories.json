@@ -1,0 +1,276 @@
+[
+  {
+    "id": "A01",
+    "name": "医療用識別バンド",
+    "rarity": "C",
+    "effects": [
+      {
+        "op": "regen_mult",
+        "value": 1.5
+      }
+    ],
+    "description": "退院手続きが終わっていない。",
+    "asset_key": "accessories/A01"
+  },
+  {
+    "id": "A02",
+    "name": "純金製足輪",
+    "rarity": "U",
+    "effects": [
+      {
+        "op": "gold_mult",
+        "value": 1.5
+      }
+    ],
+    "description": "資産価値を備えた足輪。",
+    "asset_key": "accessories/A02"
+  },
+  {
+    "id": "A03",
+    "name": "矯正用足枷",
+    "rarity": "U",
+    "effects": [
+      {
+        "op": "knockback_immune",
+        "value": true
+      }
+    ],
+    "description": "支給された理由は本人に開示されていない。",
+    "asset_key": "accessories/A03"
+  },
+  {
+    "id": "A04",
+    "name": "GPS発信器",
+    "rarity": "R",
+    "effects": [
+      {
+        "op": "reveal_enemies",
+        "value": true
+      }
+    ],
+    "description": "所在の把握を目的とする。",
+    "asset_key": "accessories/A04"
+  },
+  {
+    "id": "A05",
+    "name": "電子監視用足輪",
+    "rarity": "R",
+    "effects": [
+      {
+        "op": "reveal_traps",
+        "value": true
+      }
+    ],
+    "description": "行動範囲を監視する。監視される側にも情報が提供される。",
+    "asset_key": "accessories/A05"
+  },
+  {
+    "id": "A06",
+    "name": "軍用認識票",
+    "rarity": "U",
+    "effects": [
+      {
+        "op": "xp_mult",
+        "value": 1.5
+      }
+    ],
+    "description": "身元確認用。階級は未記入。",
+    "asset_key": "accessories/A06"
+  },
+  {
+    "id": "A07",
+    "name": "生体活動抑制バンド",
+    "rarity": "R",
+    "effects": [
+      {
+        "op": "hunger_mult",
+        "value": 0.5
+      }
+    ],
+    "description": "維持費の削減を目的とする。",
+    "asset_key": "accessories/A07"
+  },
+  {
+    "id": "A08",
+    "name": "戦術用暗視装置NV-04",
+    "rarity": "R",
+    "effects": [
+      {
+        "op": "corridor_vision",
+        "value": 2
+      }
+    ],
+    "description": "暗所での活動を補助する。",
+    "asset_key": "accessories/A08"
+  },
+  {
+    "id": "A09",
+    "name": "神経反応補助装置",
+    "rarity": "E",
+    "effects": [
+      {
+        "op": "evade_add",
+        "value": 0.2
+      }
+    ],
+    "description": "反応速度を改善する。",
+    "asset_key": "accessories/A09"
+  },
+  {
+    "id": "A10",
+    "name": "自動物資識別端末",
+    "rarity": "E",
+    "effects": [
+      {
+        "op": "reveal_items",
+        "value": true
+      },
+      {
+        "op": "reveal_stairs",
+        "value": true
+      }
+    ],
+    "description": "現在階の道具と階段の位置を把握する。物資の正体は最初から判明している。",
+    "asset_key": "accessories/A10"
+  },
+  {
+    "id": "A11",
+    "name": "生体防護装置BC-12",
+    "rarity": "R",
+    "effects": [
+      {
+        "op": "immune",
+        "value": [
+          "poison",
+          "venom"
+        ]
+      }
+    ],
+    "description": "試験環境より安全な場所は確認されていない。",
+    "asset_key": "accessories/A11"
+  },
+  {
+    "id": "A12",
+    "name": "特殊神経安定装置",
+    "rarity": "E",
+    "effects": [
+      {
+        "op": "immune",
+        "value": [
+          "confusion",
+          "sleep"
+        ]
+      }
+    ],
+    "description": "落ち着きが得られる。",
+    "asset_key": "accessories/A12"
+  },
+  {
+    "id": "A13",
+    "name": "透過の足輪",
+    "rarity": "E",
+    "effects": [
+      {
+        "op": "wall_walk",
+        "value": true
+      }
+    ],
+    "description": "壁が移動の制約ではなくなる。",
+    "asset_key": "accessories/A13"
+  },
+  {
+    "id": "A14",
+    "name": "遠投の足輪",
+    "rarity": "U",
+    "effects": [
+      {
+        "op": "throw_pierce",
+        "value": true
+      }
+    ],
+    "description": "物資の回収は考慮されていない。",
+    "asset_key": "accessories/A14"
+  },
+  {
+    "id": "A15",
+    "name": "反重力制御環",
+    "rarity": "E",
+    "effects": [
+      {
+        "op": "water_walk",
+        "value": true
+      }
+    ],
+    "description": "水面を歩行可能。泳ぐ必要がない。",
+    "asset_key": "accessories/A15"
+  },
+  {
+    "id": "A16",
+    "name": "神速の足輪",
+    "rarity": "L",
+    "effects": [
+      {
+        "op": "extra_turn_chance",
+        "value": 0.25
+      }
+    ],
+    "description": "本人の体型からは想像しにくい速度を実現する。",
+    "asset_key": "accessories/A16"
+  },
+  {
+    "id": "A17",
+    "name": "聖域守護神環",
+    "rarity": "L",
+    "effects": [
+      {
+        "op": "status_resist",
+        "value": 0.75
+      }
+    ],
+    "description": "神の保護対象に登録されている。",
+    "asset_key": "accessories/A17"
+  },
+  {
+    "id": "A18",
+    "name": "冥界渡航許可証",
+    "rarity": "L",
+    "effects": [
+      {
+        "op": "enemy_detection_mult",
+        "value": 0.5
+      }
+    ],
+    "description": "冥界における移動が認められている。",
+    "asset_key": "accessories/A18"
+  },
+  {
+    "id": "A19",
+    "name": "身代わりの足輪",
+    "rarity": "E",
+    "effects": [
+      {
+        "op": "revive_once",
+        "value": true
+      }
+    ],
+    "description": "死亡手続きを一度だけ取り消す。",
+    "asset_key": "accessories/A19"
+  },
+  {
+    "id": "A20",
+    "name": "因果律干渉装置「ラプラス」",
+    "rarity": "M",
+    "effects": [
+      {
+        "op": "crit_add",
+        "value": 0.25
+      },
+      {
+        "op": "evade_add",
+        "value": 0.25
+      }
+    ],
+    "description": "結果を先に変更する。",
+    "asset_key": "accessories/A20"
+  }
+]

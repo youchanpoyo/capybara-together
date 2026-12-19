@@ -1,0 +1,302 @@
+[
+  {
+    "id": "AC01",
+    "name": "はじめてのおつかい",
+    "metric": "clears",
+    "threshold": 1
+  },
+  {
+    "id": "AC02",
+    "name": "石器時代の到達点",
+    "metric": "weapon_W01_kills",
+    "threshold": 10
+  },
+  {
+    "id": "AC03",
+    "name": "民間人",
+    "metric": "normal_runs",
+    "threshold": 1
+  },
+  {
+    "id": "AC04",
+    "name": "過剰防衛",
+    "metric": "kills",
+    "threshold": 1000
+  },
+  {
+    "id": "AC05",
+    "name": "生態系への重大な影響",
+    "metric": "kills",
+    "threshold": 10000
+  },
+  {
+    "id": "AC06",
+    "name": "学習能力に疑義あり",
+    "metric": "same_trap_deaths",
+    "threshold": 10
+  },
+  {
+    "id": "AC07",
+    "name": "経済活動",
+    "metric": "gold_spent",
+    "threshold": 1000000
+  },
+  {
+    "id": "AC08",
+    "name": "経済活動の一環",
+    "metric": "thefts",
+    "threshold": 10
+  },
+  {
+    "id": "AC09",
+    "name": "資産運用の失敗",
+    "metric": "lost_gold_one_run",
+    "threshold": 100000
+  },
+  {
+    "id": "AC10",
+    "name": "兵站上の問題",
+    "metric": "starvation_deaths",
+    "threshold": 10
+  },
+  {
+    "id": "AC11",
+    "name": "身元不明",
+    "metric": "no_carry_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC12",
+    "name": "所有権の所在",
+    "metric": "mythic_found",
+    "threshold": 1
+  },
+  {
+    "id": "AC13",
+    "name": "遺失物",
+    "metric": "registered_recovered",
+    "threshold": 1
+  },
+  {
+    "id": "AC14",
+    "name": "業務継続中",
+    "metric": "runs",
+    "threshold": 100
+  },
+  {
+    "id": "AC15",
+    "name": "調査対象",
+    "metric": "deaths",
+    "threshold": 100
+  },
+  {
+    "id": "AC16",
+    "name": "特記事項なし",
+    "metric": "no_damage_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC17",
+    "name": "初回研修修了",
+    "metric": "tutorial_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC18",
+    "name": "不法投棄ではない",
+    "metric": "D01_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC19",
+    "name": "社会復帰",
+    "metric": "D02_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC20",
+    "name": "終戦確認",
+    "metric": "D03_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC21",
+    "name": "研究成果",
+    "metric": "D04_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC22",
+    "name": "神々の事後処理",
+    "metric": "D05_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC23",
+    "name": "持参物なし",
+    "metric": "D06_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC24",
+    "name": "配給停止",
+    "metric": "D07_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC25",
+    "name": "演習終了",
+    "metric": "D08_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC26",
+    "name": "商業活動の完了",
+    "metric": "D09_clear",
+    "threshold": 1
+  },
+  {
+    "id": "AC27",
+    "name": "現金主義",
+    "metric": "gold_saved",
+    "threshold": 1000000
+  },
+  {
+    "id": "AC28",
+    "name": "収納の専門家",
+    "metric": "warehouse_count",
+    "threshold": 100
+  },
+  {
+    "id": "AC29",
+    "name": "初の加工",
+    "metric": "enhances",
+    "threshold": 1
+  },
+  {
+    "id": "AC30",
+    "name": "過剰な加工",
+    "metric": "enhance_max",
+    "threshold": 99
+  },
+  {
+    "id": "AC31",
+    "name": "物資の統合",
+    "metric": "merges",
+    "threshold": 10
+  },
+  {
+    "id": "AC32",
+    "name": "属性付与",
+    "metric": "attributes",
+    "threshold": 1
+  },
+  {
+    "id": "AC33",
+    "name": "特別仕様",
+    "metric": "evolutions",
+    "threshold": 1
+  },
+  {
+    "id": "AC34",
+    "name": "兵器開発計画",
+    "metric": "evolutions",
+    "threshold": 30
+  },
+  {
+    "id": "AC35",
+    "name": "開発終了",
+    "metric": "distinct_evolutions",
+    "threshold": 90
+  },
+  {
+    "id": "AC36",
+    "name": "武器管理責任者",
+    "metric": "weapon_dex",
+    "threshold": 50
+  },
+  {
+    "id": "AC37",
+    "name": "防護責任者",
+    "metric": "shield_dex",
+    "threshold": 30
+  },
+  {
+    "id": "AC38",
+    "name": "足元確認",
+    "metric": "accessory_dex",
+    "threshold": 20
+  },
+  {
+    "id": "AC39",
+    "name": "生物分類学",
+    "metric": "monster_dex",
+    "threshold": 120
+  },
+  {
+    "id": "AC40",
+    "name": "物資管理局",
+    "metric": "item_dex",
+    "threshold": 110
+  },
+  {
+    "id": "AC41",
+    "name": "深度100認定",
+    "metric": "infinite_floor",
+    "threshold": 100
+  },
+  {
+    "id": "AC42",
+    "name": "深度200認定",
+    "metric": "infinite_floor",
+    "threshold": 200
+  },
+  {
+    "id": "AC43",
+    "name": "深度300認定",
+    "metric": "infinite_floor",
+    "threshold": 300
+  },
+  {
+    "id": "AC44",
+    "name": "深度500認定",
+    "metric": "infinite_floor",
+    "threshold": 500
+  },
+  {
+    "id": "AC45",
+    "name": "深度750認定",
+    "metric": "infinite_floor",
+    "threshold": 750
+  },
+  {
+    "id": "AC46",
+    "name": "深度1000認定",
+    "metric": "infinite_floor",
+    "threshold": 1000
+  },
+  {
+    "id": "AC47",
+    "name": "深度2000認定",
+    "metric": "infinite_floor",
+    "threshold": 2000
+  },
+  {
+    "id": "AC48",
+    "name": "深度5000認定",
+    "metric": "infinite_floor",
+    "threshold": 5000
+  },
+  {
+    "id": "AC49",
+    "name": "深度10000認定",
+    "metric": "infinite_floor",
+    "threshold": 10000
+  },
+  {
+    "id": "AC50",
+    "name": "通常業務の範囲外",
+    "metric": "level_max",
+    "threshold": 99
+  }
+]

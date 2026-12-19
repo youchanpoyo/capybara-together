@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "EV001",
+    "source": "W01",
+    "attribute": "T",
+    "name": "雷光巨大岩石「サンダーボール」",
+    "rarity": "E",
+    "base": 23.0,
+    "effects": [
+      {
+        "op": "paralyze",
+        "value": 0.4
+      }
+    ],
+    "description": "雷を帯びた大きな石。",
+    "asset_key": "evolutions/EV001"
+  },
+  {
+    "id": "EV002",
+    "source": "W01",
+    "attribute": "D",
+    "name": "闇の二連石",
+    "rarity": "E",
+    "base": 23.0,
+    "effects": [
+      {
+        "op": "extra_attack",
+        "value": 1
+      }
+    ],
+    "description": "個数が増えたことにより1個は投げれる。",
+    "asset_key": "evolutions/EV002"
+  },
+  {
+    "id": "EV003",
+    "source": "W01",
+    "attribute": "E",
+    "name": "原初大陸岩塊",
+    "rarity": "L",
+    "base": 23.0,
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.3
+      }
+    ],
+    "description": "大陸の一部である。",
+    "asset_key": "evolutions/EV003"
+  },
+  {
+    "id": "EV004",
+    "source": "W02",
+    "attribute": "E",
+    "name": "超高密度純鉄塊",
+    "rarity": "R",
+    "base": 26.0,
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.3
+      }
+    ],
+    "description": "鉄より硬い。",
+    "asset_key": "evolutions/EV004"
+  },
+  {
+    "id": "EV005",
+    "source": "W03",
+    "attribute": "F",
+    "name": "灼熱拳装イグニス",
+    "rarity": "E",
+    "base": 24.0,
+    "effects": [
+      {
+        "op": "burn",
+        "value": 0.5
+      }
+    ],
+    "description": "ロマン。高温。",
+    "asset_key": "evolutions/EV005"
+  },
+  {
+    "id": "EV006",
+    "source": "W03",
+    "attribute": "L",
+    "name": "神拳装セラフィム",
+    "rarity": "L",
+    "base": 24.0,
+    "effects": [
+      {
+        "op": "drain",
+        "value": 0.25
+      }
+    ],
+    "description": "神々の拳。拳はない。",
+    "asset_key": "evolutions/EV006"
+  },
+  {
+    "id": "EV007",
+    "source": "W04",
+    "attribute": "E",
+    "name": "超高強度構造用コンクリート塊",
+    "rarity": "R",
+    "base": 28.0,
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.3
+      }
+    ],
+    "description": "建築基準を大幅に上回る。",
+    "asset_key": "evolutions/EV007"
+  },
+  {
+    "id": "EV008",
+    "source": "W05",
+    "attribute": "T",
+    "name": "高圧通電鋼管",
+    "rarity": "R",
+    "base": 27.0,
+    "effects": [
+      {
+        "op": "paralyze",
+        "value": 0.4
+      }
+    ],
+    "description": "用途は配管ではなくなった。",
+    "asset_key": "evolutions/EV008"
+  },
+  {
+    "id": "EV009",
+    "source": "W07",
+    "attribute": "E",
+    "name": "超硬合金六角レンチ",
+    "rarity": "R",
+    "base": 22.0,
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.5
+      }
+    ],
+    "description": "修理する予定はない。",
+    "asset_key": "evolutions/EV009"
+  },
+  {
+    "id": "EV010",
+    "source": "W08",
+    "attribute": "D",
+    "name": "黒鋼解体具バール",
+    "rarity": "E",
+    "base": 30.0,
+    "effects": [
+      {
+        "op": "dig",
+        "value": true
+      },
+      {
+        "op": "drain",
+        "value": 0.2
+      }
+    ],
+    "description": "証拠品の返還が認められた。",
+    "asset_key": "evolutions/EV010"
+  },
+  {
+    "id": "EV011",
+    "source": "W08",
+    "attribute": "E",
+    "name": "超重構造物解体用バール",
+    "rarity": "E",
+    "base": 30.0,
+    "effects": [
+      {
+        "op": "dig",
+        "value": true
+      },
+      {
+        "op": "ignore_def",
+        "value": 0.3
+      }
+    ],
+    "description": "解体対象に制限はない。",
+    "asset_key": "evolutions/EV011"
+  },
+  {
+    "id": "EV012",
+    "source": "W10",
+    "attribute": "T",
+    "name": "超高出力電磁インパクトレンチ",
+    "rarity": "E",
+    "base": 35.7,
+    "effects": [
+      {
+        "op": "extra_attack",
+        "value": 0.5
+      },
+      {
+        "op": "paralyze",
+        "value": 0.3
+      }
+    ],
+    "description": "作業効率の向上に成功した。",
+    "asset_key": "evolutions/EV012"
+  },
+  {
+    "id": "EV013",
+    "source": "W11",
+    "attribute": "E",
+    "name": "HRX-900超重救助用油圧展開装置",
+    "rarity": "E",
+    "base": 50.3,
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.5
+      }
+    ],
+    "description": "救助対象の生存は評価対象外となった。",
+    "asset_key": "evolutions/EV013"
+  },
+  {
+    "id": "EV014",
+    "source": "W12",
+    "attribute": "T",
+    "name": "DR-9800電磁地殻掘削機",
+    "rarity": "L",
+    "base": 48.3,
+    "effects": [
+      {
+        "op": "dig",
+        "value": true
+      },
+      {
+        "op": "paralyze",
+        "value": 0.5
+      }
+    ],
+    "description": "地殻を対象とする。地表の生物にも対応。",
+    "asset_key": "evolutions/EV014"
+  },
+  {
+    "id": "EV015",
+    "source": "W13",
+    "attribute": "E",
+    "name": "HB-9000超重構造物破砕槌",
+    "rarity": "E",
+    "base": 40.7,
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.5
+      }
+    ],
+    "description": "解体届の提出が必要とされる。",
+    "asset_key": "evolutions/EV015"
+  },
+  {
+    "id": "EV016",
+    "source": "W14",
+    "attribute": "E",
+    "name": "超重力式圧壊装置「グラビトン」",
+    "rarity": "L",
+    "base": 73.8,
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.7
+      }
+    ],
+    "description": "厚みを限りなくゼロに近づける。",
+    "asset_key": "evolutions/EV016"
+  },
+  {
+    "id": "EV017",
+    "source": "W15",
+    "attribute": "L",
+    "name": "聖天マチェット",
+    "rarity": "L",
+    "base": 36.7,
+    "effects": [
+      {
+        "op": "drain",
+        "value": 0.25
+      }
+    ],
+    "description": "天界の開拓事業で使用された。",
+    "asset_key": "evolutions/EV017"
+  },
+  {
+    "id": "EV018",
+    "source": "W15",
+    "attribute": "D",
+    "name": "血刃マチェット",
+    "rarity": "E",
+    "base": 36.7,
+    "effects": [
+      {
+        "op": "drain",
+        "value": 0.35
+      }
+    ],
+    "description": "刃に付着したものは所有者の栄養となる。",
+    "asset_key": "evolutions/EV018"
+  },
+  {
+    "id": "EV019",
+    "source": "W16",
+    "attribute": "W",
+    "name": "風断ククリ",
+    "rarity": "E",
+    "base": 38.7,
+    "effects": [
+      {
+        "op": "extra_attack",
+        "value": 0.5
+      }
+    ],
+    "description": "空気の抵抗を無視する。",
+    "asset_key": "evolutions/EV019"
+  },
+  {
+    "id": "EV020",
+    "source": "W17",
+    "attribute": "I",
+    "name": "白銀氷刃サーベル",
+    "rarity": "E",
+    "base": 40.7,
+    "effects": [
+      {
+        "op": "freeze",
+        "value": 0.4
+      }
+    ],
+    "description": "敵を低温状態で保存できる。",
+    "asset_key": "evolutions/EV020"
+  },
+  {
+    "id": "EV021",
+    "source": "W18",
+    "attribute": "F",
+    "name": "獄炎大剣ツヴァイヘンダー",
+    "rarity": "L",
+    "base": 52.3,
+    "effects": [
+      {
+        "op": "arc3",
+        "value": true
+      },
+      {
+        "op": "burn",
+        "value": 0.5
+      }
+    ],
+    "description": "焼却処理と戦闘を兼ねる。",
+    "asset_key": "evolutions/EV021"
+  },
+  {
+    "id": "EV022",
+    "source": "W19",
+    "attribute": "D",
+    "name": "終刑魔剣「デスセンテンス」",
+    "rarity": "L",
+    "base": 56.3,
+    "effects": [
+      {
+        "op": "crit_add",
+        "value": 0.5
+      }
+    ],
+    "description": "判決と執行を同時に行う。",
+    "asset_key": "evolutions/EV022"
+  },
+  {
+    "id": "EV023",
+    "source": "W20",
+    "attribute": "D",
+    "name": "妖刀村正",
+    "rarity": "M",
+    "base": 76.8,
+    "effects": [
+      {
+        "op": "drain",
+        "value": 0.35
+      },
+      {
+        "op": "crit_add",
+        "value": 0.3
+      }
+    ],
+    "description": "妖刀としての性質が確定した。所有者は草食である。",
+    "asset_key": "evolutions/EV023"
+  },
+  {
+    "id": "EV024",
+    "source": "W20",
+    "attribute": "L",
+    "name": "名刀村正",
+    "rarity": "L",
+    "base": 76.8,
+    "effects": [
+      {
+        "op": "sure_hit",
+        "value": true
+      },
+      {
+        "op": "crit_add",
+        "value": 0.4
+      }
+    ],
+    "description": "由緒正しき名刀。ただし飼育動物への譲渡記録はない。",
+    "asset_key": "evolutions/EV024"
+  },
+  {
+    "id": "EV025",
+    "source": "W21",
+    "attribute": "L",
+    "name": "神聖王国最高騎士団大剣",
+    "rarity": "L",
+    "base": 72.8,
+    "effects": [
+      {
+        "op": "arc3",
+        "value": true
+      },
+      {
+        "op": "drain",
+        "value": 0.25
+      }
+    ],
+    "description": "最高位の騎士に授与される。異例の人事となった。",
+    "asset_key": "evolutions/EV025"
+  },
+  {
+    "id": "EV026",
+    "source": "W22",
+    "attribute": "I",
+    "name": "永久凍鋼ダマスカス",
+    "rarity": "E",
+    "base": 59.3,
+    "effects": [
+      {
+        "op": "freeze",
+        "value": 0.5
+      }
+    ],
+    "description": "永久凍結の技術で鍛造された。",
+    "asset_key": "evolutions/EV026"
+  },
+  {
+    "id": "EV027",
+    "source": "W23",
+    "attribute": "T",
+    "name": "雷撃星槌モーニングスター",
+    "rarity": "E",
+    "base": 40.7,
+    "effects": [
+      {
+        "op": "paralyze",
+        "value": 0.5
+      }
+    ],
+    "description": "装甲の有無にかかわらず対応する。",
+    "asset_key": "evolutions/EV027"
+  },
+  {
+    "id": "EV028",
+    "source": "W24",
+    "attribute": "E",
+    "name": "重装甲粉砕槌ベク・ド・コルバン",
+    "rarity": "E",
+    "base": 54.3,
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.6
+      }
+    ],
+    "description": "装甲の存在理由を再検討させる。",
+    "asset_key": "evolutions/EV028"
+  },
+  {
+    "id": "EV029",
+    "source": "W25",
+    "attribute": "D",
+    "name": "冥獄拘束鎖",
+    "rarity": "E",
+    "base": 42.7,
+    "effects": [
+      {
+        "op": "bind",
+        "value": 0.3
+      }
+    ],
+    "description": "回収対象が増えた。",
+    "asset_key": "evolutions/EV029"
+  },
+  {
+    "id": "EV030",
+    "source": "W26",
+    "attribute": "W",
+    "name": "天翔戦戟ハルバード",
+    "rarity": "E",
+    "base": 56.3,
+    "effects": [
+      {
+        "op": "pierce",
+        "value": true
+      },
+      {
+        "op": "extra_attack",
+        "value": 0.4
+      }
+    ],
+    "description": "飛行能力は付随しない。",
+    "asset_key": "evolutions/EV030"
+  },
+  {
+    "id": "EV031",
+    "source": "W29",
+    "attribute": "L",
+    "name": "天命皇極聖龍偃月刀",
+    "rarity": "M",
+    "base": 94.0,
+    "effects": [
+      {
+        "op": "arc3",
+        "value": true
+      },
+      {
+        "op": "drain",
+        "value": 0.25
+      }
+    ],
+    "description": "天命を受けた覇王の証。飼育記録に追記された。",
+    "asset_key": "evolutions/EV031"
+  },
+  {
+    "id": "EV032",
+    "source": "W30",
+    "attribute": "D",
+    "name": "魔天無双覇戟・方天画戟",
+    "rarity": "M",
+    "base": 98.0,
+    "effects": [
+      {
+        "op": "pierce",
+        "value": true
+      },
+      {
+        "op": "drain",
+        "value": 0.3
+      }
+    ],
+    "description": "魔界を制した武人の武器。現在は温厚な動物が装備。",
+    "asset_key": "evolutions/EV032"
+  },
+  {
+    "id": "EV033",
+    "source": "W31",
+    "attribute": "F",
+    "name": "M29ヘルファイア",
+    "rarity": "E",
+    "base": 40.7,
+    "effects": [
+      {
+        "op": "burn",
+        "value": 0.5
+      },
+      {
+        "op": "crit_add",
+        "value": 0.2
+      }
+    ],
+    "description": "名称が変更された。",
+    "asset_key": "evolutions/EV033"
+  },
+  {
+    "id": "EV034",
+    "source": "W32",
+    "attribute": "I",
+    "name": "M870極低温制圧型",
+    "rarity": "E",
+    "base": 52.3,
+    "effects": [
+      {
+        "op": "arc3",
+        "value": true
+      },
+      {
+        "op": "freeze",
+        "value": 0.4
+      }
+    ],
+    "description": "対象を低温にて制圧する。",
+    "asset_key": "evolutions/EV034"
+  },
+  {
+    "id": "EV035",
+    "source": "W33",
+    "attribute": "T",
+    "name": "四六式改・電磁加速自動小銃",
+    "rarity": "E",
+    "base": 54.3,
+    "effects": [
+      {
+        "op": "extra_attack",
+        "value": 0.4
+      },
+      {
+        "op": "paralyze",
+        "value": 0.4
+      }
+    ],
+    "description": "更新された制式装備。配備数一。",
+    "asset_key": "evolutions/EV035"
+  },
+  {
+    "id": "EV036",
+    "source": "W34",
+    "attribute": "W",
+    "name": "九八式改・超高速貫通狙撃銃",
+    "rarity": "L",
+    "base": 70.8,
+    "effects": [
+      {
+        "op": "pierce",
+        "value": true
+      },
+      {
+        "op": "ignore_def",
+        "value": 0.6
+      }
+    ],
+    "description": "装甲による防護効果が検討対象から外れた。",
+    "asset_key": "evolutions/EV036"
+  },
+  {
+    "id": "EV037",
+    "source": "W35",
+    "attribute": "F",
+    "name": "M2灼熱制圧重機関銃",
+    "rarity": "L",
+    "base": 73.8,
+    "effects": [
+      {
+        "op": "extra_attack",
+        "value": 0.5
+      },
+      {
+        "op": "burn",
+        "value": 0.5
+      }
+    ],
+    "description": "制圧区域の温度が上昇する。",
+    "asset_key": "evolutions/EV037"
+  },
+  {
+    "id": "EV038",
+    "source": "W36",
+    "attribute": "T",
+    "name": "試製七二式電磁航空機関砲",
+    "rarity": "M",
+    "base": 91.0,
+    "effects": [
+      {
+        "op": "arc3",
+        "value": true
+      },
+      {
+        "op": "paralyze",
+        "value": 0.5
+      }
+    ],
+    "description": "航空機への搭載は依然として省略されている。",
+    "asset_key": "evolutions/EV038"
+  },
+  {
+    "id": "EV039",
+    "source": "W37",
+    "attribute": "E",
+    "name": "九九式超重装甲粉砕砲",
+    "rarity": "L",
+    "base": 76.8,
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.7
+      }
+    ],
+    "description": "重装甲の存在を前提としない。",
+    "asset_key": "evolutions/EV039"
+  },
+  {
+    "id": "EV040",
+    "source": "W38",
+    "attribute": "F",
+    "name": "試製一八〇粍超高熱滑腔砲",
+    "rarity": "L",
+    "base": 78.8,
+    "effects": [
+      {
+        "op": "pierce",
+        "value": true
+      },
+      {
+        "op": "burn",
+        "value": 0.5
+      }
+    ],
+    "description": "施設外での運用は許可されていない。",
+    "asset_key": "evolutions/EV040"
+  },
+  {
+    "id": "EV041",
+    "source": "W39",
+    "attribute": "I",
+    "name": "二〇三粍極低温広域制圧榴弾砲",
+    "rarity": "L",
+    "base": 80.8,
+    "effects": [
+      {
+        "op": "arc3",
+        "value": true
+      },
+      {
+        "op": "freeze",
+        "value": 0.5
+      }
+    ],
+    "description": "広域冷却装置として申請された。",
+    "asset_key": "evolutions/EV041"
+  },
+  {
+    "id": "EV042",
+    "source": "W40",
+    "attribute": "E",
+    "name": "九二糎九連装超弩級艦砲",
+    "rarity": "M",
+    "base": 101.0,
+    "effects": [
+      {
+        "op": "arc3",
+        "value": true
+      },
+      {
+        "op": "ignore_def",
+        "value": 0.5
+      }
+    ],
+    "description": "砲身が増えた。艦艇の追加は見送られた。",
+    "asset_key": "evolutions/EV042"
+  },
+  {
+    "id": "EV043",
+    "source": "W41",
+    "attribute": "T",
+    "name": "超電磁列車砲グスタフ・ゼウス",
+    "rarity": "M",
+    "base": 111.0,
+    "effects": [
+      {
+        "op": "pierce",
+        "value": true
+      },
+      {
+        "op": "paralyze",
+        "value": 0.5
+      }
+    ],
+    "description": "鉄道事業者の許可は取得していない。",
+    "asset_key": "evolutions/EV043"
+  },
+  {
+    "id": "EV044",
+    "source": "W42",
+    "attribute": "L",
+    "name": "神滅聖剣イデア・エクストリームバースト",
+    "rarity": "M",
+    "base": 145.0,
+    "effects": [
+      {
+        "op": "all8",
+        "value": true
+      },
+      {
+        "op": "drain",
+        "value": 0.25
+      },
+      {
+        "op": "ignore_def",
+        "value": 0.5
+      }
+    ],
+    "description": "地上をすべて焼き尽くす大天使イデアの血の涙ともいわれている。",
+    "asset_key": "evolutions/EV044"
+  },
+  {
+    "id": "EV045",
+    "source": "W42",
+    "attribute": "D",
+    "name": "終焉魔装デウス・カタストロフィ",
+    "rarity": "M",
+    "base": 145.0,
+    "effects": [
+      {
+        "op": "all8",
+        "value": true
+      },
+      {
+        "op": "drain",
+        "value": 0.35
+      }
+    ],
+    "description": "伝説の大魔王が世界を終わらせるために残した魔装。まだ散歩の途中である。",
+    "asset_key": "evolutions/EV045"
+  },
+  {
+    "id": "EV046",
+    "source": "W43",
+    "attribute": "W",
+    "name": "天穿神槍グングニル・ヴァルハラ",
+    "rarity": "M",
+    "base": 101.0,
+    "effects": [
+      {
+        "op": "sure_hit",
+        "value": true
+      },
+      {
+        "op": "pierce",
+        "value": true
+      },
+      {
+        "op": "extra_attack",
+        "value": 0.4
+      }
+    ],
+    "description": "天界の武器庫から正式に払い下げられた。",
+    "asset_key": "evolutions/EV046"
+  },
+  {
+    "id": "EV047",
+    "source": "W47",
+    "attribute": "T",
+    "name": "雷霆終極神槌ミョルニル",
+    "rarity": "M",
+    "base": 130.0,
+    "effects": [
+      {
+        "op": "all8",
+        "value": true
+      },
+      {
+        "op": "paralyze",
+        "value": 0.5
+      }
+    ],
+    "description": "雷神の業務範囲を超える出力を得た。",
+    "asset_key": "evolutions/EV047"
+  },
+  {
+    "id": "EV048",
+    "source": "W48",
+    "attribute": "L",
+    "name": "天界王権聖剣エクスカリバー",
+    "rarity": "M",
+    "base": 106.0,
+    "effects": [
+      {
+        "op": "sure_hit",
+        "value": true
+      },
+      {
+        "op": "drain",
+        "value": 0.25
+      }
+    ],
+    "description": "王としての資質に加え天界の統治権が求められる。審査は通過した。",
+    "asset_key": "evolutions/EV048"
+  },
+  {
+    "id": "EV049",
+    "source": "W48",
+    "attribute": "D",
+    "name": "血塗れのエクスカリバー",
+    "rarity": "M",
+    "base": 106.0,
+    "effects": [
+      {
+        "op": "drain",
+        "value": 0.4
+      },
+      {
+        "op": "crit_add",
+        "value": 0.4
+      }
+    ],
+    "description": "王の資質に関する審査基準が変更された。",
+    "asset_key": "evolutions/EV049"
+  },
+  {
+    "id": "EV050",
+    "source": "W49",
+    "attribute": "F",
+    "name": "万象焼滅魔剣レーヴァテイン",
+    "rarity": "M",
+    "base": 135.0,
+    "effects": [
+      {
+        "op": "all8",
+        "value": true
+      },
+      {
+        "op": "burn",
+        "value": 0.75
+      }
+    ],
+    "description": "万物を焼き尽くす。所有者は温泉を好む。",
+    "asset_key": "evolutions/EV050"
+  },
+  {
+    "id": "EV051",
+    "source": "S01",
+    "attribute": "L",
+    "name": "神域絶対防壁",
+    "rarity": "M",
+    "base": 16.4,
+    "effects": [
+      {
+        "op": "status_resist",
+        "value": 0.75
+      }
+    ],
+    "description": "再生紙70%使用。",
+    "asset_key": "evolutions/EV051"
+  },
+  {
+    "id": "EV052",
+    "source": "S01",
+    "attribute": "E",
+    "name": "超高圧積層段ボール装甲",
+    "rarity": "E",
+    "base": 16.4,
+    "effects": [
+      {
+        "op": "physical_resist",
+        "value": 0.2
+      }
+    ],
+    "description": "段ボールを重ねた。",
+    "asset_key": "evolutions/EV052"
+  },
+  {
+    "id": "EV053",
+    "source": "S02",
+    "attribute": "L",
+    "name": "神聖調理器具アイギス",
+    "rarity": "L",
+    "base": 19.4,
+    "effects": [
+      {
+        "op": "regen_add",
+        "value": 2
+      }
+    ],
+    "description": "鍋は依然として別売。",
+    "asset_key": "evolutions/EV053"
+  },
+  {
+    "id": "EV054",
+    "source": "S03",
+    "attribute": "I",
+    "name": "永久凍結まな板",
+    "rarity": "R",
+    "base": 20.4,
+    "effects": [
+      {
+        "op": "immune",
+        "value": "freeze"
+      }
+    ],
+    "description": "食材の鮮度を保つ。",
+    "asset_key": "evolutions/EV054"
+  },
+  {
+    "id": "EV055",
+    "source": "S04",
+    "attribute": "E",
+    "name": "超高密度地殻防壁",
+    "rarity": "L",
+    "base": 31.56,
+    "effects": [
+      {
+        "op": "physical_resist",
+        "value": 0.25
+      }
+    ],
+    "description": "道路の一部ではなくなった。",
+    "asset_key": "evolutions/EV055"
+  },
+  {
+    "id": "EV056",
+    "source": "S05",
+    "attribute": "E",
+    "name": "超重積層鋼板",
+    "rarity": "E",
+    "base": 24.4,
+    "effects": [
+      {
+        "op": "physical_resist",
+        "value": 0.2
+      }
+    ],
+    "description": "鉄板を重ねた。",
+    "asset_key": "evolutions/EV056"
+  },
+  {
+    "id": "EV057",
+    "source": "S06",
+    "attribute": "W",
+    "name": "絶対進入禁止標識",
+    "rarity": "E",
+    "base": 22.4,
+    "effects": [
+      {
+        "op": "ranged_resist",
+        "value": 0.75
+      }
+    ],
+    "description": "通行を一切認めない。",
+    "asset_key": "evolutions/EV057"
+  },
+  {
+    "id": "EV058",
+    "source": "S07",
+    "attribute": "F",
+    "name": "超高温炉心隔壁",
+    "rarity": "E",
+    "base": 32.56,
+    "effects": [
+      {
+        "op": "immune",
+        "value": [
+          "fire",
+          "burn"
+        ]
+      }
+    ],
+    "description": "炉心の運用温度を想定する。",
+    "asset_key": "evolutions/EV058"
+  },
+  {
+    "id": "EV059",
+    "source": "S08",
+    "attribute": "F",
+    "name": "EX-900極限耐爆シールド",
+    "rarity": "L",
+    "base": 44.44,
+    "effects": [
+      {
+        "op": "immune",
+        "value": "explosion"
+      }
+    ],
+    "description": "防爆性能の審査を完了。",
+    "asset_key": "evolutions/EV059"
+  },
+  {
+    "id": "EV060",
+    "source": "S09",
+    "attribute": "L",
+    "name": "神聖放射遮断隔壁",
+    "rarity": "L",
+    "base": 63.04,
+    "effects": [
+      {
+        "op": "magic_resist",
+        "value": 0.75
+      }
+    ],
+    "description": "神聖な干渉も遮断する。",
+    "asset_key": "evolutions/EV060"
+  },
+  {
+    "id": "EV061",
+    "source": "S10",
+    "attribute": "E",
+    "name": "超重力耐圧隔壁",
+    "rarity": "E",
+    "base": 47.44,
+    "effects": [
+      {
+        "op": "physical_resist",
+        "value": 0.25
+      }
+    ],
+    "description": "設置場所が動物の前足に変更された。",
+    "asset_key": "evolutions/EV061"
+  },
+  {
+    "id": "EV062",
+    "source": "S11",
+    "attribute": "I",
+    "name": "極海永久凍結装甲",
+    "rarity": "L",
+    "base": 65.04,
+    "effects": [
+      {
+        "op": "immune",
+        "value": [
+          "ice",
+          "freeze"
+        ]
+      }
+    ],
+    "description": "極海の温度でも使用可能。",
+    "asset_key": "evolutions/EV062"
+  },
+  {
+    "id": "EV063",
+    "source": "S12",
+    "attribute": "W",
+    "name": "旋風円盾",
+    "rarity": "R",
+    "base": 30.56,
+    "effects": [
+      {
+        "op": "evade_add",
+        "value": 0.25
+      }
+    ],
+    "description": "風向きに依存しない。",
+    "asset_key": "evolutions/EV063"
+  },
+  {
+    "id": "EV064",
+    "source": "S13",
+    "attribute": "E",
+    "name": "帝国重装軍団城壁盾",
+    "rarity": "E",
+    "base": 43.44,
+    "effects": [
+      {
+        "op": "physical_resist",
+        "value": 0.25
+      }
+    ],
+    "description": "軍団の代わりに一頭を守る。",
+    "asset_key": "evolutions/EV064"
+  },
+  {
+    "id": "EV065",
+    "source": "S15",
+    "attribute": "L",
+    "name": "神聖王国絶対護衛大盾",
+    "rarity": "L",
+    "base": 61.04,
+    "effects": [
+      {
+        "op": "status_resist",
+        "value": 0.75
+      }
+    ],
+    "description": "護衛対象の王は本人となった。",
+    "asset_key": "evolutions/EV065"
+  },
+  {
+    "id": "EV066",
+    "source": "S16",
+    "attribute": "E",
+    "name": "帝国最終防衛城塞盾",
+    "rarity": "L",
+    "base": 68.04,
+    "effects": [
+      {
+        "op": "physical_resist",
+        "value": 0.3
+      }
+    ],
+    "description": "帝国最後の防衛線である。",
+    "asset_key": "evolutions/EV066"
+  },
+  {
+    "id": "EV067",
+    "source": "S17",
+    "attribute": "T",
+    "name": "特別鎮圧部隊制式防盾",
+    "rarity": "E",
+    "base": 34.56,
+    "effects": [
+      {
+        "op": "immune",
+        "value": "paralyze"
+      },
+      {
+        "op": "reflect",
+        "value": 0.3
+      }
+    ],
+    "description": "鎮圧業務を単独で行う。",
+    "asset_key": "evolutions/EV067"
+  },
+  {
+    "id": "EV068",
+    "source": "S18",
+    "attribute": "W",
+    "name": "四八式改・全方向耐弾盾",
+    "rarity": "E",
+    "base": 44.44,
+    "effects": [
+      {
+        "op": "ranged_resist",
+        "value": 0.75
+      }
+    ],
+    "description": "防御方向の制約が減った。",
+    "asset_key": "evolutions/EV068"
+  },
+  {
+    "id": "EV069",
+    "source": "S19",
+    "attribute": "I",
+    "name": "BS-900極低温戦術防盾",
+    "rarity": "L",
+    "base": 49.44,
+    "effects": [
+      {
+        "op": "immune",
+        "value": [
+          "ice",
+          "freeze"
+        ]
+      },
+      {
+        "op": "ranged_resist",
+        "value": 0.5
+      }
+    ],
+    "description": "低温環境への配備が可能。",
+    "asset_key": "evolutions/EV069"
+  },
+  {
+    "id": "EV070",
+    "source": "S20",
+    "attribute": "T",
+    "name": "電磁反応装甲システム",
+    "rarity": "L",
+    "base": 68.04,
+    "effects": [
+      {
+        "op": "immune",
+        "value": "paralyze"
+      },
+      {
+        "op": "reflect",
+        "value": 0.3
+      }
+    ],
+    "description": "車体以外にも設置可能。",
+    "asset_key": "evolutions/EV070"
+  },
+  {
+    "id": "EV071",
+    "source": "S21",
+    "attribute": "F",
+    "name": "第九世代超高出力反応装甲",
+    "rarity": "L",
+    "base": 71.04,
+    "effects": [
+      {
+        "op": "immune",
+        "value": "explosion"
+      },
+      {
+        "op": "reflect",
+        "value": 0.3
+      }
+    ],
+    "description": "反応出力の管理が必要とされる。",
+    "asset_key": "evolutions/EV071"
+  },
+  {
+    "id": "EV072",
+    "source": "S22",
+    "attribute": "E",
+    "name": "超弩級要塞装甲",
+    "rarity": "M",
+    "base": 88.8,
+    "effects": [
+      {
+        "op": "physical_resist",
+        "value": 0.3
+      }
+    ],
+    "description": "要塞は建設されていない。",
+    "asset_key": "evolutions/EV072"
+  },
+  {
+    "id": "EV073",
+    "source": "S23",
+    "attribute": "T",
+    "name": "EFS-99全域電磁防護装置",
+    "rarity": "M",
+    "base": 86.8,
+    "effects": [
+      {
+        "op": "immune",
+        "value": [
+          "lightning",
+          "paralyze"
+        ]
+      },
+      {
+        "op": "reflect",
+        "value": 0.3
+      }
+    ],
+    "description": "運用試験は継続中。",
+    "asset_key": "evolutions/EV073"
+  },
+  {
+    "id": "EV074",
+    "source": "S24",
+    "attribute": "L",
+    "name": "絶対戦略防衛神装「イージス・オメガ」",
+    "rarity": "M",
+    "base": 116.0,
+    "effects": [
+      {
+        "op": "immune",
+        "value": "explosion"
+      },
+      {
+        "op": "ranged_resist",
+        "value": 0.75
+      }
+    ],
+    "description": "国家防衛予算の使途について説明が求められている。",
+    "asset_key": "evolutions/EV074"
+  },
+  {
+    "id": "EV075",
+    "source": "S25",
+    "attribute": "L",
+    "name": "王権守護神盾プリトウェン",
+    "rarity": "M",
+    "base": 83.8,
+    "effects": [
+      {
+        "op": "immune",
+        "value": "curse"
+      },
+      {
+        "op": "magic_resist",
+        "value": 0.5
+      }
+    ],
+    "description": "王権の保全を保証する。",
+    "asset_key": "evolutions/EV075"
+  },
+  {
+    "id": "EV076",
+    "source": "S26",
+    "attribute": "L",
+    "name": "永遠聖域アヴァロン",
+    "rarity": "M",
+    "base": 88.8,
+    "effects": [
+      {
+        "op": "regen_add",
+        "value": 3
+      }
+    ],
+    "description": "所有者の生存を継続する。",
+    "asset_key": "evolutions/EV076"
+  },
+  {
+    "id": "EV077",
+    "source": "S27",
+    "attribute": "D",
+    "name": "冥界絶対隔絶盾タルタロス",
+    "rarity": "M",
+    "base": 93.8,
+    "effects": [
+      {
+        "op": "reflect",
+        "value": 0.5
+      }
+    ],
+    "description": "冥界への入域を拒否する。",
+    "asset_key": "evolutions/EV077"
+  },
+  {
+    "id": "EV078",
+    "source": "S28",
+    "attribute": "F",
+    "name": "太陽神装スヴェル・ソル",
+    "rarity": "M",
+    "base": 93.8,
+    "effects": [
+      {
+        "op": "immune",
+        "value": [
+          "fire",
+          "burn",
+          "rust"
+        ]
+      }
+    ],
+    "description": "太陽の熱を想定した装備。",
+    "asset_key": "evolutions/EV078"
+  },
+  {
+    "id": "EV079",
+    "source": "S29",
+    "attribute": "D",
+    "name": "堕天神装アビス・アイギス",
+    "rarity": "M",
+    "base": 121.0,
+    "effects": [
+      {
+        "op": "reflect",
+        "value": 0.5
+      },
+      {
+        "op": "status_resist",
+        "value": 0.75
+      }
+    ],
+    "description": "天界からの返還請求は却下された。",
+    "asset_key": "evolutions/EV079"
+  },
+  {
+    "id": "EV080",
+    "source": "S30",
+    "attribute": "E",
+    "name": "創世絶対防壁アトラス・オリジン",
+    "rarity": "M",
+    "base": 126.0,
+    "effects": [
+      {
+        "op": "all_resist",
+        "value": 0.3
+      }
+    ],
+    "description": "世界を支える業務は一時休止中。",
+    "asset_key": "evolutions/EV080"
+  },
+  {
+    "id": "EV081",
+    "source": "A01",
+    "attribute": "L",
+    "name": "完全生命維持装置",
+    "rarity": "L",
+    "base": 0,
+    "effects": [
+      {
+        "op": "regen_mult",
+        "value": 3
+      }
+    ],
+    "description": "退院の必要性がなくなった。",
+    "asset_key": "evolutions/EV081"
+  },
+  {
+    "id": "EV082",
+    "source": "A02",
+    "attribute": "E",
+    "name": "黄金律支配神環",
+    "rarity": "L",
+    "base": 0,
+    "effects": [
+      {
+        "op": "gold_mult",
+        "value": 3
+      }
+    ],
+    "description": "資産の増加を目的とする。",
+    "asset_key": "evolutions/EV082"
+  },
+  {
+    "id": "EV083",
+    "source": "A03",
+    "attribute": "D",
+    "name": "冥界永久拘束具",
+    "rarity": "E",
+    "base": 0,
+    "effects": [
+      {
+        "op": "knockback_immune",
+        "value": true
+      },
+      {
+        "op": "warp_immune",
+        "value": true
+      }
+    ],
+    "description": "拘束期間は永久に変更された。",
+    "asset_key": "evolutions/EV083"
+  },
+  {
+    "id": "EV084",
+    "source": "A04",
+    "attribute": "T",
+    "name": "全域生体監視システム",
+    "rarity": "L",
+    "base": 0,
+    "effects": [
+      {
+        "op": "reveal_enemies",
+        "value": true
+      },
+      {
+        "op": "reveal_items",
+        "value": true
+      },
+      {
+        "op": "reveal_stairs",
+        "value": true
+      }
+    ],
+    "description": "監視対象を全域に拡大した。",
+    "asset_key": "evolutions/EV084"
+  },
+  {
+    "id": "EV085",
+    "source": "A05",
+    "attribute": "T",
+    "name": "広域危険物探知装置",
+    "rarity": "L",
+    "base": 0,
+    "effects": [
+      {
+        "op": "reveal_traps",
+        "value": true
+      },
+      {
+        "op": "trap_immune",
+        "value": true
+      }
+    ],
+    "description": "危険物への接触を無効化する。",
+    "asset_key": "evolutions/EV085"
+  },
+  {
+    "id": "EV086",
+    "source": "A06",
+    "attribute": "L",
+    "name": "大陸戦争最高名誉勲章",
+    "rarity": "L",
+    "base": 0,
+    "effects": [
+      {
+        "op": "xp_mult",
+        "value": 2.5
+      }
+    ],
+    "description": "戦争への参加記録はない。",
+    "asset_key": "evolutions/EV086"
+  },
+  {
+    "id": "EV087",
+    "source": "A07",
+    "attribute": "I",
+    "name": "完全代謝制御装置",
+    "rarity": "L",
+    "base": 0,
+    "effects": [
+      {
+        "op": "hunger_mult",
+        "value": 0.25
+      }
+    ],
+    "description": "食料費の大幅な削減に成功。",
+    "asset_key": "evolutions/EV087"
+  },
+  {
+    "id": "EV088",
+    "source": "A16",
+    "attribute": "W",
+    "name": "時空超越神環クロノス",
+    "rarity": "M",
+    "base": 0,
+    "effects": [
+      {
+        "op": "speed",
+        "value": 2
+      }
+    ],
+    "description": "時間の経過を一部無視できる。",
+    "asset_key": "evolutions/EV088"
+  },
+  {
+    "id": "EV089",
+    "source": "A17",
+    "attribute": "L",
+    "name": "天界絶対加護神環",
+    "rarity": "M",
+    "base": 0,
+    "effects": [
+      {
+        "op": "immune",
+        "value": "all_status"
+      }
+    ],
+    "description": "神々が常時保護する。",
+    "asset_key": "evolutions/EV089"
+  },
+  {
+    "id": "EV090",
+    "source": "A18",
+    "attribute": "D",
+    "name": "冥界全域特別通行許可証",
+    "rarity": "M",
+    "base": 0,
+    "effects": [
+      {
+        "op": "enemy_detection_mult",
+        "value": 0.25
+      }
+    ],
+    "description": "冥界全域への立ち入りを認める。",
+    "asset_key": "evolutions/EV090"
+  }
+]

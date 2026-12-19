@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+capybara_LANG_preview.html
+.DS_Store

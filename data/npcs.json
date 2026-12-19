@@ -1,0 +1,44 @@
+[
+  {
+    "id": "N01",
+    "name": "倉庫管理担当のビーバー",
+    "service": "warehouse",
+    "description": "服役中に身につけた整理整頓の技術を活かしている。",
+    "asset_key": "npcs/N01"
+  },
+  {
+    "id": "N02",
+    "name": "銀行員のペンギン",
+    "service": "bank",
+    "description": "過去に三つの銀行を破綻させた。金融業界での経験は豊富。",
+    "asset_key": "npcs/N02"
+  },
+  {
+    "id": "N03",
+    "name": "商店主のタヌキ",
+    "service": "shop",
+    "description": "証人保護プログラムの一環として、この村で商店を営んでいる。",
+    "asset_key": "npcs/N03"
+  },
+  {
+    "id": "N04",
+    "name": "鍛冶屋のゴリラ",
+    "service": "forge",
+    "description": "第三次大陸戦争の英雄。終戦後も一部の業務を自主的に継続している。",
+    "asset_key": "npcs/N04"
+  },
+  {
+    "id": "N05",
+    "name": "研究員のフクロウ",
+    "service": "dex",
+    "description": "他人の死に異常な関心を示す。現在は学術的な活動として認められている。",
+    "asset_key": "npcs/N05"
+  },
+  {
+    "id": "N06",
+    "name": "冒険管理局長のカピバラ",
+    "service": "dungeons",
+    "description": "長期にわたる薬物治療を経て社会復帰を果たした。現在は冒険者の安全管理を担当している。",
+    "asset_key": "npcs/N06"
+  }
+]

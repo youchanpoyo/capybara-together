@@ -1,0 +1,57 @@
+{
+  "en": {
+    "text.b43d349e5ddfdcbc": "Required before the main adventure · No death penalty",
+    "text.d2c25e1207c3dfbc": "Dev Prototype v0.25 · PLAY-01",
+    "text.f288a1a582e6f660": "A fun adventure awaits!",
+    "text.ce702bec0a593a31": "Complete the tutorial before departing.",
+    "text.6885a3a85b2cc89c": "Map ON",
+    "text.a4affa37d895a677": "Map OFF",
+    "text.26c5cb1d57ca9a36": "Dev Prototype v0.26 · VIEW-01",
+    "text.5bada6c33a1a9709": "Dev Prototype v0.27 · QA-01",
+    "text.6c5b2e15391c63e7": "Dev Prototype v0.28 · LANG-03"
+  },
+  "ko": {
+    "text.b43d349e5ddfdcbc": "본편 출발 전 필수 수료 · 사망 페널티 없음",
+    "text.d2c25e1207c3dfbc": "개발 시험판 v0.25 · PLAY-01",
+    "text.f288a1a582e6f660": "이제 즐거운 모험이 시작돼요!",
+    "text.ce702bec0a593a31": "튜토리얼을 완료한 후 출발하세요.",
+    "text.6885a3a85b2cc89c": "지도 켜기",
+    "text.a4affa37d895a677": "지도 끄기",
+    "text.26c5cb1d57ca9a36": "개발 시험판 v0.26 · VIEW-01",
+    "text.5bada6c33a1a9709": "개발 시험판 v0.27 · QA-01",
+    "text.6c5b2e15391c63e7": "개발 시험판 v0.28 · LANG-03"
+  },
+  "th": {
+    "text.b43d349e5ddfdcbc": "ต้องผ่านก่อนออกผจญภัยหลัก · ไม่มีบทลงโทษเมื่อตาย",
+    "text.d2c25e1207c3dfbc": "รุ่นทดลอง v0.25 · PLAY-01",
+    "text.f288a1a582e6f660": "การผจญภัยแสนสนุกกำลังจะเริ่มแล้ว!",
+    "text.ce702bec0a593a31": "โปรดจบบทฝึกสอนก่อนออกเดินทาง",
+    "text.6885a3a85b2cc89c": "เปิดแผนที่",
+    "text.a4affa37d895a677": "ปิดแผนที่",
+    "text.26c5cb1d57ca9a36": "รุ่นทดลอง v0.26 · VIEW-01",
+    "text.5bada6c33a1a9709": "รุ่นทดลอง v0.27 · QA-01",
+    "text.6c5b2e15391c63e7": "รุ่นทดลอง v0.28 · LANG-03"
+  },
+  "es": {
+    "text.b43d349e5ddfdcbc": "Obligatorio antes de la aventura principal · Sin penalización por muerte",
+    "text.d2c25e1207c3dfbc": "Prototipo v0.25 · PLAY-01",
+    "text.f288a1a582e6f660": "¡Una divertida aventura está por comenzar!",
+    "text.ce702bec0a593a31": "Completa el tutorial antes de partir.",
+    "text.6885a3a85b2cc89c": "Mapa SÍ",
+    "text.a4affa37d895a677": "Mapa NO",
+    "text.26c5cb1d57ca9a36": "Prototipo v0.26 · VIEW-01",
+    "text.5bada6c33a1a9709": "Prototipo v0.27 · QA-01",
+    "text.6c5b2e15391c63e7": "Prototipo v0.28 · LANG-03"
+  },
+  "pt-BR": {
+    "text.b43d349e5ddfdcbc": "Obrigatório antes da aventura principal · Sem penalidade por morte",
+    "text.d2c25e1207c3dfbc": "Protótipo v0.25 · PLAY-01",
+    "text.f288a1a582e6f660": "Uma aventura divertida está prestes a começar!",
+    "text.ce702bec0a593a31": "Conclua o tutorial antes de partir.",
+    "text.6885a3a85b2cc89c": "Mapa LIG.",
+    "text.a4affa37d895a677": "Mapa DESL.",
+    "text.26c5cb1d57ca9a36": "Protótipo v0.26 · VIEW-01",
+    "text.5bada6c33a1a9709": "Protótipo v0.27 · QA-01",
+    "text.6c5b2e15391c63e7": "Protótipo v0.28 · LANG-03"
+  }
+}

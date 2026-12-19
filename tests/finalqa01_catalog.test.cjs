@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),E=require('../js/engine').init(require('../capybara_master_v0.1.json')),G=E.G;let n=0,gear=0;
+for(const id of G.shopIds){let s=E.create(8);s.tutorialStatus='cleared';s.gold=99999;s.player.bag=[];s.player.autoMerge=false;assert(E.act(s,{type:'buy',id}),id);let i=s.player.bag.find(i=>i.id===id);assert(i&&E.valid(s),id);if(G.gear(id)){assert(E.act(s,{type:'equip',uid:i.uid,slot:G.type(id)==='accessory'?'ring1':G.type(id)}),id);assert(E.valid(s),id);gear++}n++}
+console.log('PASS '+n+' products purchased; '+gear+' equipment pieces equipped and save-valid');

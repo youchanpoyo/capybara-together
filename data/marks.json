@@ -1,0 +1,442 @@
+[
+  {
+    "id": "W:三",
+    "name": "三",
+    "type": "W",
+    "effects": [
+      {
+        "op": "arc3",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "W:貫",
+    "name": "貫",
+    "type": "W",
+    "effects": [
+      {
+        "op": "pierce",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "W:会",
+    "name": "会",
+    "type": "W",
+    "effects": [
+      {
+        "op": "crit_add",
+        "value": 0.15
+      }
+    ]
+  },
+  {
+    "id": "W:必",
+    "name": "必",
+    "type": "W",
+    "effects": [
+      {
+        "op": "sure_hit",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "W:連",
+    "name": "連",
+    "type": "W",
+    "effects": [
+      {
+        "op": "extra_attack",
+        "value": 0.2
+      }
+    ]
+  },
+  {
+    "id": "W:吸",
+    "name": "吸",
+    "type": "W",
+    "effects": [
+      {
+        "op": "drain",
+        "value": 0.1
+      }
+    ]
+  },
+  {
+    "id": "W:回",
+    "name": "回",
+    "type": "W",
+    "effects": [
+      {
+        "op": "heal_on_hit",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "id": "W:眠",
+    "name": "眠",
+    "type": "W",
+    "effects": [
+      {
+        "op": "sleep",
+        "value": 0.15
+      }
+    ]
+  },
+  {
+    "id": "W:痺",
+    "name": "痺",
+    "type": "W",
+    "effects": [
+      {
+        "op": "paralyze",
+        "value": 0.15
+      }
+    ]
+  },
+  {
+    "id": "W:毒",
+    "name": "毒",
+    "type": "W",
+    "effects": [
+      {
+        "op": "poison",
+        "value": 0.15
+      }
+    ]
+  },
+  {
+    "id": "W:混",
+    "name": "混",
+    "type": "W",
+    "effects": [
+      {
+        "op": "confusion",
+        "value": 0.15
+      }
+    ]
+  },
+  {
+    "id": "W:鈍",
+    "name": "鈍",
+    "type": "W",
+    "effects": [
+      {
+        "op": "slow",
+        "value": 0.15
+      }
+    ]
+  },
+  {
+    "id": "W:封",
+    "name": "封",
+    "type": "W",
+    "effects": [
+      {
+        "op": "seal",
+        "value": 0.15
+      }
+    ]
+  },
+  {
+    "id": "W:飛",
+    "name": "飛",
+    "type": "W",
+    "effects": [
+      {
+        "op": "knockback_chance",
+        "value": 0.2
+      }
+    ]
+  },
+  {
+    "id": "W:掘",
+    "name": "掘",
+    "type": "W",
+    "effects": [
+      {
+        "op": "dig",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "W:壊",
+    "name": "壊",
+    "type": "W",
+    "effects": [
+      {
+        "op": "break_objects",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "W:経",
+    "name": "経",
+    "type": "W",
+    "effects": [
+      {
+        "op": "xp_mult",
+        "value": 1.3
+      }
+    ]
+  },
+  {
+    "id": "W:財",
+    "name": "財",
+    "type": "W",
+    "effects": [
+      {
+        "op": "gold_mult",
+        "value": 1.3
+      }
+    ]
+  },
+  {
+    "id": "W:破",
+    "name": "破",
+    "type": "W",
+    "effects": [
+      {
+        "op": "ignore_def",
+        "value": 0.2
+      }
+    ]
+  },
+  {
+    "id": "W:狩",
+    "name": "狩",
+    "type": "W",
+    "effects": [
+      {
+        "op": "drop_mult",
+        "value": 1.5
+      }
+    ]
+  },
+  {
+    "id": "S:錆",
+    "name": "錆",
+    "type": "S",
+    "effects": [
+      {
+        "op": "immune",
+        "value": "rust"
+      }
+    ]
+  },
+  {
+    "id": "S:腹",
+    "name": "腹",
+    "type": "S",
+    "effects": [
+      {
+        "op": "hunger_mult",
+        "value": 0.5
+      }
+    ]
+  },
+  {
+    "id": "S:反",
+    "name": "反",
+    "type": "S",
+    "effects": [
+      {
+        "op": "reflect",
+        "value": 0.2
+      }
+    ]
+  },
+  {
+    "id": "S:爆",
+    "name": "爆",
+    "type": "S",
+    "effects": [
+      {
+        "op": "explosion_resist",
+        "value": 0.5
+      }
+    ]
+  },
+  {
+    "id": "S:盗",
+    "name": "盗",
+    "type": "S",
+    "effects": [
+      {
+        "op": "immune",
+        "value": "theft"
+      }
+    ]
+  },
+  {
+    "id": "S:金",
+    "name": "金",
+    "type": "S",
+    "effects": [
+      {
+        "op": "immune",
+        "value": "gold_theft"
+      }
+    ]
+  },
+  {
+    "id": "S:食",
+    "name": "食",
+    "type": "S",
+    "effects": [
+      {
+        "op": "immune",
+        "value": "food_loss"
+      }
+    ]
+  },
+  {
+    "id": "S:毒",
+    "name": "毒",
+    "type": "S",
+    "effects": [
+      {
+        "op": "status_resist_poison",
+        "value": 0.75
+      }
+    ]
+  },
+  {
+    "id": "S:眠",
+    "name": "眠",
+    "type": "S",
+    "effects": [
+      {
+        "op": "status_resist_sleep",
+        "value": 0.75
+      }
+    ]
+  },
+  {
+    "id": "S:痺",
+    "name": "痺",
+    "type": "S",
+    "effects": [
+      {
+        "op": "status_resist_paralyze",
+        "value": 0.75
+      }
+    ]
+  },
+  {
+    "id": "S:混",
+    "name": "混",
+    "type": "S",
+    "effects": [
+      {
+        "op": "status_resist_confusion",
+        "value": 0.75
+      }
+    ]
+  },
+  {
+    "id": "S:鈍",
+    "name": "鈍",
+    "type": "S",
+    "effects": [
+      {
+        "op": "status_resist_slow",
+        "value": 0.75
+      }
+    ]
+  },
+  {
+    "id": "S:呪",
+    "name": "呪",
+    "type": "S",
+    "effects": [
+      {
+        "op": "immune",
+        "value": "curse"
+      }
+    ]
+  },
+  {
+    "id": "S:炎",
+    "name": "炎",
+    "type": "S",
+    "effects": [
+      {
+        "op": "fire_resist",
+        "value": 0.5
+      }
+    ]
+  },
+  {
+    "id": "S:氷",
+    "name": "氷",
+    "type": "S",
+    "effects": [
+      {
+        "op": "ice_resist",
+        "value": 0.5
+      }
+    ]
+  },
+  {
+    "id": "S:雷",
+    "name": "雷",
+    "type": "S",
+    "effects": [
+      {
+        "op": "lightning_resist",
+        "value": 0.5
+      }
+    ]
+  },
+  {
+    "id": "S:避",
+    "name": "避",
+    "type": "S",
+    "effects": [
+      {
+        "op": "evade_add",
+        "value": 0.15
+      }
+    ]
+  },
+  {
+    "id": "S:矢",
+    "name": "矢",
+    "type": "S",
+    "effects": [
+      {
+        "op": "ranged_resist",
+        "value": 0.3
+      }
+    ]
+  },
+  {
+    "id": "S:魔",
+    "name": "魔",
+    "type": "S",
+    "effects": [
+      {
+        "op": "magic_resist",
+        "value": 0.3
+      }
+    ]
+  },
+  {
+    "id": "S:癒",
+    "name": "癒",
+    "type": "S",
+    "effects": [
+      {
+        "op": "regen_mult",
+        "value": 1.5
+      }
+    ]
+  }
+]

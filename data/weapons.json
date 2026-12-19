@@ -1,0 +1,565 @@
+[
+  {
+    "id": "W01",
+    "name": "デカい石",
+    "rarity": "C",
+    "base": 5,
+    "marks": [],
+    "description": "殴ると痛い。",
+    "asset_key": "weapons/W01"
+  },
+  {
+    "id": "W02",
+    "name": "鉄塊",
+    "rarity": "C",
+    "base": 8,
+    "marks": [],
+    "description": "石より硬い。",
+    "asset_key": "weapons/W02"
+  },
+  {
+    "id": "W03",
+    "name": "メリケンサック",
+    "rarity": "C",
+    "base": 6,
+    "marks": [
+      "連"
+    ],
+    "description": "ロマン。",
+    "asset_key": "weapons/W03"
+  },
+  {
+    "id": "W04",
+    "name": "コンクリートブロック",
+    "rarity": "C",
+    "base": 10,
+    "marks": [],
+    "description": "主に建築に使用される。用途は所有者に委ねられている。",
+    "asset_key": "weapons/W04"
+  },
+  {
+    "id": "W05",
+    "name": "鉄パイプ",
+    "rarity": "C",
+    "base": 9,
+    "marks": [],
+    "description": "正式な用途は配管である。",
+    "asset_key": "weapons/W05"
+  },
+  {
+    "id": "W06",
+    "name": "鉛の延べ棒",
+    "rarity": "U",
+    "base": 14,
+    "marks": [],
+    "description": "重量だけは申し分ない。",
+    "asset_key": "weapons/W06"
+  },
+  {
+    "id": "W07",
+    "name": "六角レンチ",
+    "rarity": "C",
+    "base": 4,
+    "marks": [],
+    "description": "修理に使えるが、刺せばとりあえず武器になる。",
+    "asset_key": "weapons/W07"
+  },
+  {
+    "id": "W08",
+    "name": "バール",
+    "rarity": "C",
+    "base": 12,
+    "marks": [
+      "掘"
+    ],
+    "description": "用途については警察から何度か説明を求められている。",
+    "asset_key": "weapons/W08"
+  },
+  {
+    "id": "W09",
+    "name": "大型モンキーレンチ",
+    "rarity": "C",
+    "base": 11,
+    "marks": [],
+    "description": "締める以外の用途にも耐える。",
+    "asset_key": "weapons/W09"
+  },
+  {
+    "id": "W10",
+    "name": "インパクトレンチ",
+    "rarity": "U",
+    "base": 15,
+    "marks": [
+      "連"
+    ],
+    "description": "作業時間の短縮を目的に開発された。",
+    "asset_key": "weapons/W10"
+  },
+  {
+    "id": "W11",
+    "name": "HRX-70重救助用油圧展開装置",
+    "rarity": "R",
+    "base": 26,
+    "marks": [
+      "破"
+    ],
+    "description": "人命救助用。人命以外への使用は想定されていない。",
+    "asset_key": "weapons/W11"
+  },
+  {
+    "id": "W12",
+    "name": "DR-1200重工業用電動削岩機",
+    "rarity": "R",
+    "base": 24,
+    "marks": [
+      "掘",
+      "破"
+    ],
+    "description": "岩盤を破砕する。岩盤より柔らかいものにも対応する。",
+    "asset_key": "weapons/W12"
+  },
+  {
+    "id": "W13",
+    "name": "HB-900重構造物解体用破砕槌",
+    "rarity": "U",
+    "base": 20,
+    "marks": [
+      "破"
+    ],
+    "description": "建物の解体用。対象の大きさに下限はない。",
+    "asset_key": "weapons/W13"
+  },
+  {
+    "id": "W14",
+    "name": "HPS-800型超大型油圧プレス",
+    "rarity": "E",
+    "base": 45,
+    "marks": [
+      "破",
+      "会"
+    ],
+    "description": "製造工程で不要な厚みを除去する。",
+    "asset_key": "weapons/W14"
+  },
+  {
+    "id": "W15",
+    "name": "マチェット",
+    "rarity": "U",
+    "base": 16,
+    "marks": [],
+    "description": "密林を切り開くための刃物。対象を選ばない。",
+    "asset_key": "weapons/W15"
+  },
+  {
+    "id": "W16",
+    "name": "ククリ",
+    "rarity": "U",
+    "base": 18,
+    "marks": [
+      "会"
+    ],
+    "description": "山岳兵の装備として伝わる。登山の予定はない。",
+    "asset_key": "weapons/W16"
+  },
+  {
+    "id": "W17",
+    "name": "サーベル",
+    "rarity": "U",
+    "base": 20,
+    "marks": [],
+    "description": "騎兵用の軍刀。騎乗予定はない。",
+    "asset_key": "weapons/W17"
+  },
+  {
+    "id": "W18",
+    "name": "ツヴァイヘンダー",
+    "rarity": "R",
+    "base": 28,
+    "marks": [
+      "三"
+    ],
+    "description": "両手用の大剣。前足二本での運用が確認された。",
+    "asset_key": "weapons/W18"
+  },
+  {
+    "id": "W19",
+    "name": "処刑人の剣",
+    "rarity": "R",
+    "base": 32,
+    "marks": [
+      "会"
+    ],
+    "description": "職務を遂行するための剣。司法権は付属しない。",
+    "asset_key": "weapons/W19"
+  },
+  {
+    "id": "W20",
+    "name": "村正",
+    "rarity": "E",
+    "base": 48,
+    "marks": [
+      "会",
+      "吸"
+    ],
+    "description": "持ち主に災いをもたらすという。本人は気にしていない。",
+    "asset_key": "weapons/W20"
+  },
+  {
+    "id": "W21",
+    "name": "王立重装騎士団制式大剣",
+    "rarity": "E",
+    "base": 44,
+    "marks": [
+      "三",
+      "必"
+    ],
+    "description": "入団資格は厳格だが、装備資格には記載漏れがある。",
+    "asset_key": "weapons/W21"
+  },
+  {
+    "id": "W22",
+    "name": "ダマスカス鋼の大剣",
+    "rarity": "R",
+    "base": 35,
+    "marks": [
+      "破"
+    ],
+    "description": "失われた製法で作られたとされる。保証書も失われている。",
+    "asset_key": "weapons/W22"
+  },
+  {
+    "id": "W23",
+    "name": "モーニングスター",
+    "rarity": "U",
+    "base": 20,
+    "marks": [
+      "破"
+    ],
+    "description": "装甲を着用した相手を想定している。",
+    "asset_key": "weapons/W23"
+  },
+  {
+    "id": "W24",
+    "name": "ベク・ド・コルバン",
+    "rarity": "R",
+    "base": 30,
+    "marks": [
+      "破",
+      "会"
+    ],
+    "description": "重装騎兵への対処を目的とした戦槌。",
+    "asset_key": "weapons/W24"
+  },
+  {
+    "id": "W25",
+    "name": "鉄球付き鎖",
+    "rarity": "U",
+    "base": 22,
+    "marks": [
+      "飛"
+    ],
+    "description": "鉄球を投げた後も所有権を維持できる。",
+    "asset_key": "weapons/W25"
+  },
+  {
+    "id": "W26",
+    "name": "ハルバード",
+    "rarity": "R",
+    "base": 32,
+    "marks": [
+      "貫"
+    ],
+    "description": "歩兵が騎兵に対抗するための長柄武器。",
+    "asset_key": "weapons/W26"
+  },
+  {
+    "id": "W27",
+    "name": "バルディッシュ",
+    "rarity": "R",
+    "base": 34,
+    "marks": [
+      "三"
+    ],
+    "description": "刃の面積が大きい。取り回しについては検討されていない。",
+    "asset_key": "weapons/W27"
+  },
+  {
+    "id": "W28",
+    "name": "戦象用大型槍",
+    "rarity": "E",
+    "base": 46,
+    "marks": [
+      "貫",
+      "飛"
+    ],
+    "description": "戦象用とされる。体格差は運用上の課題に留まる。",
+    "asset_key": "weapons/W28"
+  },
+  {
+    "id": "W29",
+    "name": "極天覇王青龍偃月刀",
+    "rarity": "L",
+    "base": 58,
+    "marks": [
+      "三",
+      "会"
+    ],
+    "description": "幾多の戦場を制した英傑の武器。現在は草食動物が所有している。",
+    "asset_key": "weapons/W29"
+  },
+  {
+    "id": "W30",
+    "name": "無双天戟・方天画戟",
+    "rarity": "L",
+    "base": 62,
+    "marks": [
+      "三",
+      "貫"
+    ],
+    "description": "天下無双の武人に由来する。異議申立ては受理されていない。",
+    "asset_key": "weapons/W30"
+  },
+  {
+    "id": "W31",
+    "name": "M29 .44マグナム",
+    "rarity": "U",
+    "base": 20,
+    "marks": [
+      "会"
+    ],
+    "description": "銃器。装備者に前足しかないことは問題視されていない。",
+    "asset_key": "weapons/W31"
+  },
+  {
+    "id": "W32",
+    "name": "M870戦闘散弾銃",
+    "rarity": "R",
+    "base": 28,
+    "marks": [
+      "三"
+    ],
+    "description": "近接戦闘用の装備として登録されている。",
+    "asset_key": "weapons/W32"
+  },
+  {
+    "id": "W33",
+    "name": "四六式歩兵用自動小銃",
+    "rarity": "R",
+    "base": 30,
+    "marks": [
+      "連"
+    ],
+    "description": "歩兵用の制式装備。歩行可能であることは確認済み。",
+    "asset_key": "weapons/W33"
+  },
+  {
+    "id": "W34",
+    "name": "九八式重装甲貫通狙撃銃",
+    "rarity": "E",
+    "base": 42,
+    "marks": [
+      "貫",
+      "破"
+    ],
+    "description": "重装甲を想定した装備。普段の相手は小動物である。",
+    "asset_key": "weapons/W34"
+  },
+  {
+    "id": "W35",
+    "name": "M2重機関銃",
+    "rarity": "E",
+    "base": 45,
+    "marks": [
+      "連",
+      "貫"
+    ],
+    "description": "据置用とされる。現在は携行されている。",
+    "asset_key": "weapons/W35"
+  },
+  {
+    "id": "W36",
+    "name": "試製三〇式航空機関砲",
+    "rarity": "L",
+    "base": 55,
+    "marks": [
+      "連",
+      "三"
+    ],
+    "description": "航空機への搭載を前提に開発された。航空機は付属しない。",
+    "asset_key": "weapons/W36"
+  },
+  {
+    "id": "W37",
+    "name": "五七式対装甲車両直射砲",
+    "rarity": "E",
+    "base": 48,
+    "marks": [
+      "破",
+      "飛"
+    ],
+    "description": "装甲車両の無力化を目的とした装備。",
+    "asset_key": "weapons/W37"
+  },
+  {
+    "id": "W38",
+    "name": "Rheinmetall 120mm滑腔砲",
+    "rarity": "E",
+    "base": 50,
+    "marks": [
+      "貫",
+      "破"
+    ],
+    "description": "車両搭載用の装備として知られる。車両は不要と判断された。",
+    "asset_key": "weapons/W38"
+  },
+  {
+    "id": "W39",
+    "name": "一五五粍長距離支援榴弾砲",
+    "rarity": "E",
+    "base": 52,
+    "marks": [
+      "三",
+      "飛"
+    ],
+    "description": "部隊の火力支援を目的とする。部隊は存在しない。",
+    "asset_key": "weapons/W39"
+  },
+  {
+    "id": "W40",
+    "name": "四六糎三連装艦砲",
+    "rarity": "L",
+    "base": 65,
+    "marks": [
+      "三",
+      "破",
+      "飛"
+    ],
+    "description": "艦艇の主兵装。艦艇なしでも装備可能。",
+    "asset_key": "weapons/W40"
+  },
+  {
+    "id": "W41",
+    "name": "八〇糎超重列車砲グスタフ",
+    "rarity": "L",
+    "base": 75,
+    "marks": [
+      "貫",
+      "破",
+      "会"
+    ],
+    "description": "巨大な鉄道兵器。線路の敷設は省略された。",
+    "asset_key": "weapons/W41"
+  },
+  {
+    "id": "W42",
+    "name": "特別戦略兵器第零号「アポカリプス」",
+    "rarity": "M",
+    "base": 100,
+    "marks": [
+      "三",
+      "貫",
+      "破"
+    ],
+    "description": "戦争の終結を目的に設計された。終結の範囲は規定されていない。",
+    "asset_key": "weapons/W42"
+  },
+  {
+    "id": "W43",
+    "name": "神槍グングニル",
+    "rarity": "L",
+    "base": 65,
+    "marks": [
+      "必",
+      "貫"
+    ],
+    "description": "神々の槍。所有権の移転手続きは完了している。",
+    "asset_key": "weapons/W43"
+  },
+  {
+    "id": "W44",
+    "name": "魔槍ゲイ・ボルグ",
+    "rarity": "L",
+    "base": 68,
+    "marks": [
+      "貫",
+      "会"
+    ],
+    "description": "伝承に名を残す魔槍。使用者には特別な自覚がない。",
+    "asset_key": "weapons/W44"
+  },
+  {
+    "id": "W45",
+    "name": "不滅聖剣デュランダル",
+    "rarity": "L",
+    "base": 70,
+    "marks": [
+      "必",
+      "破"
+    ],
+    "description": "破壊されないと伝わる聖剣。飼育用品区分で保管されている。",
+    "asset_key": "weapons/W45"
+  },
+  {
+    "id": "W46",
+    "name": "天界神弓ガーンデーヴァ",
+    "rarity": "L",
+    "base": 65,
+    "marks": [
+      "貫",
+      "連"
+    ],
+    "description": "神授の弓。授与対象の種族について記録がない。",
+    "asset_key": "weapons/W46"
+  },
+  {
+    "id": "W47",
+    "name": "終焉神槌ミョルニル",
+    "rarity": "M",
+    "base": 85,
+    "marks": [
+      "痺",
+      "飛",
+      "破"
+    ],
+    "description": "雷を司る神槌。現在の使用目的はダンジョン探索。",
+    "asset_key": "weapons/W47"
+  },
+  {
+    "id": "W48",
+    "name": "金剛大典聖剣エクスカリバー",
+    "rarity": "L",
+    "base": 70,
+    "marks": [
+      "必",
+      "会",
+      "回"
+    ],
+    "description": "所有者には王としての資質が求められる。現在のところ問題なく装備できている。",
+    "asset_key": "weapons/W48"
+  },
+  {
+    "id": "W49",
+    "name": "神滅魔剣レーヴァテイン",
+    "rarity": "M",
+    "base": 90,
+    "marks": [
+      "三",
+      "破"
+    ],
+    "description": "世界の終焉に関わるとされる。管理上は武器に分類される。",
+    "asset_key": "weapons/W49"
+  },
+  {
+    "id": "W50",
+    "name": "原初神剣エア",
+    "rarity": "M",
+    "base": 95,
+    "marks": [
+      "三",
+      "必",
+      "貫"
+    ],
+    "description": "世界の成立以前に存在したとされる。購入履歴はない。",
+    "asset_key": "weapons/W50"
+  }
+]

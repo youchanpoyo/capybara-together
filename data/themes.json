@@ -1,0 +1,56 @@
+[
+  {
+    "id": "garden",
+    "name": "おさんぽ広場",
+    "floor": "#dde6b7",
+    "wall": "#82a56a"
+  },
+  {
+    "id": "landfill",
+    "name": "廃棄物処分場",
+    "floor": "#b4a389",
+    "wall": "#605a50"
+  },
+  {
+    "id": "prison",
+    "name": "矯正収容施設",
+    "floor": "#a2a1a0",
+    "wall": "#4c5059"
+  },
+  {
+    "id": "battlefield",
+    "name": "大陸戦争跡地",
+    "floor": "#a58a7a",
+    "wall": "#554a43"
+  },
+  {
+    "id": "industrial",
+    "name": "地下開発施設",
+    "floor": "#717b86",
+    "wall": "#343e4d"
+  },
+  {
+    "id": "city",
+    "name": "忘れられた都市",
+    "floor": "#c0b49c",
+    "wall": "#6c6861"
+  },
+  {
+    "id": "submerged",
+    "name": "水没した遺構",
+    "floor": "#709eac",
+    "wall": "#385764"
+  },
+  {
+    "id": "temple",
+    "name": "星の神殿",
+    "floor": "#a49ab8",
+    "wall": "#514961"
+  },
+  {
+    "id": "terminus",
+    "name": "世界の終端",
+    "floor": "#655b77",
+    "wall": "#302a42"
+  }
+]

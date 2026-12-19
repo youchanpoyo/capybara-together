@@ -1,0 +1,2 @@
+const fs=require('fs'),path=require('path'),assert=require('assert/strict'),E=require('../js/engine').init(require('../capybara_master_v0.1.json'));
+let pass=0,fail=0;for(const file of fs.readdirSync(__dirname).filter(n=>n.endsWith('legacy_fixture.json'))){const raw=JSON.parse(fs.readFileSync(path.join(__dirname,file))),before=JSON.stringify(raw),s=E.migrate(raw);assert.equal(JSON.stringify(raw),before);if(s&&E.valid(s)){pass++;console.log('PASS',file)}else{fail++;console.log('UNRESOLVED',file)}}console.log('MIGRATION',pass,fail);if(fail)process.exitCode=1

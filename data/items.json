@@ -1,0 +1,2139 @@
+[
+  {
+    "id": "FO01",
+    "name": "雑草",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": 5
+      }
+    ],
+    "price": 10,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "道端から採取したごく普通の草。商品として値段をつけた者の商才は評価に値する。",
+    "asset_key": "items/FO01"
+  },
+  {
+    "id": "FO02",
+    "name": "キャベツ",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": 20
+      }
+    ],
+    "price": 20,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "キャベツ一玉。カピバラの主食に近いが、なぜか米飯より栄養価が低く設定されている。",
+    "asset_key": "items/FO02"
+  },
+  {
+    "id": "FO03",
+    "name": "りんご",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": 30
+      }
+    ],
+    "price": 30,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "一日一個で医者を遠ざけるとされる果実。魔物は特に遠ざからない。",
+    "asset_key": "items/FO03"
+  },
+  {
+    "id": "FO04",
+    "name": "おにぎり",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": 50
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "米を握って固めたもの。製造者、製造日時、床に落ちていた期間のいずれも不明。",
+    "asset_key": "items/FO04"
+  },
+  {
+    "id": "FO05",
+    "name": "大きなおにぎり",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": 100
+      }
+    ],
+    "price": 90,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "通常のおにぎりに比べ、握った者の手の大きさに若干の不安がある。",
+    "asset_key": "items/FO05"
+  },
+  {
+    "id": "FO06",
+    "name": "腐ったおにぎり",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": 30
+      },
+      {
+        "op": "poison",
+        "value": 5
+      }
+    ],
+    "price": 10,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "食品としての機能を一部維持している。食後も生命活動を維持できるかは個人差がある。",
+    "asset_key": "items/FO06"
+  },
+  {
+    "id": "FO07",
+    "name": "四六式携行糧食",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": 80
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "長期作戦を想定して開発された携行糧食。味に関する苦情は士気低下を理由に却下された。",
+    "asset_key": "items/FO07"
+  },
+  {
+    "id": "FO08",
+    "name": "長期保存用非常食",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": 120
+      }
+    ],
+    "price": 180,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "賞味期限が驚くほど長い非常食。製造元の企業の方が先に消滅した。",
+    "asset_key": "items/FO08"
+  },
+  {
+    "id": "FO09",
+    "name": "特別栄養管理食",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": 150
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "必要な栄養素を効率よく摂取できる完全食。食事の楽しみは栄養素に含まれない。",
+    "asset_key": "items/FO09"
+  },
+  {
+    "id": "FO10",
+    "name": "神々の晩餐",
+    "category": "food",
+    "effects": [
+      {
+        "op": "hunger_full",
+        "value": true
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "神々の宴会で余った食事。神にとっての一人前を齧歯類に提供する判断がなされた。",
+    "asset_key": "items/FO10"
+  },
+  {
+    "id": "ME01",
+    "name": "薬草",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "heal",
+        "value": 25
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "薬草ということには設定上なっているが、よく見るとマリファナらしい。",
+    "asset_key": "items/ME01"
+  },
+  {
+    "id": "ME02",
+    "name": "弟切草",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "heal",
+        "value": 60
+      }
+    ],
+    "price": 120,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "その名の由来には弟が斬られるという伝説がある。傷の治療を目的とした草にしては物騒な命名である。",
+    "asset_key": "items/ME02"
+  },
+  {
+    "id": "ME03",
+    "name": "高濃度回復薬",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "heal",
+        "value": 120
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "回復成分を高濃度で配合した薬品。薄めて販売するという企業努力を放棄した逸品。",
+    "asset_key": "items/ME03"
+  },
+  {
+    "id": "ME04",
+    "name": "特別救命用医薬品",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "heal_full",
+        "value": true
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "医療機関であれば相当な設備を必要とする治療を、カピバラ一匹の自己判断で完結できる。",
+    "asset_key": "items/ME04"
+  },
+  {
+    "id": "ME05",
+    "name": "生命の草",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "max_hp",
+        "value": 5
+      },
+      {
+        "op": "heal",
+        "value": 5
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "生命力そのものを増大させる植物。病気を治すより患者の規格を変更した方が早いという発想。",
+    "asset_key": "items/ME05"
+  },
+  {
+    "id": "ME06",
+    "name": "ちからの草",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "strength",
+        "value": 1
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "筋力の向上を目的とした草。競技会に出場予定のカピバラには勧められない。",
+    "asset_key": "items/ME06"
+  },
+  {
+    "id": "ME07",
+    "name": "解毒剤",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "cure",
+        "value": [
+          "poison",
+          "venom"
+        ]
+      },
+      {
+        "op": "restore_strength",
+        "value": true
+      }
+    ],
+    "price": 90,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "体内の毒を取り除き、失われた力まで補う。毒を摂取する前に止める者がいれば不要だった医薬品。",
+    "asset_key": "items/ME07"
+  },
+  {
+    "id": "ME08",
+    "name": "精神安定剤",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "cure",
+        "value": [
+          "confusion",
+          "fear"
+        ]
+      }
+    ],
+    "price": 90,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "混乱と恐怖を取り除く薬剤。恐怖の原因については引き続き目の前に存在する。",
+    "asset_key": "items/ME08"
+  },
+  {
+    "id": "ME09",
+    "name": "睡眠薬",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "sleep",
+          "5"
+        ]
+      }
+    ],
+    "price": 80,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "睡眠導入を極めて迅速に行う薬品。臨床試験では質問票への記入に時間を要した。",
+    "asset_key": "items/ME09"
+  },
+  {
+    "id": "ME10",
+    "name": "神経麻痺薬",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "paralyze",
+          "2"
+        ]
+      }
+    ],
+    "price": 90,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "神経の働きを一時的に停止させる薬品。被験者から動きにくいとの身振りによる訴えはなかった。",
+    "asset_key": "items/ME10"
+  },
+  {
+    "id": "ME11",
+    "name": "毒草",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "poison",
+          "5"
+        ]
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "摂取者の健康を損なうことを主目的とする草。医薬品売り場への配属には異論があった。",
+    "asset_key": "items/ME11"
+  },
+  {
+    "id": "ME12",
+    "name": "混乱草",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "confusion",
+          "8"
+        ]
+      }
+    ],
+    "price": 60,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "判断力に著しい影響を与える草。服用者による商品レビューの方向性が定まっていない。",
+    "asset_key": "items/ME12"
+  },
+  {
+    "id": "ME13",
+    "name": "目薬",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "cure",
+        "value": [
+          "blind",
+          "hallucination"
+        ]
+      },
+      {
+        "op": "reveal_traps",
+        "value": true
+      }
+    ],
+    "price": 90,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "見えなかったものまで見えるようになる目薬。眼科の診療報酬に罠の発見は含まれていない。",
+    "asset_key": "items/ME13"
+  },
+  {
+    "id": "ME14",
+    "name": "盲目草",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "blind",
+          "10"
+        ]
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "視覚情報を一時的に遮断する草。見たくない現実以外も見えなくなる点には注意が必要。",
+    "asset_key": "items/ME14"
+  },
+  {
+    "id": "ME15",
+    "name": "加速薬",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "haste",
+          "10"
+        ]
+      }
+    ],
+    "price": 150,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "行動速度を著しく高める薬剤。服用したカピバラがカピバラらしくないという苦情が寄せられた。",
+    "asset_key": "items/ME15"
+  },
+  {
+    "id": "ME16",
+    "name": "鎮静薬",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "slow",
+          "10"
+        ]
+      }
+    ],
+    "price": 60,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "行動を緩慢にする薬剤。カピバラにこれ以上の落ち着きを求める理由は不明。",
+    "asset_key": "items/ME16"
+  },
+  {
+    "id": "ME17",
+    "name": "試製戦闘能力増強剤",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "attack_mult",
+        "value": 1.5
+      },
+      {
+        "op": "duration",
+        "value": 15
+      }
+    ],
+    "price": 300,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "兵士の攻撃能力を一時的に引き上げる試験薬。倫理審査の対象を人間に限定した結果、採用に至った。",
+    "asset_key": "items/ME17"
+  },
+  {
+    "id": "ME18",
+    "name": "生体防御促進剤",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "defense_mult",
+        "value": 1.5
+      },
+      {
+        "op": "duration",
+        "value": 15
+      }
+    ],
+    "price": 300,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "外部からの攻撃に対する生体防御性能を高める薬剤。研究費の関係で被験者の安全確保は薬効に委ねられた。",
+    "asset_key": "items/ME18"
+  },
+  {
+    "id": "ME19",
+    "name": "天界の霊薬",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "heal_full",
+        "value": true
+      },
+      {
+        "op": "cure",
+        "value": "all"
+      },
+      {
+        "op": "hunger",
+        "value": 50
+      }
+    ],
+    "price": 1000,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "天界から提供された万能薬。怪我も体調不良も空腹も神の管轄であるらしい。",
+    "asset_key": "items/ME19"
+  },
+  {
+    "id": "ME20",
+    "name": "不死の霊薬",
+    "category": "medicine",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "invulnerable",
+          "5"
+        ]
+      }
+    ],
+    "price": 1500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "不死を謳う霊薬。ただし不死でいられる期間が設定されており、永遠の定義について協議が必要。",
+    "asset_key": "items/ME20"
+  },
+  {
+    "id": "SC01",
+    "name": "階段探索の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "stairs_reveal",
+        "value": 1
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "階段までの経路を発見する。現地の治安については保証しない。",
+    "asset_key": "items/SC01"
+  },
+  {
+    "id": "SC02",
+    "name": "階段転移の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "stairs_warp",
+        "value": 1
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "現在階の階段へ転移する。移動時間は経理上消滅する。",
+    "asset_key": "items/SC02"
+  },
+  {
+    "id": "SC03",
+    "name": "解呪の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "uncurse",
+        "value": "all"
+      }
+    ],
+    "price": 120,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "呪いをまとめて解除するための正式な文書。契約時の解約条項を読まなくても何とかなる。",
+    "asset_key": "items/SC03"
+  },
+  {
+    "id": "SC04",
+    "name": "祝福の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "bless",
+        "value": "one"
+      }
+    ],
+    "price": 300,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "神の祝福を一品に付与する巻物。神の恩恵にも処理件数の上限がある。",
+    "asset_key": "items/SC04"
+  },
+  {
+    "id": "SC05",
+    "name": "階層跳躍の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "floor_jump",
+        "value": 5
+      }
+    ],
+    "price": 300,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "5階先へ移動する。道中の経験値と土産は支給されない。",
+    "asset_key": "items/SC05"
+  },
+  {
+    "id": "SC06",
+    "name": "大階層跳躍の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "floor_jump",
+        "value": 10
+      }
+    ],
+    "price": 600,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "10階先へ移動する。安全確認は現地で実施する。",
+    "asset_key": "items/SC06"
+  },
+  {
+    "id": "SC07",
+    "name": "メッキの巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "mark",
+        "value": "錆"
+      }
+    ],
+    "price": 200,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "防錆処理を施すための巻物。外観は保証対象外であり、貴金属としての査定額も上がらない。",
+    "asset_key": "items/SC07"
+  },
+  {
+    "id": "SC08",
+    "name": "合成の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "merge",
+        "value": "one_pair"
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "複数の装備を一つにまとめる技術が記された巻物。合併後の社名をどうするかで揉めることはない。",
+    "asset_key": "items/SC08"
+  },
+  {
+    "id": "SC09",
+    "name": "印消去の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "remove_mark",
+        "value": "one"
+      }
+    ],
+    "price": 150,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "装備に刻まれた印を消す巻物。消去の対象に製造番号が含まれないことを祈りたい。",
+    "asset_key": "items/SC09"
+  },
+  {
+    "id": "SC10",
+    "name": "あかりの巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "reveal_floor",
+        "value": true
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "フロアの構造を一望できるようにする。物件の間取り図を入居後に渡されるようなものである。",
+    "asset_key": "items/SC10"
+  },
+  {
+    "id": "SC11",
+    "name": "罠消去の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "remove_traps",
+        "value": "floor"
+      }
+    ],
+    "price": 120,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "フロアの危険箇所を一括撤去する巻物。ようやく施設が一般的な安全基準に近づく。",
+    "asset_key": "items/SC11"
+  },
+  {
+    "id": "SC12",
+    "name": "罠生成の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "spawn_traps",
+        "value": 5
+      }
+    ],
+    "price": 20,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "フロアに新たな罠を設置する巻物。施設管理者向けの商品が誤って一般流通したもの。",
+    "asset_key": "items/SC12"
+  },
+  {
+    "id": "SC13",
+    "name": "道具集結の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "gather_items",
+        "value": "room"
+      }
+    ],
+    "price": 180,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "周囲の道具を集める巻物。遺失物の取り扱いに関する規定だけが欠落している。",
+    "asset_key": "items/SC13"
+  },
+  {
+    "id": "SC14",
+    "name": "睡眠の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "room_status",
+        "value": [
+          "sleep",
+          "5"
+        ]
+      }
+    ],
+    "price": 180,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "同じ部屋の魔物を眠らせる文章。内容は各年度の予算編成に関する会議の議事録である。",
+    "asset_key": "items/SC14"
+  },
+  {
+    "id": "SC15",
+    "name": "混乱の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "room_status",
+        "value": [
+          "confusion",
+          "8"
+        ]
+      }
+    ],
+    "price": 180,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "室内の魔物を混乱させる巻物。主語と述語の対応が一切取れていない。",
+    "asset_key": "items/SC15"
+  },
+  {
+    "id": "SC16",
+    "name": "金縛りの巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "room_status",
+        "value": [
+          "bind",
+          "until_hit"
+        ]
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "室内の魔物をその場に拘束する。全員に現状維持を命じた結果、文字通り維持された。",
+    "asset_key": "items/SC16"
+  },
+  {
+    "id": "SC17",
+    "name": "封印の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "room_status",
+        "value": [
+          "seal",
+          "15"
+        ]
+      }
+    ],
+    "price": 180,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "魔物の特殊能力を一時的に停止する。営業停止処分を受けても通常業務は継続するらしい。",
+    "asset_key": "items/SC17"
+  },
+  {
+    "id": "SC18",
+    "name": "真空斬りの巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "room_damage",
+        "value": 4
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "室内を真空の刃で斬りつける術式。製品説明には空調設備としての記載もある。 実効攻撃力×4の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/SC18"
+  },
+  {
+    "id": "SC19",
+    "name": "炎上の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "room_status",
+        "value": [
+          "burn",
+          "3"
+        ]
+      },
+      {
+        "op": "room_damage",
+        "value": 3
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "周囲の魔物に物理的な炎上を発生させる。投稿内容の削除や謝罪文の掲載では鎮火しない。 実効攻撃力×3の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/SC19"
+  },
+  {
+    "id": "SC20",
+    "name": "凍結の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "room_status",
+        "value": [
+          "freeze",
+          "3"
+        ]
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "室内の魔物を凍結させる巻物。室温を下げるだけという当初の仕様から大幅に逸脱した。",
+    "asset_key": "items/SC20"
+  },
+  {
+    "id": "SC21",
+    "name": "聖域の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "safe_tile",
+        "value": true
+      }
+    ],
+    "price": 400,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "神聖な力によって安全な場所を確保する。神が責任を負うのは指定された区画内に限られる。",
+    "asset_key": "items/SC21"
+  },
+  {
+    "id": "SC22",
+    "name": "魔物召集の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "summon",
+        "value": 5
+      }
+    ],
+    "price": 20,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "魔物の臨時招集を行う巻物。出席率は良好で、招集者の安全については議題に含まれていない。",
+    "asset_key": "items/SC22"
+  },
+  {
+    "id": "SC23",
+    "name": "空間転移の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "warp",
+        "value": "self"
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "使用者を別の場所へ転送する。移動先を選択できないため、交通機関としての認可は見送られた。",
+    "asset_key": "items/SC23"
+  },
+  {
+    "id": "SC24",
+    "name": "緊急帰還の巻物",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "return",
+        "value": true
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "探索を中断して帰還するための書類。理由欄に「思っていたより怖い」と記入しても受理される。",
+    "asset_key": "items/SC24"
+  },
+  {
+    "id": "SC25",
+    "name": "特別戦略攻撃許可証",
+    "category": "scroll",
+    "effects": [
+      {
+        "op": "room_damage",
+        "value": 30
+      }
+    ],
+    "price": 2500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "室内への大規模な攻撃を承認する文書。最終決裁者の欄にはカピバラの足跡が押されている。 実効攻撃力×30の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/SC25"
+  },
+  {
+    "id": "ST01",
+    "name": "吹き飛ばしの杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "knockback",
+        "value": 5
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象との適切な距離を物理的に確保する。相手の了承を得る工程は簡略化された。",
+    "asset_key": "items/ST01"
+  },
+  {
+    "id": "ST02",
+    "name": "場所替えの杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "swap",
+        "value": true
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象と使用者の位置を交換する杖。双方の合意を必要としない人事異動である。",
+    "asset_key": "items/ST02"
+  },
+  {
+    "id": "ST03",
+    "name": "引き寄せの杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "pull",
+        "value": true
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "離れた相手を手元まで移動させる。呼び出しへの応答が遅い者に対する解決策として開発された。",
+    "asset_key": "items/ST03"
+  },
+  {
+    "id": "ST04",
+    "name": "一時しのぎの杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "warp",
+        "value": "stairs"
+      },
+      {
+        "op": "status",
+        "value": [
+          "bind",
+          "until_hit"
+        ]
+      }
+    ],
+    "price": 120,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "魔物を階段付近へ移し、動けなくする杖。問題を先送りする技術が実用化された。",
+    "asset_key": "items/ST04"
+  },
+  {
+    "id": "ST05",
+    "name": "金縛りの杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "bind",
+          "until_hit"
+        ]
+      }
+    ],
+    "price": 180,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象をその場に拘束する杖。警備業界では人員削減への期待が高い。",
+    "asset_key": "items/ST05"
+  },
+  {
+    "id": "ST06",
+    "name": "睡眠の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "sleep",
+          "5"
+        ]
+      }
+    ],
+    "price": 120,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "相手を眠らせる機能を有する。寝かしつけに悩む家庭にも需要が見込まれたが、販売先は冒険者に限定された。",
+    "asset_key": "items/ST06"
+  },
+  {
+    "id": "ST07",
+    "name": "混乱の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "confusion",
+          "8"
+        ]
+      }
+    ],
+    "price": 120,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象の方向感覚を混乱させる杖。目的地に着かないナビゲーション機器としては完成度が高い。",
+    "asset_key": "items/ST07"
+  },
+  {
+    "id": "ST08",
+    "name": "鈍足の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "slow",
+          "10"
+        ]
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象の行動速度を低下させる。迅速化を目指す組織において、唯一導入効果が確実な設備。",
+    "asset_key": "items/ST08"
+  },
+  {
+    "id": "ST09",
+    "name": "加速の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "haste",
+          "10"
+        ]
+      }
+    ],
+    "price": 80,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象の行動速度を高める杖。敵の処理能力まで改善した場合は経営判断の問題である。",
+    "asset_key": "items/ST09"
+  },
+  {
+    "id": "ST10",
+    "name": "封印の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "seal",
+          "15"
+        ]
+      }
+    ],
+    "price": 150,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "特殊能力の行使を一時停止させる。魔物の主要な採用理由を無効化する製品。",
+    "asset_key": "items/ST10"
+  },
+  {
+    "id": "ST11",
+    "name": "身代わりの杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "decoy",
+        "value": 10
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象に身代わりとしての業務を委託する。待遇の説明も本人への意思確認も行われない。",
+    "asset_key": "items/ST11"
+  },
+  {
+    "id": "ST12",
+    "name": "変化の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "transform",
+        "value": "random_monster"
+      }
+    ],
+    "price": 150,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象を別種の魔物へ作り替える杖。生物分類学の教科書が追いつかない。",
+    "asset_key": "items/ST12"
+  },
+  {
+    "id": "ST13",
+    "name": "不幸の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "monster_rank",
+        "value": -1
+      }
+    ],
+    "price": 200,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象のランクを引き下げる。人事評価において、これほど明確な降格通知も珍しい。",
+    "asset_key": "items/ST13"
+  },
+  {
+    "id": "ST14",
+    "name": "幸福の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "monster_rank",
+        "value": 1
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象を上位ランクへ昇格させる。敵にも機会を与える公平なカピバラに向いている。",
+    "asset_key": "items/ST14"
+  },
+  {
+    "id": "ST15",
+    "name": "回復の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "heal",
+        "value": 60
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象の負傷を治療する。敵を治してしまった場合、医療としては成功である。",
+    "asset_key": "items/ST15"
+  },
+  {
+    "id": "ST16",
+    "name": "火炎の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 3
+      },
+      {
+        "op": "status",
+        "value": [
+          "burn",
+          "3"
+        ]
+      }
+    ],
+    "price": 150,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象に火炎を浴びせる。生暖かい空気を送るだけだった前期型の問題点は十分に解消された。 実効攻撃力×3の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/ST16"
+  },
+  {
+    "id": "ST17",
+    "name": "氷結の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 2.5
+      },
+      {
+        "op": "status",
+        "value": [
+          "freeze",
+          "3"
+        ]
+      }
+    ],
+    "price": 150,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象を冷却して凍結させる。食品向け冷凍設備を生体に転用したことについては審査中。 実効攻撃力×2.5の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/ST17"
+  },
+  {
+    "id": "ST18",
+    "name": "雷鳴の杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 3
+      },
+      {
+        "op": "status",
+        "value": [
+          "paralyze",
+          "2"
+        ]
+      }
+    ],
+    "price": 150,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "雷を発生させる杖。電力会社との契約も電柱の設置も必要としない。 実効攻撃力×3の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/ST18"
+  },
+  {
+    "id": "ST19",
+    "name": "試製重力干渉装置",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 8
+      }
+    ],
+    "price": 400,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "対象に対する重力の影響を増大させる実験装置。地面との関係が通常より密接になる。 実効攻撃力×8の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/ST19"
+  },
+  {
+    "id": "ST20",
+    "name": "神罰執行杖",
+    "category": "staff",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 25
+      }
+    ],
+    "price": 1000,
+    "stack_max": 99,
+    "charges": [
+      1,
+      1
+    ],
+    "capacity": null,
+    "description": "神に代わって罰を執行する杖。罪の認定から執行まですべて現場のカピバラに一任された。 実効攻撃力×25の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/ST20"
+  },
+  {
+    "id": "PO01",
+    "name": "階段転移の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "stairs_warp",
+        "value": 1
+      }
+    ],
+    "price": 100,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "現在階の階段へ転移する。徒歩という概念を失った。",
+    "asset_key": "items/PO01"
+  },
+  {
+    "id": "PO02",
+    "name": "階段探索の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "stairs_reveal",
+        "value": 1
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "階段までの経路を発見する。容器を開けると道案内が始まる。",
+    "asset_key": "items/PO02"
+  },
+  {
+    "id": "PO03",
+    "name": "合成の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "merge",
+        "value": 1
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "装備の強化値と印を引き継ぐ。手数料500G。物理学上の説明は行わない。",
+    "asset_key": "items/PO03"
+  },
+  {
+    "id": "PO04",
+    "name": "階層跳躍の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "floor_jump",
+        "value": 5
+      }
+    ],
+    "price": 300,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "5階先へ移動する。一部の階層を経営合理化した。",
+    "asset_key": "items/PO04"
+  },
+  {
+    "id": "PO05",
+    "name": "大階層跳躍の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "floor_jump",
+        "value": 10
+      }
+    ],
+    "price": 600,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "10階先へ移動する。階段の利用を大幅に削減した。",
+    "asset_key": "items/PO05"
+  },
+  {
+    "id": "PO06",
+    "name": "変化の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "change_item",
+        "value": true
+      }
+    ],
+    "price": 150,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "選んだ道具1個を別の道具に変える。元の用途は尊重しない。",
+    "asset_key": "items/PO06"
+  },
+  {
+    "id": "PO07",
+    "name": "祝福の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "bless",
+        "value": 1
+      }
+    ],
+    "price": 350,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "選んだ道具1つを祝福する。宗派の指定は不要。",
+    "asset_key": "items/PO07"
+  },
+  {
+    "id": "PO08",
+    "name": "呪いの壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "curse_item",
+        "value": true
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "選んだ道具を呪う。返品は推奨されない。",
+    "asset_key": "items/PO08"
+  },
+  {
+    "id": "PO09",
+    "name": "解呪の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "uncurse",
+        "value": true
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "所持品の呪いを解除する。理由は特に聞かれない。",
+    "asset_key": "items/PO09"
+  },
+  {
+    "id": "PO10",
+    "name": "回復の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "heal_player",
+        "value": true
+      }
+    ],
+    "price": 400,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "HPを全回復する。医療機関ではない。",
+    "asset_key": "items/PO10"
+  },
+  {
+    "id": "PO11",
+    "name": "倉庫の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "send_warehouse",
+        "value": true
+      }
+    ],
+    "price": 400,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "選んだ所持品を直接倉庫へ送る。送料は不要。",
+    "asset_key": "items/PO11"
+  },
+  {
+    "id": "PO12",
+    "name": "吸収の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "absorb_monster_skill",
+        "value": true
+      }
+    ],
+    "price": 500,
+    "stack_max": 1,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "魔物の特殊能力を吸収する壺。本人の同意を得ずに技術を取得するため、知的財産権の扱いが難しい。",
+    "asset_key": "items/PO12"
+  },
+  {
+    "id": "PO13",
+    "name": "魔物の壺",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "summon",
+        "value": 3
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "魔物を3体召喚する。人手不足とは関係ない。",
+    "asset_key": "items/PO13"
+  },
+  {
+    "id": "PO14",
+    "name": "特別最上階転移容器",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "floor_jump",
+        "value": "last"
+      }
+    ],
+    "price": 1500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "有限ダンジョンの最終階へ転移する。生還はサービス対象外。",
+    "asset_key": "items/PO14"
+  },
+  {
+    "id": "PO15",
+    "name": "四次元空間移動装置",
+    "category": "pot",
+    "effects": [
+      {
+        "op": "floor_jump",
+        "value": "last"
+      }
+    ],
+    "price": 1500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": [
+      1,
+      1
+    ],
+    "description": "有限ダンジョンの最終階へ転移する。到着と攻略は別契約である。",
+    "asset_key": "items/PO15"
+  },
+  {
+    "id": "TH01",
+    "name": "木の矢",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 1.5
+      }
+    ],
+    "price": 10,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "木材を矢の形に加工したもの。弓が見当たらないが、ゲーム側では特に問題視されていない。 実効攻撃力×1.5の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH01"
+  },
+  {
+    "id": "TH02",
+    "name": "鉄の矢",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 2
+      }
+    ],
+    "price": 10,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "鉄を使用した矢。相手にとっては木材より若干歓迎しがたい素材である。 実効攻撃力×2の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH02"
+  },
+  {
+    "id": "TH03",
+    "name": "鋼鉄の矢",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 3
+      }
+    ],
+    "price": 20,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "鋼鉄製の矢。先端の材質を変えただけで受取側の健康状態に大きな差が生じる。 実効攻撃力×3の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH03"
+  },
+  {
+    "id": "TH04",
+    "name": "小石",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 1.8
+      }
+    ],
+    "price": 10,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "ただの小石。無料で拾えそうだが、正式な流通価格が設定されている。 実効攻撃力×1.8の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH04"
+  },
+  {
+    "id": "TH05",
+    "name": "鉄球",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 4
+      }
+    ],
+    "price": 20,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "重量のある鉄製の球体。相手との交流に言葉を必要としない。 実効攻撃力×4の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH05"
+  },
+  {
+    "id": "TH06",
+    "name": "毒針",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 1
+      },
+      {
+        "op": "status",
+        "value": [
+          "poison",
+          "5"
+        ]
+      }
+    ],
+    "price": 20,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "毒を伴う細い針。サイズの割に医療費への影響が大きい。 実効攻撃力×1の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH06"
+  },
+  {
+    "id": "TH07",
+    "name": "麻痺針",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 1
+      },
+      {
+        "op": "status",
+        "value": [
+          "paralyze",
+          "2"
+        ]
+      }
+    ],
+    "price": 20,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "対象の運動機能を一時停止させる針。被害者からの追及も一時的に止まる。 実効攻撃力×1の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH07"
+  },
+  {
+    "id": "TH08",
+    "name": "睡眠針",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 1
+      },
+      {
+        "op": "status",
+        "value": [
+          "sleep",
+          "5"
+        ]
+      }
+    ],
+    "price": 20,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "相手に睡眠を促す針。寝具業界とは根本的に異なるアプローチを採用している。 実効攻撃力×1の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH08"
+  },
+  {
+    "id": "TH09",
+    "name": "小型爆発物",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 6
+      },
+      {
+        "op": "area",
+        "value": 1
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "小規模な爆発を発生させる物品。梱包箱の「割れ物注意」では注意喚起が不十分だった。 実効攻撃力×6の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH09"
+  },
+  {
+    "id": "TH10",
+    "name": "神鋼製投擲槍",
+    "category": "throw",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 10
+      },
+      {
+        "op": "pierce",
+        "value": true
+      }
+    ],
+    "price": 200,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "神の金属で作られた投擲用の槍。神の名を冠する商品の中では、目的が非常に明確である。 実効攻撃力×10の倍率で攻撃（防御補正あり）。",
+    "asset_key": "items/TH10"
+  },
+  {
+    "id": "MT01",
+    "name": "火炎の石",
+    "category": "material",
+    "effects": [
+      {
+        "op": "attribute",
+        "value": "F"
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "火炎の力を宿した石。石材店の陳列棚に木材を使用できなくなった。",
+    "asset_key": "items/MT01"
+  },
+  {
+    "id": "MT02",
+    "name": "氷結の石",
+    "category": "material",
+    "effects": [
+      {
+        "op": "attribute",
+        "value": "I"
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "氷結の力を宿した石。冷凍庫メーカーは天然物との価格競争を強いられている。",
+    "asset_key": "items/MT02"
+  },
+  {
+    "id": "MT03",
+    "name": "雷鳴の石",
+    "category": "material",
+    "effects": [
+      {
+        "op": "attribute",
+        "value": "T"
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "雷鳴の力を宿した石。電気主任技術者の立ち会いなしに装備への使用が認められている。",
+    "asset_key": "items/MT03"
+  },
+  {
+    "id": "MT04",
+    "name": "疾風の石",
+    "category": "material",
+    "effects": [
+      {
+        "op": "attribute",
+        "value": "W"
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "疾風の力を宿した石。風を感じることはできるが、石としては依然として重い。",
+    "asset_key": "items/MT04"
+  },
+  {
+    "id": "MT05",
+    "name": "大地の石",
+    "category": "material",
+    "effects": [
+      {
+        "op": "attribute",
+        "value": "E"
+      }
+    ],
+    "price": 500,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "大地の力を宿した石。普通の石も概ね大地に由来するため、差別化に苦労している。",
+    "asset_key": "items/MT05"
+  },
+  {
+    "id": "MT06",
+    "name": "聖光の石",
+    "category": "material",
+    "effects": [
+      {
+        "op": "attribute",
+        "value": "L"
+      }
+    ],
+    "price": 1000,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "聖なる光を宿した石。聖職者によって認証されたが、鉱物学者は認証の根拠を求めている。",
+    "asset_key": "items/MT06"
+  },
+  {
+    "id": "MT07",
+    "name": "深淵の石",
+    "category": "material",
+    "effects": [
+      {
+        "op": "attribute",
+        "value": "D"
+      }
+    ],
+    "price": 1000,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "深淵の力を宿した石。鑑定士が覗き込んだところ、鑑定されているような気分になったという。",
+    "asset_key": "items/MT07"
+  },
+  {
+    "id": "MT08",
+    "name": "強化用金属片",
+    "category": "material",
+    "effects": [
+      {
+        "op": "devour",
+        "value": "attack"
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "捕食すると永続攻撃力が0.1増える。食用とは記載されていない。",
+    "asset_key": "items/MT08"
+  },
+  {
+    "id": "MT09",
+    "name": "強化用装甲片",
+    "category": "material",
+    "effects": [
+      {
+        "op": "devour",
+        "value": "defense"
+      }
+    ],
+    "price": 50,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "捕食すると永続防御力が0.1増える。歯の損傷は想定されていない。",
+    "asset_key": "items/MT09"
+  },
+  {
+    "id": "MT10",
+    "name": "未知の金属片",
+    "category": "material",
+    "effects": [
+      {
+        "op": "devour",
+        "value": "hp"
+      }
+    ],
+    "price": 250,
+    "stack_max": 99,
+    "charges": null,
+    "capacity": null,
+    "description": "捕食すると永続最大HPが1増える。成分の特定は断念した。",
+    "asset_key": "items/MT10"
+  }
+]

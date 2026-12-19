@@ -1,0 +1,450 @@
+[
+  {
+    "id": "D00",
+    "name": "はじめてのおさんぽ",
+    "floors": 3,
+    "unlock": null,
+    "rule": "tutorial",
+    "reward_gold": 0,
+    "theme": "garden",
+    "enemy_families": [
+      21,
+      1
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.0,
+      "monster_house": 0.0,
+      "secret_room": 0.0,
+      "large_room": 0.0,
+      "water": 0.0
+    },
+    "description": "やさしい案内係と一緒におさんぽの練習をしよう。"
+  },
+  {
+    "id": "D01",
+    "name": "廃棄物最終処分場",
+    "floors": 10,
+    "unlock": "D00",
+    "rule": "normal",
+    "reward_gold": 12000,
+    "theme": "landfill",
+    "enemy_families": [
+      21,
+      1,
+      17,
+      4,
+      8,
+      10
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.1,
+      "monster_house": 0.02,
+      "secret_room": 0.05,
+      "large_room": 0.02,
+      "water": 0.03
+    },
+    "description": "一般廃棄物および処分方法が確立されていない物品の集積地。生物の立ち入りは推奨されていない。",
+    "reward_items": [
+      "MT05"
+    ]
+  },
+  {
+    "id": "D02",
+    "name": "放棄された矯正収容施設",
+    "floors": 20,
+    "unlock": "D01",
+    "rule": "normal",
+    "reward_gold": 8000,
+    "theme": "prison",
+    "enemy_families": [
+      3,
+      5,
+      6,
+      7,
+      12,
+      18,
+      19,
+      21,
+      24
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.08,
+      "monster_house": 0.05,
+      "secret_room": 0.05,
+      "large_room": 0.03,
+      "water": 0.03
+    },
+    "description": "閉鎖された施設。収容者全員の退去は確認されていない。",
+    "reward_items": [
+      "MT03"
+    ]
+  },
+  {
+    "id": "D03",
+    "name": "第三次大陸戦争跡地",
+    "floors": 30,
+    "unlock": "D02",
+    "rule": "normal",
+    "reward_gold": 20000,
+    "theme": "battlefield",
+    "enemy_families": [
+      2,
+      9,
+      11,
+      15,
+      16,
+      22,
+      23,
+      25,
+      27
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.05,
+      "monster_house": 0.08,
+      "secret_room": 0.08,
+      "large_room": 0.05,
+      "water": 0.03
+    },
+    "description": "戦争は終結した。現地への通達状況は不明。",
+    "reward_items": [
+      "MT01",
+      "MT02"
+    ]
+  },
+  {
+    "id": "D04",
+    "name": "地下戦略兵器開発施設",
+    "floors": 50,
+    "unlock": "D03",
+    "rule": "normal",
+    "reward_gold": 50000,
+    "theme": "industrial",
+    "enemy_families": [
+      2,
+      4,
+      7,
+      9,
+      15,
+      18,
+      20,
+      25,
+      26,
+      27,
+      28
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.05,
+      "monster_house": 0.1,
+      "secret_room": 0.1,
+      "large_room": 0.05,
+      "water": 0.05
+    },
+    "description": "開発計画は中止された。一部の設備は現在も稼働している。",
+    "reward_items": [
+      "MT06"
+    ]
+  },
+  {
+    "id": "D05",
+    "name": "神々の埋葬地",
+    "floors": 100,
+    "unlock": "D04",
+    "rule": "normal",
+    "reward_gold": 150000,
+    "theme": "temple",
+    "enemy_families": [
+      12,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20,
+      23,
+      26,
+      28,
+      29,
+      30
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.08,
+      "monster_house": 0.12,
+      "secret_room": 0.1,
+      "large_room": 0.08,
+      "water": 0.08
+    },
+    "description": "不死という概念について再検討が必要になった場所。",
+    "reward_items": [
+      "MT06",
+      "MT07"
+    ]
+  },
+  {
+    "id": "D06",
+    "name": "身ひとつの冒険",
+    "floors": 50,
+    "unlock": "D05",
+    "rule": "no_carry",
+    "reward_gold": 300000,
+    "theme": "rotating",
+    "enemy_families": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.1,
+      "monster_house": 0.08,
+      "secret_room": 0.05,
+      "large_room": 0.05,
+      "water": 0.05
+    },
+    "description": "装備および物資の持ち込みを認めない。"
+  },
+  {
+    "id": "D07",
+    "name": "食料供給停止区域",
+    "floors": 15,
+    "unlock": "D02",
+    "rule": "no_food",
+    "reward_gold": 30000,
+    "theme": "prison",
+    "enemy_families": [
+      5,
+      6,
+      7,
+      13,
+      17,
+      19,
+      21,
+      24
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.03,
+      "monster_house": 0.05,
+      "secret_room": 0.05,
+      "large_room": 0.03,
+      "water": 0.05
+    },
+    "description": "食料の供給は停止された。再開予定はない。"
+  },
+  {
+    "id": "D08",
+    "name": "旧軍事演習場",
+    "floors": 30,
+    "unlock": "D03",
+    "rule": "military",
+    "reward_gold": 80000,
+    "theme": "battlefield",
+    "enemy_families": [
+      2,
+      9,
+      11,
+      15,
+      16,
+      22,
+      25,
+      26,
+      27,
+      28,
+      30
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.05,
+      "monster_house": 0.2,
+      "secret_room": 0.08,
+      "large_room": 0.1,
+      "water": 0.03
+    },
+    "description": "演習の終了を確認できない。"
+  },
+  {
+    "id": "D09",
+    "name": "大規模商業施設",
+    "floors": 20,
+    "unlock": "D03",
+    "rule": "commerce",
+    "reward_gold": 50000,
+    "theme": "city",
+    "enemy_families": [
+      3,
+      5,
+      6,
+      10,
+      17,
+      18,
+      19,
+      21,
+      22
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.85,
+      "monster_house": 0.03,
+      "secret_room": 0.05,
+      "large_room": 0.03,
+      "water": 0.0
+    },
+    "description": "商業活動は継続している。事業者は通常の法令に従わない。"
+  },
+  {
+    "id": "D10",
+    "name": "未確認地下空間",
+    "floors": null,
+    "unlock": "D05",
+    "rule": "infinite",
+    "reward_gold": 0,
+    "theme": "rotating",
+    "enemy_families": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.08,
+      "monster_house": 0.1,
+      "secret_room": 0.08,
+      "large_room": 0.05,
+      "water": 0.05
+    },
+    "description": "最深部の存在は確認されていない。"
+  },
+  {
+    "id": "D11",
+    "name": "未確認地下空間・隔離区域",
+    "floors": null,
+    "unlock": "D06",
+    "rule": "infinite_no_carry",
+    "reward_gold": 0,
+    "theme": "rotating",
+    "enemy_families": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "unidentified": [
+      "none"
+    ],
+    "special_rates": {
+      "shop": 0.08,
+      "monster_house": 0.12,
+      "secret_room": 0.08,
+      "large_room": 0.05,
+      "water": 0.05
+    },
+    "description": "探索者による物資の持ち込みは禁止されている。"
+  }
+]

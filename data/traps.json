@@ -1,0 +1,303 @@
+[
+  {
+    "id": "TR01",
+    "name": "トラバサミ",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 5
+      },
+      {
+        "op": "status",
+        "value": [
+          "bind",
+          "until_hit"
+        ]
+      }
+    ],
+    "min_floor": 1,
+    "weight": 8,
+    "asset_key": "traps/TR01"
+  },
+  {
+    "id": "TR02",
+    "name": "落とし穴",
+    "effects": [
+      {
+        "op": "next_floor",
+        "value": true
+      },
+      {
+        "op": "damage",
+        "value": 5
+      }
+    ],
+    "min_floor": 3,
+    "weight": 3,
+    "asset_key": "traps/TR02"
+  },
+  {
+    "id": "TR03",
+    "name": "毒矢の罠",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 5
+      },
+      {
+        "op": "status",
+        "value": [
+          "poison",
+          "5"
+        ]
+      }
+    ],
+    "min_floor": 1,
+    "weight": 7,
+    "asset_key": "traps/TR03"
+  },
+  {
+    "id": "TR04",
+    "name": "鉄矢の罠",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 12
+      }
+    ],
+    "min_floor": 1,
+    "weight": 8,
+    "asset_key": "traps/TR04"
+  },
+  {
+    "id": "TR05",
+    "name": "落石の罠",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 15
+      }
+    ],
+    "min_floor": 1,
+    "weight": 8,
+    "asset_key": "traps/TR05"
+  },
+  {
+    "id": "TR06",
+    "name": "地雷",
+    "effects": [
+      {
+        "op": "hp_damage_fraction",
+        "value": 0.3
+      },
+      {
+        "op": "explosion",
+        "value": true
+      }
+    ],
+    "min_floor": 2,
+    "weight": 5,
+    "asset_key": "traps/TR06"
+  },
+  {
+    "id": "TR07",
+    "name": "大型地雷",
+    "effects": [
+      {
+        "op": "hp_damage_fraction",
+        "value": 0.5
+      },
+      {
+        "op": "explosion",
+        "value": true
+      }
+    ],
+    "min_floor": 5,
+    "weight": 2,
+    "asset_key": "traps/TR07"
+  },
+  {
+    "id": "TR08",
+    "name": "睡眠ガス",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "sleep",
+          "5"
+        ]
+      }
+    ],
+    "min_floor": 2,
+    "weight": 5,
+    "asset_key": "traps/TR08"
+  },
+  {
+    "id": "TR09",
+    "name": "混乱ガス",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "confusion",
+          "8"
+        ]
+      }
+    ],
+    "min_floor": 2,
+    "weight": 5,
+    "asset_key": "traps/TR09"
+  },
+  {
+    "id": "TR10",
+    "name": "麻痺の罠",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "paralyze",
+          "2"
+        ]
+      }
+    ],
+    "min_floor": 2,
+    "weight": 5,
+    "asset_key": "traps/TR10"
+  },
+  {
+    "id": "TR11",
+    "name": "鈍足の罠",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "slow",
+          "10"
+        ]
+      }
+    ],
+    "min_floor": 2,
+    "weight": 5,
+    "asset_key": "traps/TR11"
+  },
+  {
+    "id": "TR12",
+    "name": "空腹の罠",
+    "effects": [
+      {
+        "op": "hunger",
+        "value": -20
+      }
+    ],
+    "min_floor": 1,
+    "weight": 7,
+    "asset_key": "traps/TR12"
+  },
+  {
+    "id": "TR13",
+    "name": "錆の罠",
+    "effects": [
+      {
+        "op": "enhance_shield",
+        "value": -1
+      }
+    ],
+    "min_floor": 2,
+    "weight": 5,
+    "asset_key": "traps/TR13"
+  },
+  {
+    "id": "TR14",
+    "name": "呪いの罠",
+    "effects": [
+      {
+        "op": "curse",
+        "value": "random_equipment"
+      }
+    ],
+    "min_floor": 3,
+    "weight": 4,
+    "asset_key": "traps/TR14"
+  },
+  {
+    "id": "TR15",
+    "name": "転移の罠",
+    "effects": [
+      {
+        "op": "warp",
+        "value": "self"
+      }
+    ],
+    "min_floor": 1,
+    "weight": 6,
+    "asset_key": "traps/TR15"
+  },
+  {
+    "id": "TR16",
+    "name": "転倒の罠",
+    "effects": [
+      {
+        "op": "drop_random",
+        "value": 1
+      }
+    ],
+    "min_floor": 1,
+    "weight": 6,
+    "asset_key": "traps/TR16"
+  },
+  {
+    "id": "TR17",
+    "name": "警報装置",
+    "effects": [
+      {
+        "op": "alert_enemies",
+        "value": true
+      }
+    ],
+    "min_floor": 1,
+    "weight": 6,
+    "asset_key": "traps/TR17"
+  },
+  {
+    "id": "TR18",
+    "name": "魔物召喚の罠",
+    "effects": [
+      {
+        "op": "summon",
+        "value": 3
+      }
+    ],
+    "min_floor": 3,
+    "weight": 4,
+    "asset_key": "traps/TR18"
+  },
+  {
+    "id": "TR19",
+    "name": "装備解除の罠",
+    "effects": [
+      {
+        "op": "unequip",
+        "value": "all"
+      }
+    ],
+    "min_floor": 3,
+    "weight": 4,
+    "asset_key": "traps/TR19"
+  },
+  {
+    "id": "TR20",
+    "name": "封印の罠",
+    "effects": [
+      {
+        "op": "status",
+        "value": [
+          "seal",
+          "15"
+        ]
+      }
+    ],
+    "min_floor": 4,
+    "weight": 3,
+    "asset_key": "traps/TR20"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "title": "かぴばらといっしょ 〜育成ローグライクゲーム〜",
+  "version": "0.1.0",
+  "date": "2026-12-16",
+  "counts": {
+    "weapons": 50,
+    "shields": 30,
+    "accessories": 20,
+    "evolutions": 90,
+    "monsters": 120,
+    "items": 110,
+    "marks": 40,
+    "traps": 20,
+    "dungeons": 12,
+    "npcs": 6,
+    "guards": 3,
+    "achievements": 50
+  },
+  "note": "企画合意を優先した初期マスター。一部の数値、説明文、効果識別子は補完案。実装・実機テスト未実施。"
+}
