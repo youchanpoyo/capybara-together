@@ -1,0 +1,135 @@
+name: Prepare v1.0.2 cache hotfix
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: capybara-hotfix102
+jobs:
+  prepare:
+    if: github.repository == 'youchanpoyo/capybara-together' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply and verify cache update
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import hashlib
+          import json
+          def change(path,old,new):
+              p=Path(path);text=p.read_text(encoding="utf-8")
+              assert text.count(old)==1, f"Unexpected source: {path}"
+              p.write_text(text.replace(old,new),encoding="utf-8")
+          change("index.html","正式版 v1.0.1</div>","正式版 v1.0.2</div>")
+          change("index.html",'<meta name="theme-color" content="#18251f">','<meta name="theme-color" content="#18251f">\n<meta name="capybara-locale-revision" content="pending">')
+          oldkey="text."+hashlib.sha256("正式版 v1.0.1".encode()).hexdigest()[:16]
+          newkey="text."+hashlib.sha256("正式版 v1.0.2".encode()).hexdigest()[:16]
+          for p in sorted(Path("locales").glob("*.json")):
+              change(p,oldkey,newkey)
+              line=next(l for l in p.read_text(encoding="utf-8").splitlines(keepends=True) if newkey in l)
+              assert line.count("1.0.1")==1
+              change(p,line,line.replace("1.0.1","1.0.2"))
+          change("locales_context.json",oldkey,newkey)
+          change("README.md","**Capybara Together · v1.0.1**","**Capybara Together · v1.0.2**")
+          change("CHANGELOG.md","## v1.0.1 — 図鑑閲覧修正","## v1.0.2 — キャッシュ対策\n- JS・CSS・6言語辞書のURLに内容由来の更新識別子を付与。新しいHTML読込時に変更済みファイルを取得。\n- ビルド時に識別子を自動生成。ゲーム処理・セーブ・画像素材は変更なし。\n\n## v1.0.1 — 図鑑閲覧修正")
+          change("js/i18n.js",'try{const r=await fetch("locales/"+code+".json",controller?{signal:controller.signal}:{});','const revision=root.document?.querySelector?.(\'meta[name="capybara-locale-revision"]\')?.content;\n const suffix=/^[0-9a-f]{16}$/.test(revision||"")?"?v="+revision:"";\n try{const r=await fetch("locales/"+code+".json"+suffix,controller?{signal:controller.signal}:{});')
+          Path("tools/cache_urls.py").write_text('''"""Deterministic cache identifiers for public scripts, CSS and translation packs."""
+          from pathlib import Path
+          import argparse, hashlib, re
+          ROOT=Path(__file__).resolve().parent.parent
+          ASSET=re.compile(r'(src=")(js/[\\w.-]+\\.js)(?:\\?v=[0-9a-f]{16})?(")|(href=")(style\\.css)(?:\\?v=[0-9a-f]{16})?(")')
+          META=re.compile(r'(<meta name="capybara-locale-revision" content=")[^"]*(">)')
+          CODES=("ja","en","ko","th","es","pt-BR")
+          def stamp(root=ROOT,check=False):
+              index=root/"index.html"
+              original=index.read_text(encoding="utf-8")
+              def asset(m):
+                  a,b,c=m.group(1,2,3) if m.group(1) else m.group(4,5,6)
+                  return a+b+"?v="+hashlib.sha256((root/b).read_bytes()).hexdigest()[:16]+c
+              result,n=ASSET.subn(asset,original)
+              assert n>1 and n==len(re.findall(r'(?:src="js/|href="style\\.css)',original)), "Unexpected script/style reference"
+              h=hashlib.sha256()
+              for code in CODES:
+                  h.update(code.encode()+b"\\0"+hashlib.sha256((root/"locales"/(code+".json")).read_bytes()).digest())
+              result,n=META.subn(lambda m:m[1]+h.hexdigest()[:16]+m[2],result)
+              assert n==1, "Missing or duplicate locale revision"
+              if check:
+                  assert original==result, "Cache identifiers stale; run python tools/build_runtime.py"
+              elif original!=result:
+                  index.write_text(result,encoding="utf-8")
+              return original!=result
+          if __name__=="__main__":
+              p=argparse.ArgumentParser();p.add_argument("--check",action="store_true");a=p.parse_args()
+              stamp(check=a.check)
+              print("PASS cache URL identifiers")
+          ''',encoding="utf-8")
+          change("tools/build_runtime.py","from validate_data import load","from validate_data import load\nfrom tools.cache_urls import stamp")
+          change("tools/build_runtime.py","    return art,changed","    if stamp(root):changed.append('index.html')\n    return art,changed")
+          # Standalone preview must inline the original paths without cache-only suffixes.
+          change("build.py",'html=(p/\'index.html\').read_text().replace(', 'html=re.sub(r"\\?v=[0-9a-f]{16}(?=\\\")","",(p/\'index.html\').read_text()).replace(')
+          change("tools/prepare_pages.py","'tools/build_runtime.py',","'tools/build_runtime.py','tools/cache_urls.py',")
+          change("tools/verify_pages.py","    print('Startup code/style/title payload:',sum((root/p).stat().st_size for p in set(refs))","    for ref in refs:\n        with urllib.request.urlopen(url+ref,timeout=10) as r:assert r.read()==(root/ref.split('?',1)[0]).read_bytes(),ref\n    print('Startup code/style/title payload:',sum((root/p.split('?',1)[0]).stat().st_size for p in set(refs))")
+          for path in sorted(Path("tests").glob("*ui.test.cjs")):
+              change(path,"path.join(split,match[1])","path.join(split,match[1].split('?')[0])")
+              change(path,"/^locales\\/[\\w-]+\\.json$/.test(url)","/^locales\\/[\\w-]+\\.json(?:\\?v=[0-9a-f]{16})?$/.test(url)")
+              change(path,"path.join(split,url)","path.join(split,url.split('?')[0])")
+              change(path,"doc={getElementById:",'''doc={querySelector:sel=>sel==='meta[name="capybara-locale-revision"]'?{content:html.match(/<meta name="capybara-locale-revision" content="([^"]+)"/)?.[1]}:null,getElementById:''')
+          change("tools/run_release_checks.py","run(sys.executable, 'build.py')","run(sys.executable, 'build.py')\nrun(sys.executable, 'tools/cache_urls.py','--check')")
+          change("tools/run_release_checks.py","'finalqa03_ui.test.cjs'):","'finalqa03_ui.test.cjs','hotfix101_ui.test.cjs'):")
+          change("GITHUB_PAGES_GUIDE.md","開発ZIPの `python build.py` は試遊用単一HTMLを作るためのコマンドで、GitHubの通常更新には不要。","v1.0.2以降、JS・CSS・辞書の変更後は必ず `python tools/build_runtime.py` を実行し、生成された index.html も一緒にコミットする。キャッシュ識別子は内容から自動計算し、`python tools/cache_urls.py --check` で検証する。`python build.py` でも更新される。")
+          Path("tests/cache102.test.cjs").write_text(r'''const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+          const root=path.resolve(__dirname,'..'),html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+          const digest=b=>crypto.createHash('sha256').update(b).digest('hex').slice(0,16);
+          const refs=[...html.matchAll(/(?:src|href)="((?:js\/[\w.-]+\.js|style\.css)\?v=([0-9a-f]{16}))"/g)];
+          assert.equal(refs.length,fs.readdirSync(path.join(root,'js')).filter(x=>x.endsWith('.js')).length+1);
+          for(const [,ref,h] of refs)assert.equal(h,digest(fs.readFileSync(path.join(root,ref.split('?')[0]))));
+          const revision=html.match(/<meta name="capybara-locale-revision" content="([0-9a-f]{16})">/)[1];
+          global.document={querySelector:s=>s==='meta[name="capybara-locale-revision"]'?{content:revision}:null};
+          const {fetchPack,codes,create}=require('../js/i18n');
+          const requests=[];
+          global.fetch=async (url)=>{requests.push(url);return {ok:true,json:async()=>JSON.parse(fs.readFileSync(path.join(root,url.split('?')[0]),'utf8'))}};
+          (async()=>{
+           for(const code of codes){assert(await fetchPack(code));assert.equal(requests.at(-1),'locales/'+code+'.json?v='+revision)}
+           const l=create({load:fetchPack});
+           for(const code of codes){assert((await l.select(code)).available);assert(l.translate('正式版 v1.0.2').includes('1.0.2'))}
+           console.log('PASS v1.0.2: all scripts, stylesheet and six versioned locale requests');
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          ''',encoding="utf-8")
+          Path("tests/cache102_stamp.py").write_text(r'''from pathlib import Path
+          from tempfile import TemporaryDirectory
+          import sys,shutil,re
+          sys.path.insert(0,str(Path(__file__).resolve().parent.parent))
+          from tools.cache_urls import stamp,ROOT
+          with TemporaryDirectory() as t:
+              p=Path(t)
+              for name in ["js","locales"]:shutil.copytree(ROOT/name,p/name)
+              for name in ["index.html","style.css"]:shutil.copyfile(ROOT/name,p/name)
+              stamp(p,check=True)
+              assert not stamp(p)
+              url=lambda s:re.search(r'src="(js/ui\.js\?v=[0-9a-f]{16})"',s)[1]
+              loc=lambda s:re.search(r'name="capybara-locale-revision" content="([^"]+)"',s)[1]
+              old=(p/"index.html").read_text()
+              (p/"js/ui.js").write_text((p/"js/ui.js").read_text()+"\n// cache test\n")
+              assert stamp(p)
+              new=(p/"index.html").read_text()
+              assert url(old)!=url(new) and loc(old)==loc(new)
+              (p/"locales/en.json").write_text((p/"locales/en.json").read_text()+"\n")
+              assert stamp(p)
+              latest=(p/"index.html").read_text()
+              assert url(new)==url(latest) and loc(new)!=loc(latest)
+              (p/"style.css").write_text((p/"style.css").read_text()+"\n")
+              assert stamp(p)
+              assert not stamp(p)
+              stamp(p,check=True)
+          print("PASS deterministic cache identifiers: JS, CSS and locale changes")
+          ''',encoding="utf-8")
+          change("tools/run_release_checks.py","run(sys.executable, 'tools/cache_urls.py','--check')","run(sys.executable, 'tools/cache_urls.py','--check')\nrun(sys.executable, 'tests/cache102_stamp.py')")
+          PYTHON
+          python3 tools/run_release_checks.py
+          git add -- index.html js/i18n.js locales locales_context.json build.py tools/cache_urls.py tools/build_runtime.py tools/prepare_pages.py tools/verify_pages.py tools/run_release_checks.py tests README.md CHANGELOG.md GITHUB_PAGES_GUIDE.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Avoid stale game code and translations (v1.0.2)"
+          git push --force-with-lease=refs/heads/hotfix/v1.0.2: origin HEAD:refs/heads/hotfix/v1.0.2
