@@ -4,7 +4,7 @@ from pathlib import Path
 p=Path(__file__).resolve().parent
 from tools.build_runtime import build
 art,_=build(p,verify_art=True)
-html=(p/'index.html').read_text().replace('<link rel="preload" as="image" href="assets/title/background.png">','').replace('<script defer src=','<script src=')
+html=re.sub(r"\?v=[0-9a-f]{16}(?=\")","",(p/'index.html').read_text()).replace('<link rel="preload" as="image" href="assets/title/background.png">','').replace('<script defer src=','<script src=')
 # Standalone is a separate test artifact; production keeps original relative files.
 inline={k:'data:image/png;base64,'+base64.b64encode((p/v['path']).read_bytes()).decode() for group in ('dots','title') for k,v in art[group].items()}
 hd={k:'data:image/webp;base64,'+base64.b64encode((p/v['path']).read_bytes()).decode() for k,v in art['hd'].items()}

@@ -4,6 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 sys.path.insert(0,str(ROOT))
 from validate_data import load
+from tools.cache_urls import stamp
 def write_changed(path,text):
     data=text.encode('utf-8')
     if path.exists() and path.read_bytes()==data:return False
@@ -22,6 +23,7 @@ def build(root=ROOT,verify_art=False):
                 b=(root/v['path']).read_bytes()
                 assert len(b)==v['bytes'] and hashlib.sha256(b).hexdigest()==v['sha256'],v['path']
     if write_changed(root/'js/art.generated.js','globalThis.CAPY_ART = '+json.dumps({group:{k:v['path'] for k,v in art[group].items()} for group in ('dots','details','title','hd')},separators=(',',':'))+';\n'):changed.append('js/art.generated.js')
+    if stamp(root):changed.append('index.html')
     return art,changed
 if __name__=='__main__':
     _,changed=build(verify_art='--verify-art' in sys.argv)

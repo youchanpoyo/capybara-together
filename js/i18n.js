@@ -62,7 +62,9 @@ async function fetchPack(code){
  if(inline){if(!Object.hasOwn(inline,code))throw Error("language unavailable");return JSON.parse(inline[code])}
  const controller=typeof AbortController==="function"?new AbortController():null;
  const timeout=controller?setTimeout(()=>controller.abort(),8000):null;
- try{const r=await fetch("locales/"+code+".json",controller?{signal:controller.signal}:{});if(!r.ok)throw Error("language unavailable");return await r.json()}finally{if(timeout!==null)clearTimeout(timeout)}
+ const revision=root.document?.querySelector?.('meta[name="capybara-locale-revision"]')?.content;
+ const suffix=/^[0-9a-f]{16}$/.test(revision||"")?"?v="+revision:"";
+ try{const r=await fetch("locales/"+code+".json"+suffix,controller?{signal:controller.signal}:{});if(!r.ok)throw Error("language unavailable");return await r.json()}finally{if(timeout!==null)clearTimeout(timeout)}
 }
 let storage;try{storage=root.localStorage}catch{}
 const instance=create({storage,load:fetchPack});

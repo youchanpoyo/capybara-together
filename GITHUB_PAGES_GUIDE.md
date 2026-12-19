@@ -12,7 +12,7 @@
 |個別アイテム・敵・装備|data/items.json / data/monsters.json / data/weapons.json 等|
 |画像|assets/ の該当ID（今回は一切変更なし）|
 画面・ロジック修正は対応する1～数ファイルのみを修正。バランスや個別マスター変更時だけ Python 3 で `python tools/build_runtime.py` を実行すると、変更された統合JSONおよび実行用JSのみを更新する。画像変更の場合は正式マニフェストの見直しが必要（今回は不要）。生成JSや統合JSONは直接編集しない。
-開発ZIPの `python build.py` は試遊用単一HTMLを作るためのコマンドで、GitHubの通常更新には不要。配布フォルダを別途持つ場合、開発ZIPで `python tools/prepare_pages.py ../publish` を実行すると変更されたファイルだけコピーする（削除・Git操作・公開は行わない）。
+v1.0.2以降、JS・CSS・辞書の変更後は必ず `python tools/build_runtime.py` を実行し、生成された index.html も一緒にコミットする。キャッシュ識別子は内容から自動計算し、`python tools/cache_urls.py --check` で検証する。`python build.py` でも更新される。配布フォルダを別途持つ場合、開発ZIPで `python tools/prepare_pages.py ../publish` を実行すると変更されたファイルだけコピーする（削除・Git操作・公開は行わない）。
 ## 多言語
 日本語原文は locales/ja.json、他言語は locales/en.json 等の独立ファイル（LANG-03で5言語導入済み）。通信失敗時は日本語に戻る。言語変更はタイトルで行い、ゲームセーブは変えない。翻訳ZIPの導入は開発版の LANG_GUIDE.md を参照。
 ## 配布
