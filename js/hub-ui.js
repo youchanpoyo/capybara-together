@@ -107,9 +107,12 @@ function batchForge(base){openChild("鍛冶：一括合成");body.append(itemRow
 function registration(){const s=getState();open("装備の救済登録",()=>forge());facilityArt("N04");body.append(el("p","登録した装備を死亡で失うと、該当する装備のドロップ時に1%で再出現します。回収すると登録解除。最大20件。"));for(const r of s.history.registrations)body.append(el("p",E.get(r.id).name+"："+(r.lost?"回収待ち":"登録中")),button("登録解除 "+E.get(r.id).name,()=>{confirmAction("救済登録を解除しますか？",()=>hubAction({type:"unregister",uid:r.uid},registration),registration)}));for(const i of G.all(s.player).filter(i=>G.gear(i.id)&&i.identified!==false&&!s.history.registrations.some(r=>r.uid===i.uid)))body.append(itemRow(i,[button("登録",()=>hubAction({type:"register",uid:i.uid},registration))]));body.append(button("鍛冶へ戻る",()=>forge()))}
 $("forge").onclick=()=>forge();
 const dexGroups=[["敵",E.master.monsters,"seen"],["武器",E.master.weapons,"owned"],["盾",E.master.shields,"owned"],["足輪",E.master.accessories,"owned"],["固有進化",E.master.evolutions,"owned"],["道具",E.master.items,"owned"],["罠",E.master.traps,"traps"]];
+const dexSave=s=>s&&E.Tutorial.active(s)?s.lesson?.backup:s;
+const canViewDex=s=>["cleared","skipped"].includes(dexSave(s)?.tutorialStatus);
 function research(mode="stats",group=0,page=0,s=getState()){
+ s=dexSave(s);if(!s)return;if(mode==="dex"&&!canViewDex(s)){if(!getState())return;mode="stats";group=page=0}
  const h=s.history,m=E.Records.metrics(s);open("研究所",mode!=="stats"?()=>research("stats",0,0,s):null);if(getState()?.phase==="hub")facilityArt("N05");
- const tabs=el("div",undefined,"item-actions");for(const [id,label] of [["stats","記録"],["dex","図鑑"],["achievements","実績"]])tabs.append(button(label,()=>research(id,0,0,s)));body.append(tabs);
+ const tabs=el("div",undefined,"item-actions");for(const [id,label] of [["stats","記録"],["dex","図鑑"],["achievements","実績"]])if(id!=="dex"||canViewDex(s))tabs.append(button(label,()=>research(id,0,0,s)));body.append(tabs);
  if(mode==="stats"){const g=s.player.growth||{attack:0,defense:0,hp:0};body.append(el("p","永続成長：攻撃 "+g.attack/100+" / 防御 "+g.defense/100+" / 最大HP "+g.hp/100));
   const npc=E.master.npcs.find(n=>n.service==="dex");if(getState()?.phase!=="hub")body.append(el("p",npc.name+"："+npc.description));
   for(const [label,value] of [["攻略回数",s.clears],["出発回数（P2d以降）",m.runs],["討伐数",m.kills],["死亡回数",m.deaths],["獲得G",m.gold_earned],["消費G",m.gold_spent],["合成数",m.merges],["探索ターン",m.turns],["操作時間（概算・秒）",m.activeSeconds],["実績",h.achieved.length+"/50"]])body.append(el("p",label+"："+value));
@@ -124,7 +127,7 @@ function research(mode="stats",group=0,page=0,s=getState()){
 $("research").onclick=()=>research();
 $("management").onclick=()=>{open("冒険管理局");facilityArt("N06");body.append(el("p","死亡時は難易度に応じて所持品を失います。EASYではロストなしも選択できます。倉庫・預金は保護されます。"),button("JSONを書き出す",()=>download(getState(),getSlot())),button("タイトルへ",showTitle))};
 
-return {renderHub,hubAction,research};
+return {renderHub,hubAction,research,canViewDex};
 }
 root.CapyHubUI=init;
 })(globalThis);
